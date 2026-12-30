@@ -26,5 +26,355 @@
   "frontPrompt": "In John 1:14, what picture sits inside the Greek verb for “lived among us”?",
   "backAnswer": "Pitching a tent. It recalls the tabernacle, where God’s glory stayed with Israel.",
   "linkedRef": "John 1:14"
+ },
+ {
+  "id": "card-d002-1",
+  "category": "LITERARY",
+  "frontPrompt": "In Genesis 4:7, what is sin pictured as?",
+  "backAnswer": "An animal crouching at the door, waiting. Cain is told to rule over it.",
+  "linkedRef": "Genesis 4:7"
+ },
+ {
+  "id": "card-d002-2",
+  "category": "PRIMARY_SOURCE",
+  "frontPrompt": "Why does the flood come in Atrahasis, and why in Genesis?",
+  "backAnswer": "In Atrahasis, people are too noisy for the god Enlil to sleep. In Genesis, the earth is full of violence.",
+  "linkedRef": "Genesis 6:11"
+ },
+ {
+  "id": "card-d003-1",
+  "category": "COVENANT",
+  "frontPrompt": "Who is the covenant in Genesis 9 made with?",
+  "backAnswer": "Noah, his children and every living creature. God asks for nothing in return.",
+  "linkedRef": "Genesis 9:10"
+ },
+ {
+  "id": "card-d003-2",
+  "category": "LITERARY",
+  "frontPrompt": "What line is the turning point of the flood story?",
+  "backAnswer": "“God remembered Noah” (8:1). Then the water starts to go down.",
+  "linkedRef": "Genesis 8:1"
+ },
+ {
+  "id": "card-d004-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What question does the accuser ask that drives the book of Job?",
+  "backAnswer": "“Does Job fear God for nothing?” Is he only good because it pays?",
+  "linkedRef": "Job 1:9"
+ },
+ {
+  "id": "card-d004-2",
+  "category": "LITERARY",
+  "frontPrompt": "How is the book of Job built?",
+  "backAnswer": "Prose at the start and end, with long poetry between: Job and three friends, Elihu, then God.",
+  "linkedRef": "Job 3:1"
+ },
+ {
+  "id": "card-d005-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What rule do Job’s friends keep coming back to?",
+  "backAnswer": "Good people do well and wicked people suffer, so Job must have done something.",
+  "linkedRef": "Job 8:6"
+ },
+ {
+  "id": "card-d005-2",
+  "category": "LITERARY",
+  "frontPrompt": "What does Job wish for in Job 9:33?",
+  "backAnswer": "An umpire: someone who could lay a hand on both him and God.",
+  "linkedRef": "Job 9:33"
+ },
+ {
+  "id": "card-d006-1",
+  "category": "LEXICON",
+  "frontPrompt": "What is Sheol?",
+  "backAnswer": "The grave, or the place where all the dead go. It isn’t the same as hell.",
+  "linkedRef": "Job 14:13"
+ },
+ {
+  "id": "card-d006-2",
+  "category": "LITERARY",
+  "frontPrompt": "Why do Bibles differ so much on Job 13:15?",
+  "backAnswer": "Two Hebrew words sound alike. One gives “I have no hope”, the other “I will hope in him”.",
+  "linkedRef": "Job 13:15"
+ },
+ {
+  "id": "card-d008-1",
+  "category": "LEXICON",
+  "frontPrompt": "What was a redeemer (gōʾēl) in Israel?",
+  "backAnswer": "A close relative with a duty to step in: buying back land, freeing family, standing up for them.",
+  "linkedRef": "Job 19:25"
+ },
+ {
+  "id": "card-d008-2",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What two hopes break through in Job 16 and 19?",
+  "backAnswer": "A witness in heaven (16:19) and a living redeemer (19:25).",
+  "linkedRef": "Job 16:19"
+ },
+ {
+  "id": "card-d009-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "In Job 23, what does Job say when he can’t find God anywhere?",
+  "backAnswer": "“But he knows the way that I take. When he has tried me, I will come out like gold.”",
+  "linkedRef": "Job 23:10"
+ },
+ {
+  "id": "card-d009-2",
+  "category": "LITERARY",
+  "frontPrompt": "What happens to the third round of speeches in Job?",
+  "backAnswer": "It falls apart. Bildad says only six verses and Zophar says nothing.",
+  "linkedRef": "Job 25:1"
+ },
+ {
+  "id": "card-d010-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "How does Job 28 define wisdom?",
+  "backAnswer": "“The fear of the Lord, that is wisdom. To depart from evil is understanding.”",
+  "linkedRef": "Job 28:28"
+ },
+ {
+  "id": "card-d010-2",
+  "category": "PRIMARY_SOURCE",
+  "frontPrompt": "Who is Litan in the texts from Ugarit?",
+  "backAnswer": "A twisting serpent struck down by Baal. The name is the same as Leviathan.",
+  "linkedRef": "Job 26:13"
+ },
+ {
+  "id": "card-d011-1",
+  "category": "LITERARY",
+  "frontPrompt": "What is Job doing in chapter 31?",
+  "backAnswer": "Swearing an oath of innocence: “if I have done this, let that happen to me.” Then he signs it.",
+  "linkedRef": "Job 31:35"
+ },
+ {
+  "id": "card-d011-2",
+  "category": "BOOK_THEME",
+  "frontPrompt": "Who is Elihu?",
+  "backAnswer": "A younger man who speaks in Job 32–37. Nobody answers him, and God doesn’t mention him.",
+  "linkedRef": "Job 32:2"
+ },
+ {
+  "id": "card-d012-1",
+  "category": "LITERARY",
+  "frontPrompt": "How does God answer Job in chapter 38?",
+  "backAnswer": "From a whirlwind, almost entirely with questions about the world he made. He doesn’t explain the suffering.",
+  "linkedRef": "Job 38:1"
+ },
+ {
+  "id": "card-d012-2",
+  "category": "LEXICON",
+  "frontPrompt": "Which name for God returns in Job 38:1?",
+  "backAnswer": "Yahweh. In the long debate it appears only once, in 12:9.",
+  "linkedRef": "Job 38:1"
+ },
+ {
+  "id": "card-d013-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "Who does God say spoke rightly about him: Job or his friends?",
+  "backAnswer": "Job. The friends are told to ask him to pray for them.",
+  "linkedRef": "Job 42:7"
+ },
+ {
+  "id": "card-d013-2",
+  "category": "LEXICON",
+  "frontPrompt": "Why is Job 42:6 hard to translate?",
+  "backAnswer": "The verb can mean repent, change one’s mind or be comforted, and there is no “myself” in the Hebrew.",
+  "linkedRef": "Job 42:6"
+ },
+ {
+  "id": "card-d015-1",
+  "category": "COVENANT",
+  "frontPrompt": "What three things does God promise Abram?",
+  "backAnswer": "Land, a great family, and blessing that reaches every family on earth.",
+  "linkedRef": "Genesis 12:2"
+ },
+ {
+  "id": "card-d015-2",
+  "category": "COVENANT",
+  "frontPrompt": "Who passes between the cut animals in Genesis 15?",
+  "backAnswer": "Only God, as a smoking furnace and a flaming torch. Abram does nothing, so the promise rests on God.",
+  "linkedRef": "Genesis 15:17"
+ },
+ {
+  "id": "card-d016-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "Who is the first person in the Bible to give God a name, and what is it?",
+  "backAnswer": "Hagar: “You are a God who sees.”",
+  "linkedRef": "Genesis 16:13"
+ },
+ {
+  "id": "card-d016-2",
+  "category": "COVENANT",
+  "frontPrompt": "What new names and what sign come in Genesis 17?",
+  "backAnswer": "Abram becomes Abraham and Sarai becomes Sarah. The sign is circumcision.",
+  "linkedRef": "Genesis 17:5"
+ },
+ {
+  "id": "card-d017-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What does Abraham ask God in Genesis 18:25?",
+  "backAnswer": "“Shouldn’t the Judge of all the earth do right?”",
+  "linkedRef": "Genesis 18:25"
+ },
+ {
+  "id": "card-d017-2",
+  "category": "LEXICON",
+  "frontPrompt": "What does the name Isaac mean?",
+  "backAnswer": "“He laughs.” Abraham laughed, Sarah laughed, and so would everyone who heard.",
+  "linkedRef": "Genesis 21:6"
+ },
+ {
+  "id": "card-d018-1",
+  "category": "LITERARY",
+  "frontPrompt": "What does Jewish tradition call the story of Genesis 22?",
+  "backAnswer": "The Akedah, “the binding”, from a verb used only in this story.",
+  "linkedRef": "Genesis 22:9"
+ },
+ {
+  "id": "card-d018-2",
+  "category": "LEXICON",
+  "frontPrompt": "What is the plain meaning of the verb in “Yahweh Will Provide”?",
+  "backAnswer": "“See.” God will see to it.",
+  "linkedRef": "Genesis 22:14"
+ },
+ {
+  "id": "card-d019-1",
+  "category": "LEXICON",
+  "frontPrompt": "What does the Hebrew word hesed mean?",
+  "backAnswer": "Steady, loyal love that keeps its promises. The WEB often says “loving kindness”.",
+  "linkedRef": "Genesis 24:27"
+ },
+ {
+  "id": "card-d019-2",
+  "category": "COVENANT",
+  "frontPrompt": "What is the only part of the promised land Abraham ever owns?",
+  "backAnswer": "The field and cave of Machpelah, bought as a grave for Sarah.",
+  "linkedRef": "Genesis 23:19"
+ },
+ {
+  "id": "card-d020-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What does Esau sell, and for what?",
+  "backAnswer": "His birthright, for bread and lentil stew.",
+  "linkedRef": "Genesis 25:34"
+ },
+ {
+  "id": "card-d020-2",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What does Isaac name the well nobody fights over, and why?",
+  "backAnswer": "Rehoboth: “For now Yahweh has made room for us.”",
+  "linkedRef": "Genesis 26:22"
+ },
+ {
+  "id": "card-d022-1",
+  "category": "LEXICON",
+  "frontPrompt": "What does Bethel mean?",
+  "backAnswer": "“House of God.” Jacob gave the place that name after his dream.",
+  "linkedRef": "Genesis 28:19"
+ },
+ {
+  "id": "card-d022-2",
+  "category": "LITERARY",
+  "frontPrompt": "How is Jacob paid back for tricking his father?",
+  "backAnswer": "Laban tricks him in the dark, giving him Leah instead of Rachel: the older instead of the younger.",
+  "linkedRef": "Genesis 29:25"
+ },
+ {
+  "id": "card-d023-1",
+  "category": "LITERARY",
+  "frontPrompt": "What is the “Mizpah” blessing really about?",
+  "backAnswer": "Mistrust. Laban asks God to keep an eye on Jacob while they are apart.",
+  "linkedRef": "Genesis 31:49"
+ },
+ {
+  "id": "card-d023-2",
+  "category": "PRIMARY_SOURCE",
+  "frontPrompt": "What older idea about Rachel and the household gods has been given up?",
+  "backAnswer": "That owning them gave a right to inherit, as texts from Nuzi were once thought to show.",
+  "linkedRef": "Genesis 31:19"
+ },
+ {
+  "id": "card-d024-1",
+  "category": "LEXICON",
+  "frontPrompt": "What does Peniel mean?",
+  "backAnswer": "“Face of God.” Jacob said he saw God face to face and lived.",
+  "linkedRef": "Genesis 32:30"
+ },
+ {
+  "id": "card-d024-2",
+  "category": "LITERARY",
+  "frontPrompt": "What is hidden in the word “gift” in Genesis 33:11?",
+  "backAnswer": "In Hebrew Jacob says “my blessing”. He is giving Esau back what he stole.",
+  "linkedRef": "Genesis 33:11"
+ },
+ {
+  "id": "card-d025-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What does Jacob’s household do before going back to Bethel?",
+  "backAnswer": "Puts away foreign gods, washes and changes clothes.",
+  "linkedRef": "Genesis 35:2"
+ },
+ {
+  "id": "card-d025-2",
+  "category": "TIMELINE",
+  "frontPrompt": "What is the oldest widely accepted mention of Israel outside the Bible?",
+  "backAnswer": "The Merneptah Stele, an Egyptian victory poem from about 1208 BCE.",
+  "linkedRef": "Genesis 35:10"
+ },
+ {
+  "id": "card-d026-1",
+  "category": "LITERARY",
+  "frontPrompt": "What words link Joseph’s tunic with Judah’s staff?",
+  "backAnswer": "“Examine it” or “please discern”: in Hebrew the same verb, “recognize”. Judah fools his father with it, then is caught by it.",
+  "linkedRef": "Genesis 38:25"
+ },
+ {
+  "id": "card-d026-2",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What does Judah say about Tamar in Genesis 38:26?",
+  "backAnswer": "“She is more righteous than I.”",
+  "linkedRef": "Genesis 38:26"
+ },
+ {
+  "id": "card-d027-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What does Genesis 39 say again and again about Joseph?",
+  "backAnswer": "“Yahweh was with Joseph”, in the house and in the prison.",
+  "linkedRef": "Genesis 39:21"
+ },
+ {
+  "id": "card-d027-2",
+  "category": "LEXICON",
+  "frontPrompt": "What do the names Manasseh and Ephraim mean?",
+  "backAnswer": "Manasseh sounds like “making to forget”, and Ephraim like “fruitful”.",
+  "linkedRef": "Genesis 41:51"
+ },
+ {
+  "id": "card-d029-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What do Joseph’s brothers say when trouble finds them in Egypt?",
+  "backAnswer": "“We are certainly guilty concerning our brother.” They heard him beg and wouldn’t listen.",
+  "linkedRef": "Genesis 42:21"
+ },
+ {
+  "id": "card-d029-2",
+  "category": "LITERARY",
+  "frontPrompt": "Which brother becomes the leader, and how?",
+  "backAnswer": "Judah. He offers himself as the guarantee for Benjamin.",
+  "linkedRef": "Genesis 43:9"
+ },
+ {
+  "id": "card-d030-1",
+  "category": "BOOK_THEME",
+  "frontPrompt": "What does Judah offer to do for Benjamin?",
+  "backAnswer": "Stay as a slave in his place.",
+  "linkedRef": "Genesis 44:33"
+ },
+ {
+  "id": "card-d030-2",
+  "category": "BOOK_THEME",
+  "frontPrompt": "How does Joseph hold together what his brothers did and what God did?",
+  "backAnswer": "“You sold me here,” and “God sent me before you to preserve life.” He says both.",
+  "linkedRef": "Genesis 45:5"
  }
 ]

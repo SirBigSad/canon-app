@@ -1,0 +1,326 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d027-1",
+  "card-d027-2"
+ ],
+ "dayNumber": 27,
+ "weekNumber": 4,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "But the Lord Was with Joseph",
+ "subtitle": "From prison to the palace",
+ "estimatedMinutes": 18,
+ "themes": [
+  "covenant",
+  "wisdom"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 39,
+   "testament": "OT",
+   "estimatedWords": 579
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 40,
+   "testament": "OT",
+   "estimatedWords": 538
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 41,
+   "testament": "OT",
+   "estimatedWords": 1326
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 14,
+   "testament": "OT",
+   "estimatedWords": 145
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, now in Egypt. The story doesn’t name the pharaoh, and Egyptian records don’t mention Joseph.",
+  "literaryLens": "Clothing marks each fall and rise. Follow what Joseph is wearing.",
+  "heartPostureQuestion": "Where are you waiting to be remembered?"
+ },
+ "teachBackPrompt": "What line does chapter 39 keep repeating about Joseph, and what does it not mean?",
+ "memorizationTarget": {
+  "id": "mem-week-04",
+  "weekNumber": 4,
+  "verseRef": "Genesis 28:15",
+  "preferredTranslation": "CSB",
+  "activeText": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-39-19-23",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 39,
+    "testament": "OT",
+    "estimatedWords": 128,
+    "verseStart": 19,
+    "verseEnd": 23
+   },
+   "heading": "In prison, and not alone",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "When his master heard the words of his wife, which she spoke to him, saying, “This is what your servant did to me,” his wrath was kindled. Joseph’s master took him, and put him into the prison, the place where the king’s prisoners were bound, and he was there in custody. But Yahweh was with Joseph, and showed kindness to him, and gave him favor in the sight of the keeper of the prison. The keeper of the prison committed to Joseph’s hand all the prisoners who were in the prison. Whatever they did there, he was responsible for it. The keeper of the prison didn’t look after anything that was under his hand, because Yahweh was with him; and that which he did, Yahweh made it prosper."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "kindness",
+     "lexiconId": "H2617",
+     "verseNumber": 21
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Acts 7:9-10",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "“God was with him.”"
+    },
+    {
+     "targetRef": "Psalm 105:17-19",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "A song that remembers Joseph’s chains."
+    }
+   ]
+  },
+  {
+   "id": "gen-40-5-8",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 40,
+    "testament": "OT",
+    "estimatedWords": 109,
+    "verseStart": 5,
+    "verseEnd": 8
+   },
+   "heading": "Interpretations belong to God",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "They both dreamed a dream, each man his dream, in one night, each man according to the interpretation of his dream, the cup bearer and the baker of the king of Egypt, who were bound in the prison. Joseph came in to them in the morning, and saw them, and saw that they were sad. He asked Pharaoh’s officers who were with him in custody in his master’s house, saying, “Why do you look so sad today?” They said to him, “We have dreamed a dream, and there is no one who can interpret it.” Joseph said to them, “Don’t interpretations belong to God? Please tell it to me.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "interpretations",
+     "lexiconId": "H6623",
+     "verseNumber": 8
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Daniel 2:27-28",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Daniel says much the same to another foreign king."
+    }
+   ]
+  },
+  {
+   "id": "gen-41-50-52",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 41,
+    "testament": "OT",
+    "estimatedWords": 68,
+    "verseStart": 50,
+    "verseEnd": 52
+   },
+   "heading": "Forgetting, and fruitful",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "To Joseph were born two sons before the year of famine came, whom Asenath, the daughter of Potiphera priest of On, bore to him. Joseph called the name of the firstborn Manasseh, “For”, he said, “God has made me forget all my toil, and all my father’s house.” The name of the second, he called Ephraim: “For God has made me fruitful in the land of my affliction.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "Manasseh",
+     "lexiconId": "H4519",
+     "verseNumber": 51
+    },
+    {
+     "surfaceWord": "Ephraim",
+     "lexiconId": "H669",
+     "verseNumber": 52
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 48:5",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Jacob will adopt both boys, and each becomes a tribe."
+    }
+   ]
+  },
+  {
+   "id": "psa-14-1-3",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 14,
+    "testament": "OT",
+    "estimatedWords": 68,
+    "verseStart": 1,
+    "verseEnd": 3
+   },
+   "heading": "The fool’s heart",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "The fool has said in his heart, “There is no God.” They are corrupt. They have done abominable deeds. There is no one who does good. Yahweh looked down from heaven on the children of men, to see if there were any who understood, who sought after God. They have all gone aside. They have together become corrupt. There is no one who does good, no, not one."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "fool",
+     "lexiconId": "H5036",
+     "verseNumber": 1
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Romans 3:10-12",
+     "direction": "OT_TO_NT",
+     "relationship": "QUOTATION",
+     "note": "Paul quotes it to say that everyone needs grace."
+    },
+    {
+     "targetRef": "Psalm 53:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Psalm 53 is nearly the same psalm."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-027",
+  "passageRef": "Genesis 39:1–41:57",
+  "theologicalArc": "Joseph does right and goes to prison for it. He helps a man, who forgets him for two years. All that time the story says one thing: Yahweh was with him. Being with God didn’t spare him the pit. It meant he wasn’t alone in it, and in the end it fed a nation.",
+  "christologicalConnection": "An innocent man is condemned between two prisoners, one lifted up and one lost, then raised to the king’s right hand so that people may live. The early church loved to see Jesus here.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 39:20–23 and notice “But” at the start of verse 21.",
+   "meditatioPrompt": "What might faithfulness look like in the cell you are in?",
+   "oratioPrompt": "Pray for someone in prison, and for someone falsely accused."
+  },
+  "guidedPrayer": "Lord, be with me in the pit as well as the palace. When people forget, remember me. Make me fruitful here. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 28:15",
+   "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-027",
+   "passageRef": "Genesis 39:1–41:57",
+   "eraContext": "The story knows Egypt well: linen, a signet ring, shaving before meeting the king, names like Potiphera, “he whom Ra gave”. But such details fit several periods. Dates offered for Joseph range from about 1900 to 1500 BCE, and many scholars read the story as later writing with an Egyptian setting.",
+   "literaryStructure": "Dreams come in pairs: two of Joseph’s, two in prison, two of Pharaoh’s. Garments do as well. His tunic is taken in 37 and his cloak in 39, and then he is dressed in fine linen in 41.",
+   "keyTerms": [
+    {
+     "id": "H2617",
+     "strongsNumber": "H2617",
+     "language": "HEBREW",
+     "lemma": "חֵסֵד",
+     "transliteration": "chêçêd",
+     "pronunciation": "kheh'-sed",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "steady love, loyalty",
+     "semanticRange": "kindness; by implication (towards God) piety; rarely (by opposition) reproof, or (subject.) beauty",
+     "occurrenceCount": 247,
+     "usageNote": "The hesed that Abraham’s servant thanked God for. It follows Joseph into a cell."
+    },
+    {
+     "id": "H6623",
+     "strongsNumber": "H6623",
+     "language": "HEBREW",
+     "lemma": "פִּתְרוֹן",
+     "transliteration": "pithrôwn",
+     "pronunciation": "pith-rone'",
+     "morphologyExample": "Noun · masculine · plural",
+     "partOfSpeech": "Noun",
+     "shortGloss": "meaning of a dream",
+     "semanticRange": "interpretation (of a dream)",
+     "occurrenceCount": 5,
+     "usageNote": "Found only in chapters 40 and 41. Egypt had experts and handbooks for this. Joseph says it isn’t a technique."
+    },
+    {
+     "id": "H4519",
+     "strongsNumber": "H4519",
+     "language": "HEBREW",
+     "lemma": "מְנַשֶּׁה",
+     "transliteration": "Mᵉnashsheh",
+     "pronunciation": "men-ash-sheh'",
+     "morphologyExample": "Name",
+     "partOfSpeech": "Noun",
+     "shortGloss": "making to forget",
+     "semanticRange": "Menashsheh, a grandson of Jacob, also the tribe descended from him, and its territory",
+     "occurrenceCount": 146,
+     "usageNote": "A hopeful name, and not quite true. His brothers are about to walk in."
+    },
+    {
+     "id": "H669",
+     "strongsNumber": "H669",
+     "language": "HEBREW",
+     "lemma": "אֶפְרַיִם",
+     "transliteration": "ʼEphrayim",
+     "pronunciation": "ef-rah'-yim",
+     "morphologyExample": "Name",
+     "partOfSpeech": "Noun",
+     "shortGloss": "fruitful",
+     "semanticRange": "Ephrajim, a son of Joseph; also the tribe descended from him, and its territory",
+     "occurrenceCount": 180,
+     "usageNote": "Fruit “in the land of my affliction”, not after leaving it."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-027-1",
+     "title": "The Tale of Two Brothers",
+     "corpus": "ANE",
+     "dateLabel": "Egypt, c. 1200 BCE",
+     "biblicalRef": "Genesis 39:7-20",
+     "excerptSummary": "A young man refuses his older brother’s wife. She claims he attacked her, and he has to run for his life.",
+     "sharedMotif": "The refusal and the false accusation, told in Egypt.",
+     "theologicalContrast": "It soon turns into a tale of magic and rebirth. Joseph’s reason is faithfulness: “sin against God”."
+    },
+    {
+     "id": "ps-027-2",
+     "title": "The Famine Stela",
+     "corpus": "HELLENISTIC",
+     "dateLabel": "Carved c. 200 BCE",
+     "biblicalRef": "Genesis 41:25-36",
+     "excerptSummary": "Tells of a seven-year famine under King Djoser, more than two thousand years before it was carved.",
+     "sharedMotif": "Seven lean years in Egypt, and a troubled king.",
+     "theologicalContrast": "A god is honored and the Nile returns. Joseph’s answer is storehouses."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: The Tale of Two Brothers (British Museum date and summaries; the later magic part is from memory)",
+    "Checked: The Famine Stela (Wikipedia; how it ends is from memory)"
+   ]
+  }
+ ]
+}

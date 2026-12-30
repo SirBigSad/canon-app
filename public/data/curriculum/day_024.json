@@ -1,0 +1,289 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d024-1",
+  "card-d024-2"
+ ],
+ "dayNumber": 24,
+ "weekNumber": 4,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "I Won’t Let You Go",
+ "subtitle": "Jacob wrestles, and meets Esau",
+ "estimatedMinutes": 17,
+ "themes": [
+  "covenant",
+  "grace",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 32,
+   "testament": "OT",
+   "estimatedWords": 768
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 33,
+   "testament": "OT",
+   "estimatedWords": 477
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 9,
+   "testament": "NT",
+   "estimatedWords": 1113
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, at the Jabbok, a stream east of the Jordan.",
+  "literaryLens": "Watch the word “face”. It runs from 32:20 to 33:10.",
+  "heartPostureQuestion": "What are you wrestling with that you don’t want to let go of?"
+ },
+ "teachBackPrompt": "What two “faces” does Jacob see in these chapters, and how are they linked?",
+ "memorizationTarget": {
+  "id": "mem-week-04",
+  "weekNumber": 4,
+  "verseRef": "Genesis 28:15",
+  "preferredTranslation": "CSB",
+  "activeText": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-32-22-31",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 32,
+    "testament": "OT",
+    "estimatedWords": 206,
+    "verseStart": 22,
+    "verseEnd": 31
+   },
+   "heading": "Until the breaking of the day",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "He rose up that night, and took his two wives, and his two servants, and his eleven sons, and crossed over the ford of the Jabbok. He took them, and sent them over the stream, and sent over that which he had. Jacob was left alone, and wrestled with a man there until the breaking of the day. When he saw that he didn’t prevail against him, the man touched the hollow of his thigh, and the hollow of Jacob’s thigh was strained as he wrestled. The man said, “Let me go, for the day breaks.” Jacob said, “I won’t let you go unless you bless me.” He said to him, “What is your name?” He said, “Jacob”. He said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed.” Jacob asked him, “Please tell me your name.” He said, “Why is it that you ask what my name is?” He blessed him there. Jacob called the name of the place Peniel; for he said, “I have seen God face to face, and my life is preserved.” The sun rose on him as he passed over Peniel, and he limped because of his thigh."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "wrestled",
+     "lexiconId": "H79",
+     "verseNumber": 24
+    },
+    {
+     "surfaceWord": "Israel",
+     "lexiconId": "H3478",
+     "verseNumber": 28
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Hosea 12:3-4",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "Hosea retells it, and says Jacob wept and begged for favor."
+    },
+    {
+     "targetRef": "Exodus 33:20",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Nobody can see God’s face and live. Jacob is amazed that he did."
+    }
+   ]
+  },
+  {
+   "id": "gen-33-1-11",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 33,
+    "testament": "OT",
+    "estimatedWords": 257,
+    "verseStart": 1,
+    "verseEnd": 11
+   },
+   "heading": "Esau runs",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Jacob lifted up his eyes, and looked, and, behold, Esau was coming, and with him four hundred men. He divided the children between Leah, Rachel, and the two servants. He put the servants and their children in front, Leah and her children after, and Rachel and Joseph at the rear. He himself passed over in front of them, and bowed himself to the ground seven times, until he came near to his brother. Esau ran to meet him, embraced him, fell on his neck, kissed him, and they wept. He lifted up his eyes, and saw the women and the children; and said, “Who are these with you?” He said, “The children whom God has graciously given your servant.” Then the servants came near with their children, and they bowed themselves. Leah also and her children came near, and bowed themselves. After them, Joseph came near with Rachel, and they bowed themselves. Esau said, “What do you mean by all this company which I met?” Jacob said, “To find favor in the sight of my lord.” Esau said, “I have enough, my brother; let that which you have be yours.” Jacob said, “Please, no, if I have now found favor in your sight, then receive my present at my hand, because I have seen your face, as one sees the face of God, and you were pleased with me. Please take the gift that I brought to you, because God has dealt graciously with me, and because I have enough.” He urged him, and he took it."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "gift",
+     "lexiconId": "H1293",
+     "verseNumber": 11
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Luke 15:20",
+     "direction": "OT_TO_NT",
+     "relationship": "ECHO",
+     "note": "The father in Jesus’ story also runs, falls on his neck and kisses him."
+    },
+    {
+     "targetRef": "Matthew 5:24",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "First be reconciled with your brother."
+    }
+   ]
+  },
+  {
+   "id": "mrk-9-21-27",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 9,
+    "testament": "NT",
+    "estimatedWords": 155,
+    "verseStart": 21,
+    "verseEnd": 27
+   },
+   "heading": "Help my unbelief",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "He asked his father, “How long has it been since this has come to him?” He said, “From childhood. Often it has cast him both into the fire and into the water to destroy him. But if you can do anything, have compassion on us, and help us.” Jesus said to him, “If you can believe, all things are possible to him who believes.” Immediately the father of the child cried out with tears, “I believe. Help my unbelief!” When Jesus saw that a multitude came running together, he rebuked the unclean spirit, saying to him, “You mute and deaf spirit, I command you, come out of him, and never enter him again!” After crying out and convulsing him greatly, it came out of him. The boy became like one dead, so much that most of them said, “He is dead.” But Jesus took him by the hand, and raised him up; and he arose."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "believe",
+     "lexiconId": "G4100",
+     "verseNumber": 24
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 32:26",
+     "direction": "NT_TO_OT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Two people who hold on while they are losing."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-024",
+  "passageRef": "Genesis 32:22–33:11",
+  "theologicalArc": "The night before he must face his brother, Jacob is met by someone stronger. He asks for a blessing and is asked his name. Last time, in the dark, he said he was Esau. This time he says “Jacob”. He leaves with a limp and a new name. In the morning Esau runs to him.",
+  "christologicalConnection": "The father in Mark 9 prays the way Jacob wrestles: “I believe. Help my unbelief!” Jesus doesn’t turn him away for it. Holding on is enough.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 32:26–29. Hear the question “What is your name?”",
+   "meditatioPrompt": "What honest name would you have to give?",
+   "oratioPrompt": "Pray the father’s prayer: “I believe. Help my unbelief!”"
+  },
+  "guidedPrayer": "I won’t let you go unless you bless me. Ask me my name, and I will tell the truth. Give me the courage to face the one I have wronged. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 28:15",
+   "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-024",
+   "passageRef": "Genesis 32:1–33:20",
+   "eraContext": "The stranger is called “a man” (32:24), but Jacob says he has seen God (32:30), and Hosea speaks of both God and an angel. The story leaves it unsettled. The verse on not eating the thigh sinew (32:32) explains a food custom Jews still keep.",
+   "literaryStructure": "Two meetings, both feared, both ending in grace. Jacob says “I have seen God face to face” (32:30), then tells Esau that seeing him is like seeing the face of God (33:10). The one meeting explains the other.",
+   "keyTerms": [
+    {
+     "id": "H79",
+     "strongsNumber": "H79",
+     "language": "HEBREW",
+     "lemma": "אָבַק",
+     "transliteration": "ʼâbaq",
+     "pronunciation": "aw-bak'",
+     "morphologyExample": "Verb · Niphal · imperfect, “and then” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "wrestle",
+     "semanticRange": "to bedust, i.e. grapple",
+     "occurrenceCount": 2,
+     "usageNote": "Sounds like both Jacob (Yaaqov) and Jabbok (Yabboq). The verb is used only in this story."
+    },
+    {
+     "id": "H3478",
+     "strongsNumber": "H3478",
+     "language": "HEBREW",
+     "lemma": "יִשְׂרָאֵל",
+     "transliteration": "Yisrâʼêl",
+     "pronunciation": "yis-raw-ale'",
+     "morphologyExample": "Name",
+     "partOfSpeech": "Noun",
+     "shortGloss": "Israel",
+     "semanticRange": "Jisrael, a symbolical name of Jacob; also (typically) of his posterity",
+     "occurrenceCount": 2505,
+     "usageNote": "Explained here as “he fights with God”. In form it could also mean “God fights”."
+    },
+    {
+     "id": "H1293",
+     "strongsNumber": "H1293",
+     "language": "HEBREW",
+     "lemma": "בְּרָכָה",
+     "transliteration": "Bᵉrâkâh",
+     "pronunciation": "ber-aw-kaw'",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "blessing",
+     "semanticRange": "benediction; by implication prosperity",
+     "occurrenceCount": 69,
+     "usageNote": "The Hebrew says “my blessing”, the very thing he stole. He is giving it back."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Mark 9:29",
+     "witnesses": [
+      "SIN",
+      "VAT",
+      "TR"
+     ],
+     "variantSummary": "Many Bibles read “except by prayer”. The words “and fasting”, kept in the text here, are missing from some early copies, and many think they were added by a church that valued fasting.",
+     "significance": "LOW"
+    }
+   ],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "EASTERN_ORTHODOX",
+     "label": "Eastern Orthodox",
+     "summary": "A picture of prayer that won’t give up, and of truly meeting God.",
+     "primaryEvidence": "Old homilies, and hymns of the Church that name Jacob’s struggle."
+    },
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "The Catechism calls it a symbol of prayer as a battle of faith.",
+     "primaryEvidence": "Catechism of the Catholic Church §2573."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "God wounds Jacob’s self-reliance in order to bless him. Some see Christ before his birth.",
+     "primaryEvidence": "The touch on the thigh, and Hosea 12:3–4."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "May grow from an old tale of a river spirit that must leave by daybreak, retold about Israel’s God.",
+     "primaryEvidence": "“Let me go, for the day breaks” (32:26)."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: the manuscripts of Mark 9:29 (lists of New Testament variants, for the missing words; which manuscripts lack them is from memory)",
+    "Not yet checked against a source: how the traditions are summed up here"
+   ]
+  }
+ ]
+}

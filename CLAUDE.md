@@ -26,3 +26,15 @@ A Bible-in-a-year app with two lenses, FAITH and ACADEMIC, for one person (owner
 ## Changing the plan
 
 The main reading order is `src/data/arc.ts`; `planBuilder.ts` splits it by word count and places the second readings. A change moves days under anyone already reading, so once the app is in use, don't change the plan without asking. Study packs (`public/data/curriculum/day_NNN.json`) are tied to a day's chapters and a test fails if they part.
+
+## Study notes
+
+- Written by hand in `scripts/notes/days-*.ts`, then `npm run notes` builds `public/data/curriculum/`. Never edit a built day file, except `day_001` and `day_268`, which came from the design doc. CI fails if they don't match.
+- Verse text, original words and the verses covered come from the bundled data. The builder stops if a tagged word isn't in its verse.
+- An outside source needs `ok: 'what it was checked against'`. Leave it out if it's from memory: the app then says "Not yet checked against a source". Never add `ok` without looking.
+- Quotes of six words or more in “ ” must be the WEB, word for word (tested).
+- Written so far: Days 1 to 30 (not the Grace Days) and 268. Keep ahead of the owner's reading.
+
+## Backup
+
+`src/engines/backup.ts` makes and checks the file, `BackupPanel.tsx` is the screen. A new saved key must be added to `BACKUP_KEYS`, with old backups still opening. The person's CSB file is never included. A restore keeps what it replaced under `beforeRestore`, for undo.

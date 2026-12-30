@@ -1,0 +1,278 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d011-1",
+  "card-d011-2"
+ ],
+ "dayNumber": 11,
+ "weekNumber": 2,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Here Is My Signature",
+ "subtitle": "Job rests his case, and Elihu speaks",
+ "estimatedMinutes": 17,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 31,
+   "testament": "OT",
+   "estimatedWords": 692
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 32,
+   "testament": "OT",
+   "estimatedWords": 375
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 33,
+   "testament": "OT",
+   "estimatedWords": 519
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 4,
+   "testament": "NT",
+   "estimatedWords": 857
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. In the ancient world an accused person with no witnesses could swear an oath of innocence.",
+  "literaryLens": "Count how many times Job says “if I have” in chapter 31.",
+  "heartPostureQuestion": "What would you be willing to sign your name to?"
+ },
+ "teachBackPrompt": "What kind of life does Job describe in chapter 31, and what is he trying to make God do?",
+ "memorizationTarget": {
+  "id": "mem-week-02",
+  "weekNumber": 2,
+  "verseRef": "Job 19:25",
+  "preferredTranslation": "CSB",
+  "activeText": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-31-13-23",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 31,
+    "testament": "OT",
+    "estimatedWords": 192,
+    "verseStart": 13,
+    "verseEnd": 23
+   },
+   "heading": "If I have ignored the poor",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "“If I have despised the cause of my male servant or of my female servant, when they contended with me, what then will I do when God rises up? When he visits, what will I answer him? Didn’t he who made me in the womb make him? Didn’t one fashion us in the womb? “If I have withheld the poor from their desire, or have caused the eyes of the widow to fail, or have eaten my morsel alone, and the fatherless has not eaten of it (no, from my youth he grew up with me as with a father, I have guided her from my mother’s womb); if I have seen any perish for want of clothing, or that the needy had no covering; if his heart hasn’t blessed me, if he hasn’t been warmed with my sheep’s fleece; if I have lifted up my hand against the fatherless, because I saw my help in the gate, then let my shoulder fall from the shoulder blade, and my arm be broken from the bone. For calamity from God is a terror to me. Because of his majesty, I can do nothing."
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Proverbs 14:31",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "How you treat the poor is how you treat their Maker."
+    },
+    {
+     "targetRef": "Matthew 25:35-40",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Food, clothing, a welcome. Jesus uses almost the same list."
+    }
+   ]
+  },
+  {
+   "id": "job-31-35-37",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 31,
+    "testament": "OT",
+    "estimatedWords": 61,
+    "verseStart": 35,
+    "verseEnd": 37
+   },
+   "heading": "Let the Almighty answer me",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "oh that I had one to hear me! Behold, here is my signature! Let the Almighty answer me! Let the accuser write my indictment! Surely I would carry it on my shoulder; and I would bind it to me as a crown. I would declare to him the number of my steps. as a prince would I go near to him."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "signature",
+     "lexiconId": "H8420",
+     "verseNumber": 35
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Ezekiel 9:4",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "The same word, for a mark that protects people who grieve over evil."
+    }
+   ]
+  },
+  {
+   "id": "job-33-23-28",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 33,
+    "testament": "OT",
+    "estimatedWords": 119,
+    "verseStart": 23,
+    "verseEnd": 28
+   },
+   "heading": "I have found a ransom",
+   "genre": "WISDOM",
+   "translationText": {
+    "WEB": "“If there is beside him an angel, an interpreter, one among a thousand, to show to man what is right for him; then God is gracious to him, and says, ‘Deliver him from going down to the pit, I have found a ransom.’ His flesh will be fresher than a child’s. He returns to the days of his youth. He prays to God, and he is favorable to him, so that he sees his face with joy. He restores to man his righteousness. He sings before men, and says, ‘I have sinned, and perverted that which was right, and it didn’t profit me. He has redeemed my soul from going into the pit. My life will see the light.’"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "ransom",
+     "lexiconId": "H3724",
+     "verseNumber": 24
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Mark 10:45",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Jesus says he came to give his life as a ransom."
+    }
+   ]
+  },
+  {
+   "id": "mrk-4-35-41",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 4,
+    "testament": "NT",
+    "estimatedWords": 148,
+    "verseStart": 35,
+    "verseEnd": 41
+   },
+   "heading": "Peace! Be still!",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "On that day, when evening had come, he said to them, “Let’s go over to the other side.” Leaving the multitude, they took him with them, even as he was, in the boat. Other small boats were also with him. A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled. He himself was in the stern, asleep on the cushion, and they woke him up, and told him, “Teacher, don’t you care that we are dying?” He awoke, and rebuked the wind, and said to the sea, “Peace! Be still!” The wind ceased, and there was a great calm. He said to them, “Why are you so afraid? How is it that you have no faith?” They were greatly afraid, and said to one another, “Who then is this, that even the wind and the sea obey him?”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "faith",
+     "lexiconId": "G4102",
+     "verseNumber": 40
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Psalm 107:29",
+     "direction": "NT_TO_OT",
+     "relationship": "ALLUSION",
+     "note": "In the psalm it is God who stills the storm. That is why the disciples ask who this is."
+    },
+    {
+     "targetRef": "Job 38:11",
+     "direction": "NT_TO_OT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "God tells the sea how far it may come."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-011",
+  "passageRef": "Job 31:1-40",
+  "theologicalArc": "Job’s last words are a picture of a good life, and it is very down to earth. He was fair to servants, because one God made them both. He shared his food. He didn’t gloat when an enemy fell. Then he signs his name and waits.",
+  "christologicalConnection": "The disciples ask Jesus what Job asks God: don’t you care? He doesn’t explain the storm. He stops it, and they are left with a bigger question, “Who then is this?”",
+  "lectioDivina": {
+   "lectioPrompt": "Read 31:13–15. Notice the reason Job gives.",
+   "meditatioPrompt": "Which part of Job’s list would be hardest for you to sign?",
+   "oratioPrompt": "Ask God to show you one person on your “if I have” list."
+  },
+  "guidedPrayer": "Lord of wind and sea, I am often afraid, and I often wonder if you care. Teach me to be fair and generous while I wait for you to speak. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Job 19:25",
+   "text": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-011",
+   "passageRef": "Job 31:1–33:33",
+   "eraContext": "An oath of innocence calls down a penalty on yourself if you are lying. It puts pressure on the court, because the accuser must now answer. Job is, in effect, summoning God.",
+   "literaryStructure": "Job’s words end at 31:40. Elihu, who hasn’t been mentioned before, then speaks for six chapters. Nobody replies to him, and God doesn’t name him in 42:7. Many scholars think his speeches were added later. Others think they are there to slow us down and prepare for God’s voice.",
+   "keyTerms": [
+    {
+     "id": "H8420",
+     "strongsNumber": "H8420",
+     "language": "HEBREW",
+     "lemma": "תָּו",
+     "transliteration": "tâv",
+     "pronunciation": "tawv",
+     "morphologyExample": "Noun · masculine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "mark",
+     "semanticRange": "a mark; by implication, a signature",
+     "occurrenceCount": 3,
+     "usageNote": "The name of the last Hebrew letter, taw. In old writing it was a simple cross, used like signing with an X."
+    },
+    {
+     "id": "H3724",
+     "strongsNumber": "H3724",
+     "language": "HEBREW",
+     "lemma": "כֹּפֶר",
+     "transliteration": "kôpher",
+     "pronunciation": "ko'-fer",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "ransom, price of a life",
+     "semanticRange": "properly, a cover, i.e. (literally) a village (as covered in); (specifically) bitumen (as used for coating), and the henna plant (as used for dyeing); figuratively, a redemption-price",
+     "occurrenceCount": 17,
+     "usageNote": "The payment that sets someone free. From the same family of words as “atonement”."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-011-1",
+     "title": "Book of the Dead, Spell 125",
+     "corpus": "ANE",
+     "dateLabel": "Egypt, from c. 1500 BCE",
+     "biblicalRef": "Job 31:5-34",
+     "excerptSummary": "Before the gods of judgment the dead person says a long list of wrongs they haven’t done: I have not stolen, I have not made anyone weep.",
+     "sharedMotif": "A person’s innocence stated as a list of denials.",
+     "theologicalContrast": "The Egyptian list helps a dead person pass judgment. Job says his while alive, and demands an answer."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: Book of the Dead, Spell 125"
+   ]
+  }
+ ]
+}

@@ -2,6 +2,7 @@ import { create } from 'zustand';
 import type { ChapterRef, CSBSourceMode, DailyPlanEntry, HardQuestionEntry, ReadingLens, SM2Card, SM2Quality, ThemeTag } from '../types/canon';
 import { keyOf, refOf } from '../data/books';
 import { repo } from '../db/repository';
+import { BACKUP_KEYS, makeBackup, type Backup } from '../engines/backup';
 import type { UserModule } from '../engines/csbAdapter';
 import { addDays, daysBetween, todayIso } from '../engines/dates';
 import type { DatedEntry } from '../engines/echoMatcher';
@@ -25,6 +26,8 @@ export interface Progress {
   fontSizePx: number;
   dailyNewCardCap: number;
   place: Place;
+  /** The day a backup was last made. */
+  lastBackup?: string;
 }
 export interface DrillState { stage: Stage; mastered: boolean; ownText?: string; practiced?: string }
 const START: Progress = {
@@ -39,6 +42,7 @@ interface State {
   saveEntry(e: { type: DatedEntry['type']; body: string; day: PlanDay | null; ref: string; id?: string }): void; removeEntry(id: string): void;
   park(ref: string, text: string, themes: ThemeTag[]): void; updateQuestion(id: string, p: Partial<HardQuestionEntry>): void; removeQuestion(id: string): void;
   addCard(c: Parameters<typeof newCard>[0]): void; rate(id: string, q: SM2Quality): void; setDrill(id: string, p: Partial<DrillState>): void; setModule(m: UserModule | null): Promise<void>;
+  backupText(): string; restore(b: Backup): Promise<void>; undoRestore(): Promise<void>; canUndoRestore(): Promise<boolean>;
 }
 const uid = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
 
@@ -131,6 +135,20 @@ export const useCanon = create<State>((set, get) => {
     rate(id, q) { const cards = get().cards.map((c) => (c.id === id ? review(c, q, get().today) : c)); set({ cards }); save('cards', cards); },
     setDrill(id, p) { const drills = { ...get().drills, [id]: { ...(get().drills[id] ?? { stage: 0, mastered: false }), ...p } }; set({ drills }); save('drills', drills); },
     async setModule(module) { if (module) await repo.set('module', module); else await repo.remove('module'); set({ module }); },
+    backupText: () => makeBackup(get(), new Date().toISOString()),
+    async restore(b) {
+      const { progress, entries, questions, cards, drills } = get();
+      // what's here now is kept beside it, so a restore can be undone
+      await repo.setAll({ ...b.data, beforeRestore: { progress, entries, questions, cards, drills } });
+      set({ pack: null, packDay: 0 }); await get().boot();
+    },
+    async undoRestore() {
+      const old = await repo.get<Record<string, unknown>>('beforeRestore');
+      if (!old) return;
+      await repo.setAll(Object.fromEntries(BACKUP_KEYS.map((k) => [k, old[k]]))); await repo.remove('beforeRestore');
+      set({ pack: null, packDay: 0 }); await get().boot();
+    },
+    canUndoRestore: async () => !!(await repo.get('beforeRestore')),
   };
 });
 /** The first chapter of a day not yet ticked, or its first chapter. */

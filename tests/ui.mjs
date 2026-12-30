@@ -54,6 +54,16 @@ try {
   await tap('Notes'); await see('God speaks and makes room'); await shot('notes'); await tap('John 1:14'); await see('The Word became flesh'); await shot('linked-greek-chapter');
   await tap(/^Verse 14:/); await see('Word'); await shot('verse-greek'); await tap('Close'); await tap('Back to Today');
   await tap('Notes'); await tap('Hard questions'); await tap(/How long were the days/); await tap('Living with it'); await shot('question'); await tap('Close');
+  // a backup goes out, comes back, and can be undone
+  await tap('Today'); await tap('Settings'); await see('live only on this phone');
+  const [dl] = await Promise.all([p.waitForEvent('download'), tap('Save a backup')]); await see('Backup made.');
+  const saved = JSON.parse(fs.readFileSync(await dl.path(), 'utf8')); must(saved.data.entries.length === 1 && !JSON.stringify(saved).includes('Made-up test words'), 'backup contents');
+  await p.getByLabel('Backup file').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"app":"canon","version":1,"savedAt":"2027-01-01","data":{}}') }); await see('nothing was changed');
+  saved.data.entries[0].markdownBody = 'From the backup';
+  await p.getByLabel('Backup file').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(saved)) }); await see('4 chapters read, 1 note');
+  await p.getByRole('button', { name: 'Replace with this backup' }).scrollIntoViewIfNeeded(); await shot('backup');
+  await tap('Replace with this backup'); await see('Restored.'); await tap('Undo the last restore'); await see('Back to how it was.'); await tap('Close');
+  await tap('Notes'); await tap('Journal'); await see('God speaks and makes room'); await tap('Today');
   // everything is still there after closing the app
   await p.reload(); await see('Today’s reading is done.');
   // the next day, then after four missed days

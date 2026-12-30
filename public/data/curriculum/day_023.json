@@ -1,0 +1,289 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d023-1",
+  "card-d023-2"
+ ],
+ "dayNumber": 23,
+ "weekNumber": 4,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "God Remembered Rachel",
+ "subtitle": "A family, a flock and a getaway",
+ "estimatedMinutes": 17,
+ "themes": [
+  "covenant",
+  "grace"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 30,
+   "testament": "OT",
+   "estimatedWords": 931
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 31,
+   "testament": "OT",
+   "estimatedWords": 1321
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 12,
+   "testament": "OT",
+   "estimatedWords": 140
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, at Laban’s home in Haran, in the north. Jacob stays twenty years.",
+  "literaryLens": "Every child’s name in chapter 30 tells you what the mother was feeling.",
+  "heartPostureQuestion": "Who are you comparing yourself with?"
+ },
+ "teachBackPrompt": "What does God do for Leah, for Rachel and for Jacob in these chapters?",
+ "memorizationTarget": {
+  "id": "mem-week-04",
+  "weekNumber": 4,
+  "verseRef": "Genesis 28:15",
+  "preferredTranslation": "CSB",
+  "activeText": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-30-22-24",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 30,
+    "testament": "OT",
+    "estimatedWords": 37,
+    "verseStart": 22,
+    "verseEnd": 24
+   },
+   "heading": "God remembered",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "God remembered Rachel, and God listened to her, and opened her womb. She conceived, bore a son, and said, “God has taken away my reproach.” She named him Joseph, saying, “May Yahweh add another son to me.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "remembered",
+     "lexiconId": "H2142",
+     "verseNumber": 22
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "1 Samuel 1:19",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "God remembers Hannah as well."
+    },
+    {
+     "targetRef": "Genesis 8:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "The turning point of the flood."
+    }
+   ]
+  },
+  {
+   "id": "gen-31-33-35",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 31,
+    "testament": "OT",
+    "estimatedWords": 89,
+    "verseStart": 33,
+    "verseEnd": 35
+   },
+   "heading": "Rachel hides the gods",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Laban went into Jacob’s tent, into Leah’s tent, and into the tent of the two female servants; but he didn’t find them. He went out of Leah’s tent, and entered into Rachel’s tent. Now Rachel had taken the teraphim, put them in the camel’s saddle, and sat on them. Laban felt around all the tent, but didn’t find them. She said to her father, “Don’t let my lord be angry that I can’t rise up before you; for I’m having my period.” He searched, but didn’t find the teraphim."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "teraphim",
+     "lexiconId": "H8655",
+     "verseNumber": 34
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "1 Samuel 19:13",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "David’s wife uses one to fool her father too."
+    },
+    {
+     "targetRef": "Isaiah 46:1-2",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Laughs at gods that have to be carried."
+    }
+   ]
+  },
+  {
+   "id": "gen-31-43-50",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 31,
+    "testament": "OT",
+    "estimatedWords": 164,
+    "verseStart": 43,
+    "verseEnd": 50
+   },
+   "heading": "Mizpah",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Laban answered Jacob, “The daughters are my daughters, the children are my children, the flocks are my flocks, and all that you see is mine! What can I do today to these my daughters, or to their children whom they have borne? Now come, let’s make a covenant, you and I. Let it be for a witness between me and you.” Jacob took a stone, and set it up for a pillar. Jacob said to his relatives, “Gather stones.” They took stones, and made a heap. They ate there by the heap. Laban called it Jegar Sahadutha, but Jacob called it Galeed. Laban said, “This heap is witness between me and you today.” Therefore it was named Galeed and Mizpah, for he said, “Yahweh watch between me and you, when we are absent one from another. If you afflict my daughters, or if you take wives in addition to my daughters, no man is with us; behold, God is witness between me and you.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "Mizpah",
+     "lexiconId": "H4709",
+     "verseNumber": 49
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Proverbs 15:3",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "God’s eyes are everywhere."
+    }
+   ]
+  },
+  {
+   "id": "psa-12-1-6",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 12,
+    "testament": "OT",
+    "estimatedWords": 110,
+    "verseStart": 1,
+    "verseEnd": 6
+   },
+   "heading": "Words like refined silver",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Help, Yahweh; for the godly man ceases. For the faithful fail from among the children of men. Everyone lies to his neighbor. They speak with flattering lips, and with a double heart. May Yahweh cut off all flattering lips, and the tongue that boasts, who have said, “With our tongue we will prevail. Our lips are our own. Who is lord over us?” “Because of the oppression of the weak and because of the groaning of the needy, I will now arise,” says Yahweh; “I will set him in safety from those who malign him.” Yahweh’s words are flawless words, as silver refined in a clay furnace, purified seven times."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "words",
+     "lexiconId": "H565",
+     "verseNumber": 6
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Proverbs 30:5",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "“Every word of God is flawless.”"
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-023",
+  "passageRef": "Genesis 30:1–31:55",
+  "theologicalArc": "Two sisters are caught in a contest neither chose. Twelve tribes grow out of envy, longing and love that isn’t shared equally. God doesn’t wait for a healthy family. He listens to each woman in turn, and he sees how Jacob has been worked and cheated.",
+  "christologicalConnection": "God’s people begin in a home nobody would hold up as a model. Matthew’s family tree of Jesus is full of people like this, and that is good news for the rest of us.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 31:42, where Jacob looks back over twenty years.",
+   "meditatioPrompt": "What has envy cost you, or someone near you?",
+   "oratioPrompt": "Pray for someone longing for a child, or for a home that is strained."
+  },
+  "guidedPrayer": "God who remembers, you see the one who is loved less. Heal our families. Make my words true like silver. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 28:15",
+   "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-023",
+   "passageRef": "Genesis 30:1–31:55",
+   "eraContext": "Mandrakes (30:14) were thought to help a woman conceive. The story sets the root beside God’s action, and it is Leah, who gave the mandrakes away, who has the next child. Jacob’s striped sticks also reflect old beliefs about breeding, and 31:9 gives God the credit.",
+   "literaryStructure": "A mirror of the move out: Jacob arrives with nothing, and leaves with a crowd. In 31:47 Laban names the stones in Aramaic and Jacob in Hebrew. Two families are becoming two peoples.",
+   "keyTerms": [
+    {
+     "id": "H2142",
+     "strongsNumber": "H2142",
+     "language": "HEBREW",
+     "lemma": "זָכַר",
+     "transliteration": "zâkar",
+     "pronunciation": "zaw-kar'",
+     "morphologyExample": "Verb · Qal · imperfect, “and then” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "remember, act for someone",
+     "semanticRange": "properly, to mark (so as to be recognized), i.e. to remember; by implication, to mention;  to be male",
+     "occurrenceCount": 232,
+     "usageNote": "The same words as “God remembered Noah” in 8:1. Something new is starting."
+    },
+    {
+     "id": "H8655",
+     "strongsNumber": "H8655",
+     "language": "HEBREW",
+     "lemma": "תְּרָפִים",
+     "transliteration": "tᵉrâphîym",
+     "pronunciation": "ter-aw-feme'",
+     "morphologyExample": "Noun · masculine · plural",
+     "partOfSpeech": "Particle",
+     "shortGloss": "household gods",
+     "semanticRange": "Teraphim (singular or plural) a family idol",
+     "occurrenceCount": 15,
+     "usageNote": "Small images kept in the home. The story enjoys the fact that they can be stolen and sat on."
+    },
+    {
+     "id": "H4709",
+     "strongsNumber": "H4709",
+     "language": "HEBREW",
+     "lemma": "מִצְפָּה",
+     "transliteration": "Mitspâh",
+     "pronunciation": "mits-paw'",
+     "morphologyExample": "Name",
+     "partOfSpeech": "Conjunction",
+     "shortGloss": "lookout, watchtower",
+     "semanticRange": "Mitspah, the name of two places in Palestine",
+     "occurrenceCount": 40,
+     "usageNote": "Often put on friendship jewelry. Here it is a warning between two men who don’t trust each other."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-023-1",
+     "title": "Tablets from Nuzi, on household gods",
+     "corpus": "ANE",
+     "dateLabel": "15th–14th century BCE",
+     "biblicalRef": "Genesis 31:19",
+     "excerptSummary": "Scholars once thought these texts showed that whoever held the household gods had the right to inherit, and that this explained Rachel’s theft.",
+     "sharedMotif": "Family gods passed on within the home.",
+     "theologicalContrast": "That explanation is now widely rejected. The story never says why she took them."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: Tablets from Nuzi, on household gods (Moshe Greenberg, Journal of Biblical Literature, 1962, and M. J. Selman in Themelios)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d029-1",
+  "card-d029-2"
+ ],
+ "dayNumber": 29,
+ "weekNumber": 5,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "We Are Guilty",
+ "subtitle": "The brothers come for bread",
+ "estimatedMinutes": 18,
+ "themes": [
+  "covenant",
+  "wisdom",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 42,
+   "testament": "OT",
+   "estimatedWords": 936
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 43,
+   "testament": "OT",
+   "estimatedWords": 865
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 11,
+   "testament": "NT",
+   "estimatedWords": 718
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, in a famine that reaches Canaan. About twenty years have gone by since the pit.",
+  "literaryLens": "Joseph knows them, and they don’t know him. Watch each time he goes away to cry.",
+  "heartPostureQuestion": "What old wrong still wakes you?"
+ },
+ "teachBackPrompt": "How can you tell the brothers have not forgotten what they did?",
+ "memorizationTarget": {
+  "id": "mem-week-05",
+  "weekNumber": 5,
+  "verseRef": "Genesis 50:20",
+  "preferredTranslation": "CSB",
+  "activeText": "As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-42-18-24",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 42,
+    "testament": "OT",
+    "estimatedWords": 165,
+    "verseStart": 18,
+    "verseEnd": 24
+   },
+   "heading": "He turned away and wept",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Joseph said to them the third day, “Do this, and live, for I fear God. If you are honest men, then let one of your brothers be bound in your prison; but you go, carry grain for the famine of your houses. Bring your youngest brother to me; so will your words be verified, and you won’t die.” They did so. They said to one another, “We are certainly guilty concerning our brother, in that we saw the distress of his soul, when he begged us, and we wouldn’t listen. Therefore this distress has come upon us.” Reuben answered them, saying, “Didn’t I tell you, saying, ‘Don’t sin against the child,’ and you wouldn’t listen? Therefore also, behold, his blood is required.” They didn’t know that Joseph understood them; for there was an interpreter between them. He turned himself away from them, and wept. Then he returned to them, and spoke to them, and took Simeon from among them, and bound him before their eyes."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "wept",
+     "lexiconId": "H1058",
+     "verseNumber": 24
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 37:7",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "The dream of the bowing sheaves comes true in 42:6."
+    },
+    {
+     "targetRef": "Numbers 32:23",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "“Be sure your sin will find you out.”"
+    }
+   ]
+  },
+  {
+   "id": "gen-43-8-10",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 43,
+    "testament": "OT",
+    "estimatedWords": 80,
+    "verseStart": 8,
+    "verseEnd": 10
+   },
+   "heading": "Judah gives his word",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Judah said to Israel, his father, “Send the boy with me, and we’ll get up and go, so that we may live, and not die, both we, and you, and also our little ones. I’ll be collateral for him. From my hand will you require him. If I don’t bring him to you, and set him before you, then let me bear the blame forever; for if we hadn’t delayed, surely we would have returned a second time by now.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "collateral",
+     "lexiconId": "H6148",
+     "verseNumber": 9
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Hebrews 7:22",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Jesus is called the guarantee of a better covenant."
+    },
+    {
+     "targetRef": "Philemon 1:18",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "“Put that to my account.”"
+    }
+   ]
+  },
+  {
+   "id": "mrk-11-12-25",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 11,
+    "testament": "NT",
+    "estimatedWords": 314,
+    "verseStart": 12,
+    "verseEnd": 25
+   },
+   "heading": "A fig tree and a temple",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "The next day, when they had come out from Bethany, he was hungry. Seeing a fig tree afar off having leaves, he came to see if perhaps he might find anything on it. When he came to it, he found nothing but leaves, for it was not the season for figs. Jesus told it, “May no one ever eat fruit from you again!” and his disciples heard it. They came to Jerusalem, and Jesus entered into the temple, and began to throw out those who sold and those who bought in the temple, and overthrew the money changers’ tables, and the seats of those who sold the doves. He would not allow anyone to carry a container through the temple. He taught, saying to them, “Isn’t it written, ‘My house will be called a house of prayer for all the nations?’ But you have made it a den of robbers!” The chief priests and the scribes heard it, and sought how they might destroy him. For they feared him, because all the multitude was astonished at his teaching. When evening came, he went out of the city. As they passed by in the morning, they saw the fig tree withered away from the roots. Peter, remembering, said to him, “Rabbi, look! The fig tree which you cursed has withered away.” Jesus answered them, “Have faith in God. For most certainly I tell you, whoever may tell this mountain, ‘Be taken up and cast into the sea,’ and doesn’t doubt in his heart, but believes that what he says is happening; he shall have whatever he says. Therefore I tell you, all things whatever you pray and ask for, believe that you have received them, and you shall have them. Whenever you stand praying, forgive, if you have anything against anyone; so that your Father, who is in heaven, may also forgive you your transgressions."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "forgive",
+     "lexiconId": "G863",
+     "verseNumber": 25
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Isaiah 56:7",
+     "direction": "NT_TO_OT",
+     "relationship": "QUOTATION",
+     "note": "“A house of prayer for all peoples.”"
+    },
+    {
+     "targetRef": "Jeremiah 7:11",
+     "direction": "NT_TO_OT",
+     "relationship": "QUOTATION",
+     "note": "“A den of robbers.”"
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-029",
+  "passageRef": "Genesis 42:1–43:34",
+  "theologicalArc": "Twenty years on, the brothers still hear Joseph begging. Nobody accuses them. They accuse each other. Joseph has all the power now, and we aren’t told what he will do with it. But he feeds them, and he weeps. Mercy is on its way, by a long road.",
+  "christologicalConnection": "They are given bread for nothing by the one they sold, and they don’t recognize him. Jesus, risen, was often not recognized until he broke bread.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 42:21–23. They don’t know he understands every word.",
+   "meditatioPrompt": "Is there someone whose change you would need to see before you could trust again?",
+   "oratioPrompt": "Tell God the thing you still hear yourself being asked for."
+  },
+  "guidedPrayer": "God who sees behind doors, you know what I did and what was done to me. Lead me toward forgiveness at a pace that is honest. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 50:20",
+   "text": "As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-029",
+   "passageRef": "Genesis 42:1–43:34",
+   "eraContext": "In dry years herders really did go down into Egypt for food and pasture, since the Nile didn’t depend on local rain. Officials watched the border, so a charge of spying wasn’t strange. Hebrew has a pun here: “grain” is shever, and the verb “break” sounds just like it.",
+   "literaryStructure": "Joseph sets up a test that repeats the first crime. A favorite son of Rachel, money in the sacks, and a chance to go home without him. Reuben’s rash offer in 42:37 fails, and Judah’s simple pledge in 43:9 works. From here on he leads.",
+   "keyTerms": [
+    {
+     "id": "H1058",
+     "strongsNumber": "H1058",
+     "language": "HEBREW",
+     "lemma": "בָּכָה",
+     "transliteration": "bâkâh",
+     "pronunciation": "baw-kaw'",
+     "morphologyExample": "Verb · Qal · imperfect, “and then” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "weep",
+     "semanticRange": "to weep; generally to bemoan",
+     "occurrenceCount": 114,
+     "usageNote": "The first of several times. The hard questions come from someone who is crying behind the door."
+    },
+    {
+     "id": "H6148",
+     "strongsNumber": "H6148",
+     "language": "HEBREW",
+     "lemma": "עָרַב",
+     "transliteration": "ʻârab",
+     "pronunciation": "aw-rab'",
+     "morphologyExample": "Verb · Qal · imperfect · 1st person · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "stand as a guarantee",
+     "semanticRange": "to braid, i.e. intermix; technically, to traffic (as if by barter); also or give to be security (as a kind of exchange)",
+     "occurrenceCount": 22,
+     "usageNote": "He puts himself up for Benjamin. The matching noun is the “pledge” he once left with Tamar."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Joseph is a type of Christ, who feeds those who rejected him.",
+     "primaryEvidence": "Early writers such as Ambrose, who wrote a book on Joseph."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Stresses conscience: God uses hardship to bring sin into the open.",
+     "primaryEvidence": "The brothers’ words in 42:21 and 42:28."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "Often read as a carefully made short novel, with a wise man at its center.",
+     "primaryEvidence": "Few appearances of God, and likenesses with Proverbs and Daniel."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: how the traditions are summed up here"
+   ]
+  }
+ ]
+}

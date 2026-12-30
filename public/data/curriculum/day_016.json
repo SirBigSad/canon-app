@@ -1,0 +1,288 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d016-1",
+  "card-d016-2"
+ ],
+ "dayNumber": 16,
+ "weekNumber": 3,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "The God Who Sees",
+ "subtitle": "Hagar, and a new name",
+ "estimatedMinutes": 16,
+ "themes": [
+  "covenant",
+  "grace",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 16,
+   "testament": "OT",
+   "estimatedWords": 380
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 17,
+   "testament": "OT",
+   "estimatedWords": 652
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 6,
+   "testament": "NT",
+   "estimatedWords": 1244
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors. A wife without children could give her servant to her husband, and the child would count as hers.",
+  "literaryLens": "Notice who calls Hagar by name. Abram and Sarai never do.",
+  "heartPostureQuestion": "Where do you feel unseen?"
+ },
+ "teachBackPrompt": "How does Hagar’s name for God fit what happened to her?",
+ "memorizationTarget": {
+  "id": "mem-week-03",
+  "weekNumber": 3,
+  "verseRef": "Genesis 12:2",
+  "preferredTranslation": "CSB",
+  "activeText": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-16-7-14",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 16,
+    "testament": "OT",
+    "estimatedWords": 180,
+    "verseStart": 7,
+    "verseEnd": 14
+   },
+   "heading": "Found by a spring",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Yahweh’s angel found her by a fountain of water in the wilderness, by the fountain on the way to Shur. He said, “Hagar, Sarai’s servant, where did you come from? Where are you going?” She said, “I am fleeing from the face of my mistress Sarai.” Yahweh’s angel said to her, “Return to your mistress, and submit yourself under her hands.” Yahweh’s angel said to her, “I will greatly multiply your offspring, that they will not be counted for multitude.” Yahweh’s angel said to her, “Behold, you are with child, and will bear a son. You shall call his name Ishmael, because Yahweh has heard your affliction. He will be like a wild donkey among men. His hand will be against every man, and every man’s hand against him. He will live opposed to all of his brothers.” She called the name of Yahweh who spoke to her, “You are a God who sees,” for she said, “Have I even stayed alive after seeing him?” Therefore the well was called Beer Lahai Roi. Behold, it is between Kadesh and Bered."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "sees",
+     "lexiconId": "H7210",
+     "verseNumber": 13
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 21:17-19",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "God will hear and see her in the desert a second time."
+    },
+    {
+     "targetRef": "Galatians 4:22-26",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Paul uses Hagar and Sarah as a picture of slavery and freedom."
+    }
+   ]
+  },
+  {
+   "id": "gen-17-1-8",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 17,
+    "testament": "OT",
+    "estimatedWords": 176,
+    "verseStart": 1,
+    "verseEnd": 8
+   },
+   "heading": "A father of many nations",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "When Abram was ninety-nine years old, Yahweh appeared to Abram and said to him, “I am God Almighty. Walk before me and be blameless. I will make my covenant between me and you, and will multiply you exceedingly.” Abram fell on his face. God talked with him, saying, “As for me, behold, my covenant is with you. You will be the father of a multitude of nations. Your name will no more be called Abram, but your name will be Abraham; for I have made you the father of a multitude of nations. I will make you exceedingly fruitful, and I will make nations of you. Kings will come out of you. I will establish my covenant between me and you and your offspring after you throughout their generations for an everlasting covenant, to be a God to you and to your offspring after you. I will give to you, and to your offspring after you, the land where you are traveling, all the land of Canaan, for an everlasting possession. I will be their God.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "Almighty",
+     "lexiconId": "H7706",
+     "verseNumber": 1
+    },
+    {
+     "surfaceWord": "blameless",
+     "lexiconId": "H8549",
+     "verseNumber": 1
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Romans 4:10-11",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Paul points out that Abraham was counted righteous before he was circumcised."
+    },
+    {
+     "targetRef": "Exodus 6:3",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "God tells Moses that he was known to the ancestors as God Almighty."
+    }
+   ]
+  },
+  {
+   "id": "mrk-6-34-44",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 6,
+    "testament": "NT",
+    "estimatedWords": 220,
+    "verseStart": 34,
+    "verseEnd": 44
+   },
+   "heading": "Sheep without a shepherd",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "Jesus came out, saw a great multitude, and he had compassion on them, because they were like sheep without a shepherd, and he began to teach them many things. When it was late in the day, his disciples came to him, and said, “This place is deserted, and it is late in the day. Send them away, that they may go into the surrounding country and villages, and buy themselves bread, for they have nothing to eat.” But he answered them, “You give them something to eat.” They asked him, “Shall we go and buy two hundred denarii worth of bread, and give them something to eat?” He said to them, “How many loaves do you have? Go see.” When they knew, they said, “Five, and two fish.” He commanded them that everyone should sit down in groups on the green grass. They sat down in ranks, by hundreds and by fifties. He took the five loaves and the two fish, and looking up to heaven, he blessed and broke the loaves, and he gave to his disciples to set before them, and he divided the two fish among them all. They all ate, and were filled. They took up twelve baskets full of broken pieces and also of the fish. Those who ate the loaves were five thousand men."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "compassion",
+     "lexiconId": "G4697",
+     "verseNumber": 34
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Numbers 27:17",
+     "direction": "NT_TO_OT",
+     "relationship": "ALLUSION",
+     "note": "Moses asked God not to leave Israel like sheep without a shepherd."
+    },
+    {
+     "targetRef": "Psalm 23:2",
+     "direction": "NT_TO_OT",
+     "relationship": "ECHO",
+     "note": "Mark mentions that the grass is green."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-016",
+  "passageRef": "Genesis 16:1-16",
+  "theologicalArc": "Tired of waiting, Abram and Sarai use another person to make God’s promise happen, and she suffers for it. God goes looking for her. A foreign slave, pregnant and running, is the first person to give God a name: the God who sees me.",
+  "christologicalConnection": "Jesus sees a hungry crowd and is moved. Mark uses for him the picture the prophets kept for God: the shepherd who feeds his scattered sheep.",
+  "lectioDivina": {
+   "lectioPrompt": "Read the two questions the angel asks Hagar in 16:8.",
+   "meditatioPrompt": "Who has paid for one of your shortcuts?",
+   "oratioPrompt": "Answer those two questions for yourself: where have you come from, and where are you going?"
+  },
+  "guidedPrayer": "God who sees me, thank you for finding people by the road. Open my eyes to whoever I have stopped seeing. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 12:2",
+   "text": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-016",
+   "passageRef": "Genesis 16:1–17:27",
+   "eraContext": "Laws and contracts from Mesopotamia describe a wife giving a servant to her husband so as to have children, and the quarrels that could follow. The story’s first hearers would have known the custom. They would also have heard the irony: an Egyptian mistreated by Israel’s ancestors.",
+   "literaryStructure": "Chapter 16 uses the name Yahweh, and chapter 17 mostly says God. Many scholars take 17 as the work of Priestly writers, who care about covenants, dates and signs. It is one of the main examples used for the theory that Genesis weaves together several sources.",
+   "keyTerms": [
+    {
+     "id": "H7210",
+     "strongsNumber": "H7210",
+     "language": "HEBREW",
+     "lemma": "רֳאִי",
+     "transliteration": "rŏʼîy",
+     "pronunciation": "ro-ee'",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "seeing",
+     "semanticRange": "sight, whether abstractly (vision) or concretely (a spectacle)",
+     "occurrenceCount": 5,
+     "usageNote": "Hagar gives God this name. She is the first person in the Bible to name him."
+    },
+    {
+     "id": "H7706",
+     "strongsNumber": "H7706",
+     "language": "HEBREW",
+     "lemma": "שַׁדַּי",
+     "transliteration": "Shadday",
+     "pronunciation": "shad-dah'-ee",
+     "morphologyExample": "Name",
+     "partOfSpeech": "Noun",
+     "shortGloss": "Shaddai, a name for God",
+     "semanticRange": "the Almighty",
+     "occurrenceCount": 48,
+     "usageNote": "“El Shaddai”. “Almighty” follows the old Greek and Latin. The first meaning is unknown. “God of the mountain” is one guess."
+    },
+    {
+     "id": "H8549",
+     "strongsNumber": "H8549",
+     "language": "HEBREW",
+     "lemma": "תָּמִים",
+     "transliteration": "tâmîym",
+     "pronunciation": "taw-meem'",
+     "morphologyExample": "Adjective · masculine · singular",
+     "partOfSpeech": "Adjective",
+     "shortGloss": "whole, complete",
+     "semanticRange": "entire (literally, figuratively or morally); also (as noun) integrity, truth",
+     "occurrenceCount": 91,
+     "usageNote": "The word later used for an animal without any fault, fit for sacrifice."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-016-1",
+     "title": "Laws of Hammurabi, section 146",
+     "corpus": "ANE",
+     "dateLabel": "c. 1750 BCE",
+     "biblicalRef": "Genesis 16:2-6",
+     "excerptSummary": "If a wife gives her husband a slave who bears children and then claims to be her equal, the wife may not sell her but may treat her as a slave again.",
+     "sharedMotif": "The same custom, and the same quarrel.",
+     "theologicalContrast": "The law protects the household. In Genesis, God goes after the slave."
+    }
+   ],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Circumcision was the sign of the old covenant, and baptism fulfills it.",
+     "primaryEvidence": "Colossians 2:11–12 puts the two side by side."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Reformed churches baptize children on the ground of this covenant sign. Baptists read the sign differently and baptize only believers.",
+     "primaryEvidence": "Genesis 17:7, “you and your offspring”, set beside the New Testament’s calls to believe."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "The sign mattered most in exile in Babylon, where neighbors didn’t circumcise and it marked who belonged.",
+     "primaryEvidence": "The style and concerns of the Priestly passages."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: Laws of Hammurabi, section 146; how the traditions are summed up here"
+   ]
+  }
+ ]
+}

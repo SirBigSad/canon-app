@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { importModule } from '../../engines/csbAdapter';
 import { useCanon } from '../../store/useCanonStore';
+import { BackupPanel } from './BackupPanel';
 import { Sheet } from './Sheet';
 export function TextSource() {
   const { progress, set, module, setModule } = useCanon();
@@ -37,6 +38,7 @@ export function SettingsSheet({ onClose }: { onClose: () => void }) {
       <h3 style={{ margin: '24px 0 12px' }}>Day 1</h3>
       <input type="date" aria-label="Start date" max={today} value={progress.planStartDate ?? today} onChange={(e) => { if (e.target.value && e.target.value <= today) set({ planStartDate: e.target.value }); }} />
       <p className="small dim">Changing this moves the whole plan. Chapters you’ve read stay ticked.</p>
+      <h3 style={{ margin: '24px 0 12px' }}>Backup</h3><BackupPanel />
       <h3 style={{ margin: '24px 0 12px' }}>Credits</h3>
       <p className="small dim">World English Bible, King James Version and American Standard Version: public domain. Hebrew and Greek words from STEP Bible (www.STEPBible.org), CC BY 4.0, shortened here. Dictionary: Strong’s, from Open Scriptures, CC BY-SA. Related passages: OpenBible.info, CC BY.</p>
     </Sheet>

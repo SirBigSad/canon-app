@@ -1,0 +1,265 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d010-1",
+  "card-d010-2"
+ ],
+ "dayNumber": 10,
+ "weekNumber": 2,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Where Is Wisdom Found?",
+ "subtitle": "A poem in the middle of the argument",
+ "estimatedMinutes": 16,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 25,
+   "testament": "OT",
+   "estimatedWords": 82
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 26,
+   "testament": "OT",
+   "estimatedWords": 203
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 27,
+   "testament": "OT",
+   "estimatedWords": 376
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 28,
+   "testament": "OT",
+   "estimatedWords": 438
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 29,
+   "testament": "OT",
+   "estimatedWords": 391
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 30,
+   "testament": "OT",
+   "estimatedWords": 506
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 5,
+   "testament": "OT",
+   "estimatedWords": 235
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. The poem in chapter 28 knows a lot about mining.",
+  "literaryLens": "Chapter 28 is calm where everything around it is loud. Ask why it is here.",
+  "heartPostureQuestion": "What do you dig for hardest?"
+ },
+ "teachBackPrompt": "According to Job 28, where can’t wisdom be found, and what does God say it is?",
+ "memorizationTarget": {
+  "id": "mem-week-02",
+  "weekNumber": 2,
+  "verseRef": "Job 19:25",
+  "preferredTranslation": "CSB",
+  "activeText": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-26-7-14",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 26,
+    "testament": "OT",
+    "estimatedWords": 131,
+    "verseStart": 7,
+    "verseEnd": 14
+   },
+   "heading": "The edges of his ways",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "He stretches out the north over empty space, and hangs the earth on nothing. He binds up the waters in his thick clouds, and the cloud is not burst under them. He encloses the face of his throne, and spreads his cloud on it. He has described a boundary on the surface of the waters, and to the confines of light and darkness. The pillars of heaven tremble and are astonished at his rebuke. He stirs up the sea with his power, and by his understanding he strikes through Rahab. By his Spirit the heavens are garnished. His hand has pierced the swift serpent. Behold, these are but the outskirts of his ways. How small a whisper do we hear of him! But the thunder of his power who can understand?”"
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Isaiah 27:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Names Leviathan with the same rare words for the “swift” or fleeing serpent."
+    }
+   ]
+  },
+  {
+   "id": "job-28-20-28",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 28,
+    "testament": "OT",
+    "estimatedWords": 135,
+    "verseStart": 20,
+    "verseEnd": 28
+   },
+   "heading": "God knows the way to it",
+   "genre": "WISDOM",
+   "translationText": {
+    "WEB": "Where then does wisdom come from? Where is the place of understanding? Seeing it is hidden from the eyes of all living, and kept close from the birds of the sky. Destruction and Death say, ‘We have heard a rumor of it with our ears.’ “God understands its way, and he knows its place. For he looks to the ends of the earth, and sees under the whole sky. He establishes the force of the wind. Yes, he measures out the waters by measure. When he made a decree for the rain, and a way for the lightning of the thunder, then he saw it, and declared it. He established it, yes, and searched it out. To man he said, ‘Behold, the fear of the Lord, that is wisdom. To depart from evil is understanding.’”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "wisdom",
+     "lexiconId": "H2451",
+     "verseNumber": 28
+    },
+    {
+     "surfaceWord": "fear",
+     "lexiconId": "H3374",
+     "verseNumber": 28
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Proverbs 9:10",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "The motto of Israel’s wisdom teachers."
+    },
+    {
+     "targetRef": "1 Corinthians 1:24",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Paul calls Christ the wisdom of God."
+    }
+   ]
+  },
+  {
+   "id": "psa-5-1-7",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 5,
+    "testament": "OT",
+    "estimatedWords": 121,
+    "verseStart": 1,
+    "verseEnd": 7
+   },
+   "heading": "A morning prayer",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Give ear to my words, Yahweh. Consider my meditation. Listen to the voice of my cry, my King and my God; for I pray to you. Yahweh, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly. For you are not a God who has pleasure in wickedness. Evil can’t live with you. The arrogant will not stand in your sight. You hate all workers of iniquity. You will destroy those who speak lies. Yahweh abhors the bloodthirsty and deceitful man. But as for me, in the abundance of your loving kindness I will come into your house. I will bow toward your holy temple in reverence of you."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "loving kindness",
+     "lexiconId": "H2617",
+     "verseNumber": 7
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Psalm 130:6",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Watching for God as guards watch for morning."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-010",
+  "passageRef": "Job 28:1-28",
+  "theologicalArc": "People can dig silver out of the dark, but no mine reaches wisdom. God knows where it is, and what he gives us is a way to walk: to honor him, and turn from evil. That is just how Job was described on page one.",
+  "christologicalConnection": "The New Testament says that all the treasures of wisdom are hidden in Christ (Colossians 2:3). What we couldn’t dig up came to us.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 28:12, 20 and 28. A question, the question again, an answer.",
+   "meditatioPrompt": "Where are you trying to figure out what you have really been asked to trust?",
+   "oratioPrompt": "Ask for wisdom for one decision, and for patience if it comes slowly."
+  },
+  "guidedPrayer": "God, I hear only a whisper of you, and it is enough to live on. In the morning I set my requests before you and watch. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Job 19:25",
+   "text": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-010",
+   "passageRef": "Job 25:1–30:31",
+   "eraContext": "Wisdom writing was an international craft, shared by Egypt, Babylon and Israel. In chapter 29 Job remembers an elder’s life: his seat at the city gate, and people falling silent when he spoke. Chapter 30 shows how complete the fall has been.",
+   "literaryStructure": "Chapter 28 has no clear speaker. It may be Job, or the narrator stepping in between the debate and Job’s last speech. Its refrain (verses 12 and 20) splits it into three parts: what mining can find, what money can’t buy, and what God knows.",
+   "keyTerms": [
+    {
+     "id": "H2451",
+     "strongsNumber": "H2451",
+     "language": "HEBREW",
+     "lemma": "חׇכְמָה",
+     "transliteration": "chokmâh",
+     "pronunciation": "khok-maw'",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "wisdom, skill",
+     "semanticRange": "wisdom (in a good sense)",
+     "occurrenceCount": 153,
+     "usageNote": "Practical as well as deep. The same word is used of skilled craftsmen in Exodus."
+    },
+    {
+     "id": "H3374",
+     "strongsNumber": "H3374",
+     "language": "HEBREW",
+     "lemma": "יִרְאָה",
+     "transliteration": "yirʼâh",
+     "pronunciation": "yir-aw'",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "fear, awe, reverence",
+     "semanticRange": "fear (also used as infinitive); morally, reverence",
+     "occurrenceCount": 45,
+     "usageNote": "Not terror. Taking God seriously enough to change how you live."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-010-1",
+     "title": "The Baal Cycle, from Ugarit",
+     "corpus": "ANE",
+     "dateLabel": "c. 1400–1200 BCE",
+     "biblicalRef": "Job 26:12-13",
+     "excerptSummary": "The storm god Baal is said to have struck down Litan, a twisting, fleeing serpent.",
+     "sharedMotif": "Litan is the same name as Leviathan, and the descriptions of the serpent match, most closely in Isaiah 27:1.",
+     "theologicalContrast": "Baal fights rivals to win his place. In Job the sea and the serpent are never God’s equals, and all of it is only the “outskirts of his ways”."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: The Baal Cycle, from Ugarit (several summaries comparing it with Isaiah 27:1; the link with Job 26:13 is only mentioned in passing)"
+   ]
+  }
+ ]
+}

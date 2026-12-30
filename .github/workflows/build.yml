@@ -19,6 +19,8 @@ jobs:
       - run: npm ci
       - name: Every chapter exactly once, and all the tests
         run: npm run verify && npm test
+      - name: The study notes match their source
+        run: npm run notes && git diff --exit-code public/data/curriculum
       - run: npm run build
       - name: Click through the app at two phone sizes
         run: |

@@ -1,0 +1,307 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d004-1",
+  "card-d004-2"
+ ],
+ "dayNumber": 4,
+ "weekNumber": 1,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Does Job Fear God for Nothing?",
+ "subtitle": "The question behind the book of Job",
+ "estimatedMinutes": 18,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 1,
+   "testament": "OT",
+   "estimatedWords": 622
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 2,
+   "testament": "OT",
+   "estimatedWords": 369
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 3,
+   "testament": "OT",
+   "estimatedWords": 427
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 4,
+   "testament": "OT",
+   "estimatedWords": 318
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 1,
+   "testament": "NT",
+   "estimatedWords": 871
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s, outside Israel, in the land of Uz. When it was written is widely debated.",
+  "literaryLens": "You will know something Job never finds out. Keep hold of it.",
+  "heartPostureQuestion": "Would you still want God if he gave you nothing?"
+ },
+ "teachBackPrompt": "What does the accuser say about why Job serves God, and why does it matter?",
+ "memorizationTarget": {
+  "id": "mem-week-01",
+  "weekNumber": 1,
+  "verseRef": "Genesis 1:1",
+  "preferredTranslation": "CSB",
+  "activeText": "In the beginning, God created the heavens and the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-1-6-12",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 1,
+    "testament": "OT",
+    "estimatedWords": 182,
+    "verseStart": 6,
+    "verseEnd": 12
+   },
+   "heading": "The question in heaven",
+   "genre": "WISDOM",
+   "translationText": {
+    "WEB": "Now on the day when God’s sons came to present themselves before Yahweh, Satan also came among them. Yahweh said to Satan, “Where have you come from?” Then Satan answered Yahweh, and said, “From going back and forth in the earth, and from walking up and down in it.” Yahweh said to Satan, “Have you considered my servant, Job? For there is no one like him in the earth, a blameless and an upright man, one who fears God, and turns away from evil.” Then Satan answered Yahweh, and said, “Does Job fear God for nothing? Haven’t you made a hedge around him, and around his house, and around all that he has, on every side? You have blessed the work of his hands, and his substance is increased in the land. But stretch out your hand now, and touch all that he has, and he will renounce you to your face.” Yahweh said to Satan, “Behold, all that he has is in your power. Only on himself don’t stretch out your hand.” So Satan went out from the presence of Yahweh."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "Satan",
+     "lexiconId": "H7854",
+     "verseNumber": 6
+    },
+    {
+     "surfaceWord": "blameless",
+     "lexiconId": "H8535",
+     "verseNumber": 8
+    },
+    {
+     "surfaceWord": "nothing",
+     "lexiconId": "H2600",
+     "verseNumber": 9
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Zechariah 3:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "The accuser stands in God’s court there too."
+    },
+    {
+     "targetRef": "James 5:11",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "The New Testament remembers Job for his endurance."
+    }
+   ]
+  },
+  {
+   "id": "job-3-1-10",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 3,
+    "testament": "OT",
+    "estimatedWords": 181,
+    "verseStart": 1,
+    "verseEnd": 10
+   },
+   "heading": "Job curses his birthday",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "After this Job opened his mouth, and cursed the day of his birth. Job answered: “Let the day perish in which I was born, the night which said, ‘There is a boy conceived.’ Let that day be darkness. Don’t let God from above seek for it, neither let the light shine on it. Let darkness and the shadow of death claim it for their own. Let a cloud dwell on it. Let all that makes black the day terrify it. As for that night, let thick darkness seize on it. Let it not rejoice among the days of the year. Let it not come into the number of the months. Behold, let that night be barren. Let no joyful voice come therein. Let them curse it who curse the day, who are ready to rouse up leviathan. Let the stars of its twilight be dark. Let it look for light, but have none, neither let it see the eyelids of the morning, because it didn’t shut up the doors of my mother’s womb, nor did it hide trouble from my eyes."
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Jeremiah 20:14-18",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "A prophet says almost the same thing, and it stays in the Bible."
+    },
+    {
+     "targetRef": "Genesis 1:3",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "“Let that day be darkness” turns “Let there be light” around."
+    }
+   ]
+  },
+  {
+   "id": "mrk-1-40-42",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 1,
+    "testament": "NT",
+    "estimatedWords": 62,
+    "verseStart": 40,
+    "verseEnd": 42
+   },
+   "heading": "Jesus touches a leper",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "A leper came to him, begging him, kneeling down to him, and saying to him, “If you want to, you can make me clean.” Being moved with compassion, he stretched out his hand, and touched him, and said to him, “I want to. Be made clean.” When he had said this, immediately the leprosy departed from him, and he was made clean."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "compassion",
+     "lexiconId": "G4697",
+     "verseNumber": 41
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Leviticus 13:45",
+     "direction": "NT_TO_OT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Someone with this disease had to live apart. Jesus touches him before he heals him."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-004",
+  "passageRef": "Job 1:1–4:21",
+  "theologicalArc": "Job loses everything and worships. Then, after seven silent days, he curses the day he was born. The book keeps both. Faith here has room for a torn robe and for terrible words.",
+  "christologicalConnection": "Mark opens with God’s beloved Son driven straight into the wilderness to be tested. Like Job, Jesus suffers without having earned it. Unlike Job, he chooses to.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 2:11–13. The friends’ best moment is the week they say nothing.",
+   "meditatioPrompt": "Who near you needs company more than answers?",
+   "oratioPrompt": "Tell God one true thing you have been too polite to say."
+  },
+  "guidedPrayer": "Father, some days I bless your name, and some days I can only sit in the ashes. Be with me in both. Make me a friend who stays. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 1:1",
+   "text": "In the beginning, God created the heavens and the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-004",
+   "passageRef": "Job 1:1–4:21",
+   "eraContext": "Job is not an Israelite, and no king, law or temple is mentioned. The setting feels very old. The Hebrew is hard and rare, and guesses for its date run across several centuries, many of them around the 6th to 4th BCE.",
+   "literaryStructure": "Plain prose opens and closes the book (chapters 1–2 and 42:7–17). In between is poetry: Job, three friends in turn, a younger man called Elihu, and then God.",
+   "keyTerms": [
+    {
+     "id": "H7854",
+     "strongsNumber": "H7854",
+     "language": "HEBREW",
+     "lemma": "שָׂטָן",
+     "transliteration": "sâṭân",
+     "pronunciation": "saw-tawn'",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Particle",
+     "shortGloss": "adversary, accuser",
+     "semanticRange": "an opponent; especially (with the article prefixed) Satan, the arch-enemy of good",
+     "occurrenceCount": 27,
+     "usageNote": "The Hebrew has “the” in front: “the accuser”. Here it works like a job title more than a name."
+    },
+    {
+     "id": "H8535",
+     "strongsNumber": "H8535",
+     "language": "HEBREW",
+     "lemma": "תָּם",
+     "transliteration": "tâm",
+     "pronunciation": "tawm",
+     "morphologyExample": "Adjective · masculine · singular",
+     "partOfSpeech": "Adjective",
+     "shortGloss": "whole, sound, blameless",
+     "semanticRange": "complete; usually (morally) pious; specifically, gentle, dear",
+     "occurrenceCount": 15,
+     "usageNote": "Not sinless. A person of one piece, the same inside and out."
+    },
+    {
+     "id": "H2600",
+     "strongsNumber": "H2600",
+     "language": "HEBREW",
+     "lemma": "חִנָּם",
+     "transliteration": "chinnâm",
+     "pronunciation": "khin-nawm'",
+     "morphologyExample": "Adverb",
+     "partOfSpeech": "Particle",
+     "shortGloss": "for nothing, without cause",
+     "semanticRange": "gratis, i.e. devoid of cost, reason or advantage",
+     "occurrenceCount": 32,
+     "usageNote": "The question the book turns on. God uses the same word in 2:3, where Job is ruined “without cause”."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Job 1:5",
+     "witnesses": [
+      "MT"
+     ],
+     "variantSummary": "Where English says “renounced” or “curse” God (1:5, 1:11, 2:5, 2:9), the Hebrew word is actually “bless”. It is a polite way of not writing the real word beside God’s name. You can see it by tapping the verse in the Academic view.",
+     "significance": "LOW"
+    },
+    {
+     "verseRef": "Mark 1:1",
+     "witnesses": [
+      "SIN",
+      "VAT"
+     ],
+     "variantSummary": "The first scribe of Codex Sinaiticus left out “the Son of God”, and a corrector added it. Most manuscripts have it. Scholars are divided on whether it was dropped by accident or added later.",
+     "significance": "MODERATE"
+    },
+    {
+     "verseRef": "Mark 1:41",
+     "witnesses": [
+      "SIN",
+      "VAT"
+     ],
+     "variantSummary": "Nearly every manuscript says Jesus was moved with compassion. Codex Bezae and a few Latin copies say he was angry. Some scholars prefer “angry”, because a scribe would more easily soften it than invent it.",
+     "significance": "MODERATE"
+    }
+   ],
+   "primarySources": [
+    {
+     "id": "ps-004-1",
+     "title": "Ludlul bēl nēmeqi (“I will praise the lord of wisdom”)",
+     "corpus": "ANE",
+     "dateLabel": "c. 1300 BCE",
+     "biblicalRef": "Job 1:13-22",
+     "excerptSummary": "A Babylonian official loses his standing, health and friends though he has been faithful, and is at last healed by the god Marduk.",
+     "sharedMotif": "A good man suffers and can’t see why.",
+     "theologicalContrast": "The Babylonian is mostly one man speaking. Job argues with friends, and then God himself answers."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: the manuscripts of Job 1:5 (the original words in this app)",
+    "Checked: the manuscripts of Mark 1:1 (Bible History Daily and the list of variants in Mark)",
+    "Checked: the manuscripts of Mark 1:41 (the NET Bible note and Biblical Archaeology)",
+    "Checked: Ludlul bēl nēmeqi (“I will praise the lord of wisdom”) (worldhistory.org; that it has no debate with friends is from memory)"
+   ]
+  }
+ ]
+}

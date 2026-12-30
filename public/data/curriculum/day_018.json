@@ -1,0 +1,325 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d018-1",
+  "card-d018-2"
+ ],
+ "dayNumber": 18,
+ "weekNumber": 3,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Here I Am",
+ "subtitle": "Isaac is born, and Abraham is tested",
+ "estimatedMinutes": 18,
+ "themes": [
+  "covenant",
+  "grace",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 20,
+   "testament": "OT",
+   "estimatedWords": 477
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 21,
+   "testament": "OT",
+   "estimatedWords": 733
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 22,
+   "testament": "OT",
+   "estimatedWords": 560
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 7,
+   "testament": "NT",
+   "estimatedWords": 771
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors. Some peoples nearby did sacrifice children, and Israel’s law strongly forbids it.",
+  "literaryLens": "In chapter 22, watch how often you read “father”, “son” and “together”.",
+  "heartPostureQuestion": "What gift do you hold so tightly that you fear losing it?"
+ },
+ "teachBackPrompt": "What are we told in the first line of chapter 22 that Abraham isn’t, and how does that change the story?",
+ "memorizationTarget": {
+  "id": "mem-week-03",
+  "weekNumber": 3,
+  "verseRef": "Genesis 12:2",
+  "preferredTranslation": "CSB",
+  "activeText": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-21-14-20",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 21,
+    "testament": "OT",
+    "estimatedWords": 205,
+    "verseStart": 14,
+    "verseEnd": 20
+   },
+   "heading": "God hears the boy",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Abraham rose up early in the morning, and took bread and a container of water, and gave it to Hagar, putting it on her shoulder; and gave her the child, and sent her away. She departed, and wandered in the wilderness of Beersheba. The water in the container was spent, and she put the child under one of the shrubs. She went and sat down opposite him, a good way off, about a bow shot away. For she said, “Don’t let me see the death of the child.” She sat opposite him, and lifted up her voice, and wept. God heard the voice of the boy. The angel of God called to Hagar out of the sky, and said to her, “What troubles you, Hagar? Don’t be afraid. For God has heard the voice of the boy where he is. Get up, lift up the boy, and hold him with your hand. For I will make him a great nation.” God opened her eyes, and she saw a well of water. She went, filled the container with water, and gave the boy a drink. God was with the boy, and he grew. He lived in the wilderness, and as he grew up, became an archer."
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 16:11",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Ishmael means “God hears”. Here God does."
+    }
+   ]
+  },
+  {
+   "id": "gen-22-1-14",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 22,
+    "testament": "OT",
+    "estimatedWords": 388,
+    "verseStart": 1,
+    "verseEnd": 14
+   },
+   "heading": "The mountain",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am.” He said, “Now take your son, your only son, Isaac, whom you love, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.” Abraham rose early in the morning, and saddled his donkey; and took two of his young men with him, and Isaac his son. He split the wood for the burnt offering, and rose up, and went to the place of which God had told him. On the third day Abraham lifted up his eyes, and saw the place far off. Abraham said to his young men, “Stay here with the donkey. The boy and I will go over there. We will worship, and come back to you.” Abraham took the wood of the burnt offering and laid it on Isaac his son. He took in his hand the fire and the knife. They both went together. Isaac spoke to Abraham his father, and said, “My father?” He said, “Here I am, my son.” He said, “Here is the fire and the wood, but where is the lamb for a burnt offering?” Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together. They came to the place which God had told him of. Abraham built the altar there, and laid the wood in order, bound Isaac his son, and laid him on the altar, on the wood. Abraham stretched out his hand, and took the knife to kill his son. Yahweh’s angel called to him out of the sky, and said, “Abraham, Abraham!” He said, “Here I am.” He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.” Abraham lifted up his eyes, and looked, and saw that behind him was a ram caught in the thicket by his horns. Abraham went and took the ram, and offered him up for a burnt offering instead of his son. Abraham called the name of that place “Yahweh Will Provide”. As it is said to this day, “On Yahweh’s mountain, it will be provided.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "tested",
+     "lexiconId": "H5254",
+     "verseNumber": 1
+    },
+    {
+     "surfaceWord": "only",
+     "lexiconId": "H3173",
+     "verseNumber": 2
+    },
+    {
+     "surfaceWord": "bound",
+     "lexiconId": "H6123",
+     "verseNumber": 9
+    },
+    {
+     "surfaceWord": "Provide",
+     "lexiconId": "H7200",
+     "verseNumber": 14
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Romans 8:32",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "God “didn’t spare his own Son”."
+    },
+    {
+     "targetRef": "Hebrews 11:17-19",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Says Abraham believed God could raise the dead."
+    },
+    {
+     "targetRef": "2 Chronicles 3:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Solomon’s temple stands on Mount Moriah."
+    }
+   ]
+  },
+  {
+   "id": "mrk-7-24-30",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 7,
+    "testament": "NT",
+    "estimatedWords": 158,
+    "verseStart": 24,
+    "verseEnd": 30
+   },
+   "heading": "Crumbs under the table",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "From there he arose, and went away into the borders of Tyre and Sidon. He entered into a house, and didn’t want anyone to know it, but he couldn’t escape notice. For a woman, whose little daughter had an unclean spirit, having heard of him, came and fell down at his feet. Now the woman was a Greek, a Syrophoenician by race. She begged him that he would cast the demon out of her daughter. But Jesus said to her, “Let the children be filled first, for it is not appropriate to take the children’s bread and throw it to the dogs.” But she answered him, “Yes, Lord. Yet even the dogs under the table eat the children’s crumbs.” He said to her, “For this saying, go your way. The demon has gone out of your daughter.” She went away to her house, and found the child having been laid on the bed, with the demon gone out."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "crumbs",
+     "lexiconId": "G5589",
+     "verseNumber": 28
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 12:3",
+     "direction": "NT_TO_OT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Blessing reaches another family of the earth."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-018",
+  "passageRef": "Genesis 22:1-19",
+  "theologicalArc": "This is one of the hardest stories in the Bible, and it is right to be troubled by it. Three times someone calls, and three times Abraham answers “Here I am.” The God who asks for everything turns out not to want the child’s death. He provides.",
+  "christologicalConnection": "Christians have always thought of the cross here: a beloved son carrying wood up a hill. On that hill no voice calls a halt, and it is God who gives his Son.",
+  "lectioDivina": {
+   "lectioPrompt": "Read verses 6–8 very slowly.",
+   "meditatioPrompt": "What would it mean to hold your best gift with an open hand?",
+   "oratioPrompt": "You don’t have to explain this story to God. Tell him what it stirs in you."
+  },
+  "guidedPrayer": "God who sees, I don’t understand all you ask. Provide what I can’t. Keep every child safe tonight. Here I am. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 12:2",
+   "text": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-018",
+   "passageRef": "Genesis 20:1–22:24",
+   "eraContext": "Kings and prophets speak of child sacrifice in and around Israel (2 Kings 3:27, Jeremiah 7:31). Some read Genesis 22 as a story of how God turned Israel from it. Others think its concern is trust, since the text never condemns the practice outright.",
+   "literaryStructure": "God’s call in 22:2 echoes 12:1. In both, Hebrew uses the same rare phrase for “go”. The first call asked Abraham to give up his past, this one his future. Isaac isn’t mentioned coming down the mountain, and readers have wondered about that ever since.",
+   "keyTerms": [
+    {
+     "id": "H5254",
+     "strongsNumber": "H5254",
+     "language": "HEBREW",
+     "lemma": "נָסָה",
+     "transliteration": "nâçâh",
+     "pronunciation": "naw-saw'",
+     "morphologyExample": "Verb · Piel · perfect · 3rd person · masculine · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "test, prove",
+     "semanticRange": "to test; by implication, to attempt",
+     "occurrenceCount": 36,
+     "usageNote": "The reader is told at once that it is a test. Abraham isn’t."
+    },
+    {
+     "id": "H3173",
+     "strongsNumber": "H3173",
+     "language": "HEBREW",
+     "lemma": "יָחִיד",
+     "transliteration": "yâchîyd",
+     "pronunciation": "yaw-kheed'",
+     "morphologyExample": "Adjective · masculine · singular",
+     "partOfSpeech": "Adjective",
+     "shortGloss": "only, precious one",
+     "semanticRange": "properly, united, i.e. sole; by implication, beloved; also lonely; (feminine) the life (as not to be replaced)",
+     "occurrenceCount": 12,
+     "usageNote": "He has another son, just sent away. Isaac is the one the promise now hangs on."
+    },
+    {
+     "id": "H6123",
+     "strongsNumber": "H6123",
+     "language": "HEBREW",
+     "lemma": "עָקַד",
+     "transliteration": "ʻâqad",
+     "pronunciation": "aw-kad'",
+     "morphologyExample": "Verb · Qal · imperfect, “and then” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "tie up",
+     "semanticRange": "to tie with thongs",
+     "occurrenceCount": 1,
+     "usageNote": "Found only here. Jewish tradition calls the story the Akedah, “the binding”."
+    },
+    {
+     "id": "H7200",
+     "strongsNumber": "H7200",
+     "language": "HEBREW",
+     "lemma": "רָאָה",
+     "transliteration": "râʼâh",
+     "pronunciation": "raw-aw'",
+     "morphologyExample": "Verb · Qal · imperfect · 3rd person · masculine · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "see, see to it",
+     "semanticRange": "to see, literally or figuratively (in numerous applications, direct and implied, transitive, intransitive and causative)",
+     "occurrenceCount": 1299,
+     "usageNote": "The ordinary word for “see”. God sees, and so God provides."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-018-1",
+     "title": "Jubilees 17–18",
+     "corpus": "SECOND_TEMPLE",
+     "dateLabel": "2nd century BCE",
+     "biblicalRef": "Genesis 22:1-12",
+     "excerptSummary": "Mastema, prince of the evil spirits, comes to God and suggests testing Abraham through Isaac.",
+     "sharedMotif": "The same journey, wood and rescue.",
+     "theologicalContrast": "It borrows the opening of Job so that the idea isn’t God’s own. Genesis leaves the hard part standing."
+    },
+    {
+     "id": "ps-018-2",
+     "title": "4Q225, a Dead Sea Scroll",
+     "corpus": "DSS",
+     "dateLabel": "Around the 1st century BCE",
+     "biblicalRef": "Genesis 22:7-9",
+     "excerptSummary": "In a damaged line, Isaac seems to ask his father to bind him well.",
+     "sharedMotif": "The same scene.",
+     "theologicalContrast": "Isaac becomes a willing partner. In Genesis he only asks one question."
+    }
+   ],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "A picture of the Father giving the Son, and named in the Mass beside Abel and Melchizedek.",
+     "primaryEvidence": "The first Eucharistic Prayer. The reading for the Easter Vigil."
+    },
+    {
+     "tradition": "EASTERN_ORTHODOX",
+     "label": "Eastern Orthodox",
+     "summary": "Isaac is a type of Christ, and the ram too.",
+     "primaryEvidence": "It is read at the great Easter vigil service."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "A test of trusting God’s word over everything else, and a picture of someone dying in our place.",
+     "primaryEvidence": "The words “instead of his son” (22:13) and Hebrews 11."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "An older story, perhaps about a holy place, reshaped into a test. Verses 15–18 may have been added.",
+     "primaryEvidence": "The “second time” in 22:15, and the use of two names for God."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: Jubilees 17–18 (Joseph Fitzmyer’s article in Biblica 83, and Cana Werman)",
+    "Checked: 4Q225, a Dead Sea Scroll (Joseph Fitzmyer’s article in Biblica 83; the date is from memory)",
+    "Not yet checked against a source: how the traditions are summed up here"
+   ]
+  }
+ ]
+}

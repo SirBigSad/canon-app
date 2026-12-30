@@ -1,0 +1,350 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d002-1",
+  "card-d002-2"
+ ],
+ "dayNumber": 2,
+ "weekNumber": 1,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Am I My Brother’s Keeper?",
+ "subtitle": "Cain, Lamech and the coming flood",
+ "estimatedMinutes": 16,
+ "themes": [
+  "creation",
+  "rest",
+  "grace"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 4,
+   "testament": "OT",
+   "estimatedWords": 575
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 5,
+   "testament": "OT",
+   "estimatedWords": 530
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 6,
+   "testament": "OT",
+   "estimatedWords": 526
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 7,
+   "testament": "OT",
+   "estimatedWords": 503
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 8,
+   "testament": "OT",
+   "estimatedWords": 160
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Before recorded history. Neighboring peoples also told of long-lived ancestors and a great flood.",
+  "literaryLens": "Follow the word “ground”. Listen for who cries out from it.",
+  "heartPostureQuestion": "Who has God put near you that you would rather not ask about?"
+ },
+ "teachBackPrompt": "How does the trouble that began in Eden grow by the time we reach Noah, and how does God respond?",
+ "memorizationTarget": {
+  "id": "mem-week-01",
+  "weekNumber": 1,
+  "verseRef": "Genesis 1:1",
+  "preferredTranslation": "CSB",
+  "activeText": "In the beginning, God created the heavens and the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-4-1-10",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 4,
+    "testament": "OT",
+    "estimatedWords": 210,
+    "verseStart": 1,
+    "verseEnd": 10
+   },
+   "heading": "Two brothers, two offerings",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "The man knew Eve his wife. She conceived, and gave birth to Cain, and said, “I have gotten a man with Yahweh’s help.” Again she gave birth, to Cain’s brother Abel. Abel was a keeper of sheep, but Cain was a tiller of the ground. As time passed, Cain brought an offering to Yahweh from the fruit of the ground. Abel also brought some of the firstborn of his flock and of its fat. Yahweh respected Abel and his offering, but he didn’t respect Cain and his offering. Cain was very angry, and the expression on his face fell. Yahweh said to Cain, “Why are you angry? Why has the expression of your face fallen? If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it.” Cain said to Abel, his brother, “Let’s go into the field.” While they were in the field, Cain rose up against Abel, his brother, and killed him. Yahweh said to Cain, “Where is Abel, your brother?” He said, “I don’t know. Am I my brother’s keeper?” Yahweh said, “What have you done? The voice of your brother’s blood cries to me from the ground."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "gotten",
+     "lexiconId": "H7069",
+     "verseNumber": 1
+    },
+    {
+     "surfaceWord": "sin",
+     "lexiconId": "H2403",
+     "verseNumber": 7
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Hebrews 11:4",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Names faith as what made Abel’s offering better. Genesis itself doesn’t explain."
+    },
+    {
+     "targetRef": "Hebrews 12:24",
+     "direction": "OT_TO_NT",
+     "relationship": "TYPOLOGY",
+     "note": "The blood of Jesus “speaks better” than Abel’s."
+    },
+    {
+     "targetRef": "1 John 3:12",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Uses Cain as the picture of what hatred of a brother becomes."
+    }
+   ]
+  },
+  {
+   "id": "gen-6-5-9",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 6,
+    "testament": "OT",
+    "estimatedWords": 110,
+    "verseStart": 5,
+    "verseEnd": 9
+   },
+   "heading": "God’s grief, and Noah",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Yahweh saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of man’s heart was continually only evil. Yahweh was sorry that he had made man on the earth, and it grieved him in his heart. Yahweh said, “I will destroy man whom I have created from the surface of the ground—man, along with animals, creeping things, and birds of the sky—for I am sorry that I have made them.” But Noah found favor in Yahweh’s eyes. This is the history of the generations of Noah: Noah was a righteous man, blameless among the people of his time. Noah walked with God."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "sorry",
+     "lexiconId": "H5162",
+     "verseNumber": 6
+    },
+    {
+     "surfaceWord": "favor",
+     "lexiconId": "H2580",
+     "verseNumber": 8
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Matthew 24:37",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Jesus compares the days of Noah with his own coming."
+    },
+    {
+     "targetRef": "1 Peter 3:20",
+     "direction": "OT_TO_NT",
+     "relationship": "TYPOLOGY",
+     "note": "Peter sees the water of the flood as a picture of baptism."
+    }
+   ]
+  },
+  {
+   "id": "psa-8-3-6",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 8,
+    "testament": "OT",
+    "estimatedWords": 74,
+    "verseStart": 3,
+    "verseEnd": 6
+   },
+   "heading": "What is man?",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained; what is man, that you think of him? What is the son of man, that you care for him? For you have made him a little lower than the angels, and crowned him with glory and honor. You make him ruler over the works of your hands. You have put all things under his feet:"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "ruler",
+     "lexiconId": "H4910",
+     "verseNumber": 6
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Hebrews 2:6-9",
+     "direction": "OT_TO_NT",
+     "relationship": "QUOTATION",
+     "note": "Reads this psalm as reaching its goal in Jesus."
+    },
+    {
+     "targetRef": "Job 7:17",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Job turns the same question into a complaint."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-002",
+  "passageRef": "Genesis 4:1-10",
+  "theologicalArc": "Sin has moved from a garden to a family. God warns Cain before he acts, questions him afterward, and even in judgment puts a sign on him so nobody will kill him. By chapter 6 violence fills the earth, and what the story shows us first in God is not rage but grief.",
+  "christologicalConnection": "Abel’s blood cries out from the ground. The New Testament sets beside it the blood of Jesus, which asks for mercy instead of vengeance.",
+  "lectioDivina": {
+   "lectioPrompt": "Read God’s questions to Cain in 4:6–10 slowly. Notice that God already knows the answers.",
+   "meditatioPrompt": "Is there anger at your door that you have been feeding?",
+   "oratioPrompt": "Name one person you have stopped asking about. Ask God to help you look for them."
+  },
+  "guidedPrayer": "Lord, you warned Cain, and you warn me. Show me what is crouching at my door while there is still time to shut it. Teach me to be my brother’s keeper. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 1:1",
+   "text": "In the beginning, God created the heavens and the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-002",
+   "passageRef": "Genesis 4:1–7:24",
+   "eraContext": "These chapters share their shape with stories from Mesopotamia: long-lived ancestors, then a flood that nearly ends everyone, then a survivor. Genesis tells it in its own way. The trouble is violence, not noise, and one God both judges and saves.",
+   "literaryStructure": "Cain’s line (4:17–24) ends in Lamech’s boast of seventy-sevenfold revenge. Seth’s line (4:25–5:32) ends in Noah. Setting two family lists side by side lets the reader compare two ways of living without being told to.",
+   "keyTerms": [
+    {
+     "id": "H7069",
+     "strongsNumber": "H7069",
+     "language": "HEBREW",
+     "lemma": "קָנָה",
+     "transliteration": "qânâh",
+     "pronunciation": "kaw-naw'",
+     "morphologyExample": "Verb · Qal · perfect · 1st person · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "get, acquire, create",
+     "semanticRange": "to erect, i.e. create; by extension, to procure, especially by purchase (causatively, sell); by implication to own",
+     "occurrenceCount": 84,
+     "usageNote": "It sounds like Cain’s name (Qayin). Eve’s joy is built into the name."
+    },
+    {
+     "id": "H2403",
+     "strongsNumber": "H2403",
+     "language": "HEBREW",
+     "lemma": "חַטָּאָה",
+     "transliteration": "chaṭṭâʼâh",
+     "pronunciation": "khat-taw-aw'",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "sin, missing the mark",
+     "semanticRange": "an offence (sometimes habitual sinfulness), and its penalty, occasion, sacrifice, or expiation; also (concretely) an offender",
+     "occurrenceCount": 295,
+     "usageNote": "The first time the word “sin” appears in the Bible. It is pictured as an animal at the door."
+    },
+    {
+     "id": "H5162",
+     "strongsNumber": "H5162",
+     "language": "HEBREW",
+     "lemma": "נָחַם",
+     "transliteration": "nâcham",
+     "pronunciation": "naw-kham'",
+     "morphologyExample": "Verb · Niphal · imperfect, “and then” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "be sorry, relent, comfort",
+     "semanticRange": "properly, to sigh, i.e. breathe strongly; by implication, to be sorry, i.e. (in a favorable sense) to pity, console or (reflexively) rue; or (unfavorably) to avenge (oneself)",
+     "occurrenceCount": 108,
+     "usageNote": "The same root can mean “comfort”, and Noah’s father used it when he named him (5:29)."
+    },
+    {
+     "id": "H2580",
+     "strongsNumber": "H2580",
+     "language": "HEBREW",
+     "lemma": "חֵן",
+     "transliteration": "chên",
+     "pronunciation": "khane",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "favor, grace",
+     "semanticRange": "graciousness, i.e. subjective (kindness, favor) or objective (beauty)",
+     "occurrenceCount": 69,
+     "usageNote": "The first time this word appears. Noah finds it before the story calls him righteous."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Genesis 4:8",
+     "witnesses": [
+      "MT",
+      "SAM",
+      "LXX"
+     ],
+     "variantSummary": "The standard Hebrew text says “Cain said to Abel” and then doesn’t give his words. The Samaritan, Greek, Syriac and Latin versions have him say, in effect, “Let’s go into the field.” Either the line dropped out of the Hebrew or the others filled a gap.",
+     "significance": "MODERATE"
+    }
+   ],
+   "primarySources": [
+    {
+     "id": "ps-002-1",
+     "title": "Atrahasis",
+     "corpus": "ANE",
+     "dateLabel": "c. 1700 BCE",
+     "biblicalRef": "Genesis 6:5-13",
+     "excerptSummary": "People multiply, their noise keeps the god Enlil from sleeping, and he sends a flood. Another god secretly warns one man to build a boat.",
+     "sharedMotif": "A flood sent from heaven, and one man warned to build a boat.",
+     "theologicalContrast": "In Genesis the cause is violence and corruption, and the God who judges is the same God who saves."
+    },
+    {
+     "id": "ps-002-2",
+     "title": "1 Enoch 6–11",
+     "corpus": "SECOND_TEMPLE",
+     "dateLabel": "c. 3rd century BCE",
+     "biblicalRef": "Genesis 6:1-4",
+     "excerptSummary": "Retells the short, strange lines about “God’s sons” as a rebellion of angels who teach people weapons and magic.",
+     "sharedMotif": "Both link the crossing of a boundary with the violence before the flood.",
+     "theologicalContrast": "Genesis gives no names or details, and puts the blame on the human heart."
+    }
+   ],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Many follow Augustine: “God’s sons” (6:1–4) are the family of Seth, who forgot who they were.",
+     "primaryEvidence": "The two family lines of chapters 4 and 5 come just before."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Divided between the line of Seth, fallen angels, and powerful kings.",
+     "primaryEvidence": "The same phrase means heavenly beings in Job 1:6. Some read Jude 6 as pointing here."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "A piece of older story about heavenly beings, kept to show how far things had gone.",
+     "primaryEvidence": "The phrase “God’s sons” in Job and in texts from Ugarit."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: the manuscripts of Genesis 4:8 (NIV, NLT and NET footnotes)",
+    "Checked: Atrahasis (livius.org and other summaries; the date is from memory)",
+    "Not yet checked against a source: 1 Enoch 6–11; how the traditions are summed up here"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d020-1",
+  "card-d020-2"
+ ],
+ "dayNumber": 20,
+ "weekNumber": 3,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "The Elder Will Serve the Younger",
+ "subtitle": "Twins, stew and wells",
+ "estimatedMinutes": 16,
+ "themes": [
+  "covenant",
+  "grace",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 25,
+   "testament": "OT",
+   "estimatedWords": 629
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 26,
+   "testament": "OT",
+   "estimatedWords": 812
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 8,
+   "testament": "NT",
+   "estimatedWords": 783
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, in the dry south of the land, where a well means life.",
+  "literaryLens": "Chapter 26 replays scenes from Abraham’s life. See what Isaac does the same and what he does differently.",
+  "heartPostureQuestion": "What have you traded away because you were tired?"
+ },
+ "teachBackPrompt": "What does Isaac do each time someone takes his well, and what comes of it?",
+ "memorizationTarget": {
+  "id": "mem-week-03",
+  "weekNumber": 3,
+  "verseRef": "Genesis 12:2",
+  "preferredTranslation": "CSB",
+  "activeText": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-25-21-34",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 25,
+    "testament": "OT",
+    "estimatedWords": 263,
+    "verseStart": 21,
+    "verseEnd": 34
+   },
+   "heading": "Two nations in one womb",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him, and Rebekah his wife conceived. The children struggled together within her. She said, “If it is like this, why do I live?” She went to inquire of Yahweh. Yahweh said to her, “Two nations are in your womb. Two peoples will be separated from your body. The one people will be stronger than the other people. The elder will serve the younger.” When her days to be delivered were fulfilled, behold, there were twins in her womb. The first came out red all over, like a hairy garment. They named him Esau. After that, his brother came out, and his hand had hold on Esau’s heel. He was named Jacob. Isaac was sixty years old when she bore them. The boys grew. Esau was a skillful hunter, a man of the field. Jacob was a quiet man, living in tents. Now Isaac loved Esau, because he ate his venison. Rebekah loved Jacob. Jacob boiled stew. Esau came in from the field, and he was famished. Esau said to Jacob, “Please feed me with some of that red stew, for I am famished.” Therefore his name was called Edom. Jacob said, “First, sell me your birthright.” Esau said, “Behold, I am about to die. What good is the birthright to me?” Jacob said, “Swear to me first.” He swore to him. He sold his birthright to Jacob. Jacob gave Esau bread and lentil stew. He ate and drank, rose up, and went his way. So Esau despised his birthright."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "birthright",
+     "lexiconId": "H1062",
+     "verseNumber": 31
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Romans 9:10-13",
+     "direction": "OT_TO_NT",
+     "relationship": "QUOTATION",
+     "note": "Paul uses the twins to speak about God’s free choice."
+    },
+    {
+     "targetRef": "Hebrews 12:16",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Warns against selling something lasting for one meal."
+    }
+   ]
+  },
+  {
+   "id": "gen-26-17-25",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 26,
+    "testament": "OT",
+    "estimatedWords": 213,
+    "verseStart": 17,
+    "verseEnd": 25
+   },
+   "heading": "Room for us",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Isaac departed from there, encamped in the valley of Gerar, and lived there. Isaac dug again the wells of water, which they had dug in the days of Abraham his father, for the Philistines had stopped them after the death of Abraham. He called their names after the names by which his father had called them. Isaac’s servants dug in the valley, and found there a well of springing water. The herdsmen of Gerar argued with Isaac’s herdsmen, saying, “The water is ours.” He called the name of the well Esek, because they contended with him. They dug another well, and they argued over that, also. He called its name Sitnah. He left that place, and dug another well. They didn’t argue over that one. He called it Rehoboth. He said, “For now Yahweh has made room for us, and we will be fruitful in the land.” He went up from there to Beersheba. Yahweh appeared to him the same night, and said, “I am the God of Abraham your father. Don’t be afraid, for I am with you, and will bless you, and multiply your offspring for my servant Abraham’s sake.” He built an altar there, and called on Yahweh’s name, and pitched his tent there. There Isaac’s servants dug a well."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "wells",
+     "lexiconId": "H875",
+     "verseNumber": 18
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Matthew 5:9",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "“Blessed are the peacemakers.”"
+    },
+    {
+     "targetRef": "Genesis 21:25-31",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Abraham also argued over a well, and made peace at Beersheba."
+    }
+   ]
+  },
+  {
+   "id": "mrk-8-22-30",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 8,
+    "testament": "NT",
+    "estimatedWords": 178,
+    "verseStart": 22,
+    "verseEnd": 30
+   },
+   "heading": "People like trees, walking",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "He came to Bethsaida. They brought a blind man to him, and begged him to touch him. He took hold of the blind man by the hand, and brought him out of the village. When he had spat on his eyes, and laid his hands on him, he asked him if he saw anything. He looked up, and said, “I see men; for I see them like trees walking.” Then again he laid his hands on his eyes. He looked intently, and was restored, and saw everyone clearly. He sent him away to his house, saying, “Don’t enter into the village, nor tell anyone in the village.” Jesus went out, with his disciples, into the villages of Caesarea Philippi. On the way he asked his disciples, “Who do men say that I am?” They told him, “John the Baptizer, and others say Elijah, but others: one of the prophets.” He said to them, “But who do you say that I am?” Peter answered, “You are the Christ.” He commanded them that they should tell no one about him."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "Christ",
+     "lexiconId": "G5547",
+     "verseNumber": 29
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Isaiah 35:5",
+     "direction": "NT_TO_OT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Eyes opened is a sign that God has come."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-020",
+  "passageRef": "Genesis 25:19–26:35",
+  "theologicalArc": "God’s promise passes to people we might not have picked. Jacob is a schemer, Esau thinks with his stomach, and Isaac repeats his father’s lie. The one who quietly shines is Isaac at the wells. He gives way, digs again, and is blessed.",
+  "christologicalConnection": "In Mark 8 a blind man needs a second touch before he sees clearly. Peter is the same. He gets the right word, “Christ”, and still can’t accept a cross.",
+  "lectioDivina": {
+   "lectioPrompt": "Read the names of the wells in 26:20–22.",
+   "meditatioPrompt": "Where could you dig another well instead of winning the argument?",
+   "oratioPrompt": "Ask for the second touch on something you see only half clearly."
+  },
+  "guidedPrayer": "Lord, make room for us. Keep me from selling what matters for what is quick. Touch my eyes again. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 12:2",
+   "text": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-020",
+   "passageRef": "Genesis 25:1–26:35",
+   "eraContext": "Esau stands for Edom, Israel’s neighbor to the southeast, and puns make the point: he is red (like “Edom”) and hairy (like “Seir”, Edom’s hills). Families hearing this would have heard their own nations in the twins. The Philistines of chapter 26 are usually thought to have arrived later, so the name may be an update.",
+   "literaryStructure": "The wife-called-sister story is told three times: 12, 20 and 26. Some see one tale handed down in three versions. Others see a planned repetition that shows the promise surviving each generation’s fear.",
+   "keyTerms": [
+    {
+     "id": "H1062",
+     "strongsNumber": "H1062",
+     "language": "HEBREW",
+     "lemma": "בְּכוֹרָה",
+     "transliteration": "bᵉkôwrâh",
+     "pronunciation": "bek-o-raw'",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "rights of the firstborn",
+     "semanticRange": "the firstling of man or beast; abstractly primogeniture",
+     "occurrenceCount": 10,
+     "usageNote": "The larger share of the inheritance and the headship of the family. In Hebrew it looks and sounds much like the word for “blessing”."
+    },
+    {
+     "id": "H875",
+     "strongsNumber": "H875",
+     "language": "HEBREW",
+     "lemma": "בְּאֵר",
+     "transliteration": "bᵉʼêr",
+     "pronunciation": "be-ayr'",
+     "morphologyExample": "Noun · feminine · plural · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "well",
+     "semanticRange": "a pit; especially a well",
+     "occurrenceCount": 38,
+     "usageNote": "Isaac digs, is pushed out, and digs again, until there is room."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-020-1",
+     "title": "Tablets from Nuzi",
+     "corpus": "ANE",
+     "dateLabel": "15th–14th century BCE",
+     "biblicalRef": "Genesis 25:29-34",
+     "excerptSummary": "Family contracts from a town in northern Mesopotamia. One is often said to record a man trading his inheritance rights to his brother for sheep.",
+     "sharedMotif": "Inheritance rights that a brother could trade.",
+     "theologicalContrast": "Many older claims that Nuzi explains Genesis have been given up, so treat this one with care."
+    }
+   ],
+   "interpretiveTraditions": [
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Reformed churches read “the elder will serve the younger” as showing God’s free choice of people. Wesleyans see a choice of nations and tasks.",
+     "primaryEvidence": "Romans 9:11–13. The words “two nations” in 25:23."
+    },
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "God’s choice comes first, and people are still free to answer it.",
+     "primaryEvidence": "The oracle, set beside Esau’s own decision in 25:34."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "The story explains why Israel, the younger nation, came to rule over Edom.",
+     "primaryEvidence": "2 Samuel 8:14."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: Tablets from Nuzi; how the traditions are summed up here"
+   ]
+  }
+ ]
+}

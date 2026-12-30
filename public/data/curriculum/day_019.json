@@ -1,0 +1,303 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d019-1",
+  "card-d019-2"
+ ],
+ "dayNumber": 19,
+ "weekNumber": 3,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "I Will Go",
+ "subtitle": "A grave, and a wedding",
+ "estimatedMinutes": 18,
+ "themes": [
+  "covenant",
+  "grace"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 23,
+   "testament": "OT",
+   "estimatedWords": 511
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 24,
+   "testament": "OT",
+   "estimatedWords": 1667
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 10,
+   "testament": "OT",
+   "estimatedWords": 326
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, in Hebron and then in the far north, where Abraham’s relatives still live.",
+  "literaryLens": "Two bargains: one for a grave, one for a bride. Watch the manners.",
+  "heartPostureQuestion": "Where have you been led without noticing at the time?"
+ },
+ "teachBackPrompt": "How does God guide the people in chapter 24 without ever speaking?",
+ "memorizationTarget": {
+  "id": "mem-week-03",
+  "weekNumber": 3,
+  "verseRef": "Genesis 12:2",
+  "preferredTranslation": "CSB",
+  "activeText": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-23-3-9",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 23,
+    "testament": "OT",
+    "estimatedWords": 172,
+    "verseStart": 3,
+    "verseEnd": 9
+   },
+   "heading": "A stranger buys a grave",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Abraham rose up from before his dead and spoke to the children of Heth, saying, “I am a stranger and a foreigner living with you. Give me a possession of a burying-place with you, that I may bury my dead out of my sight.” The children of Heth answered Abraham, saying to him, “Hear us, my lord. You are a prince of God among us. Bury your dead in the best of our tombs. None of us will withhold from you his tomb. Bury your dead.” Abraham rose up, and bowed himself to the people of the land, to the children of Heth. He talked with them, saying, “If you agree that I should bury my dead out of my sight, hear me, and entreat for me to Ephron the son of Zohar, that he may sell me the cave of Machpelah, which he has, which is in the end of his field. For the full price let him sell it to me among you as a possession for a burial place.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "stranger",
+     "lexiconId": "H1616",
+     "verseNumber": 4
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Hebrews 11:13",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "They called themselves strangers and pilgrims on the earth."
+    },
+    {
+     "targetRef": "Leviticus 19:34",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Love the stranger, because you were strangers."
+    }
+   ]
+  },
+  {
+   "id": "gen-24-12-20",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 24,
+    "testament": "OT",
+    "estimatedWords": 244,
+    "verseStart": 12,
+    "verseEnd": 20
+   },
+   "heading": "A prayer at the well",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "He said, “Yahweh, the God of my master Abraham, please give me success today, and show kindness to my master Abraham. Behold, I am standing by the spring of water. The daughters of the men of the city are coming out to draw water. Let it happen, that the young lady to whom I will say, ‘Please let down your pitcher, that I may drink,’ then she says, ‘Drink, and I will also give your camels a drink,’—let her be the one you have appointed for your servant Isaac. By this I will know that you have shown kindness to my master.” Before he had finished speaking, behold, Rebekah came out, who was born to Bethuel the son of Milcah, the wife of Nahor, Abraham’s brother, with her pitcher on her shoulder. The young lady was very beautiful to look at, a virgin. No man had known her. She went down to the spring, filled her pitcher, and came up. The servant ran to meet her, and said, “Please give me a drink, a little water from your pitcher.” She said, “Drink, my lord.” She hurried, and let down her pitcher on her hand, and gave him a drink. When she had finished giving him a drink, she said, “I will also draw for your camels, until they have finished drinking.” She hurried, and emptied her pitcher into the trough, and ran again to the well to draw, and drew for all his camels."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "kindness",
+     "lexiconId": "H2617",
+     "verseNumber": 12
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "John 4:6-7",
+     "direction": "OT_TO_NT",
+     "relationship": "ECHO",
+     "note": "Another meeting at a well, where a drink is asked for."
+    },
+    {
+     "targetRef": "Exodus 2:16-21",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Moses also meets his wife at a well."
+    }
+   ]
+  },
+  {
+   "id": "gen-24-26-27",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 24,
+    "testament": "OT",
+    "estimatedWords": 49,
+    "verseStart": 26,
+    "verseEnd": 27
+   },
+   "heading": "Loving kindness and truth",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "The man bowed his head, and worshiped Yahweh. He said, “Blessed be Yahweh, the God of my master Abraham, who has not forsaken his loving kindness and his truth toward my master. As for me, Yahweh has led me on the way to the house of my master’s relatives.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "truth",
+     "lexiconId": "H571",
+     "verseNumber": 27
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Exodus 34:6",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "God describes himself with this same pair of words."
+    },
+    {
+     "targetRef": "John 1:14",
+     "direction": "OT_TO_NT",
+     "relationship": "ECHO",
+     "note": "“Full of grace and truth” may be John’s version of the pair."
+    }
+   ]
+  },
+  {
+   "id": "psa-10-12-18",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 10,
+    "testament": "OT",
+    "estimatedWords": 124,
+    "verseStart": 12,
+    "verseEnd": 18
+   },
+   "heading": "You do see",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Arise, Yahweh! God, lift up your hand! Don’t forget the helpless. Why does the wicked person condemn God, and say in his heart, “God won’t call me into account?” But you do see trouble and grief. You consider it to take it into your hand. You help the victim and the fatherless. Break the arm of the wicked. As for the evil man, seek out his wickedness until you find none. Yahweh is King forever and ever! The nations will perish out of his land. Yahweh, you have heard the desire of the humble. You will prepare their heart. You will cause your ear to hear, to judge the fatherless and the oppressed, that man who is of the earth may terrify no more."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "fatherless",
+     "lexiconId": "H3490",
+     "verseNumber": 14
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "James 1:27",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "True religion looks after orphans and widows."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-019",
+  "passageRef": "Genesis 24:1-67",
+  "theologicalArc": "God gives no speech in these chapters. He works through a servant’s prayer, a generous girl with a jug, and a family’s yes. The whole promised land has shrunk to one bought field with a grave in it. Still the promise goes on, one ordinary kindness at a time.",
+  "christologicalConnection": "The pair of words the servant thanks God for, loving kindness and truth, runs all through the Old Testament. John says we have seen it in a person: “full of grace and truth”.",
+  "lectioDivina": {
+   "lectioPrompt": "Read Rebekah’s part in 24:18–20. Ten thirsty camels drink a great deal.",
+   "meditatioPrompt": "When has an ordinary kindness changed the course of your life?",
+   "oratioPrompt": "Like the servant, ask for something specific today."
+  },
+  "guidedPrayer": "God of my journey, you were leading before I knew to ask. Make me quick to be kind. Be near to all who grieve. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 12:2",
+   "text": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-019",
+   "passageRef": "Genesis 23:1–24:67",
+   "eraContext": "The deal in chapter 23 follows the form of a careful sale: witnesses at the gate, silver weighed out, the field described with its cave and trees. Ephron’s offer to give it for nothing is polite opening talk, and his price sounds high. “Children of Heth” means people called Hittites living in Canaan.",
+   "literaryStructure": "Chapter 24 is the longest single story in Genesis, and it tells the meeting at the well twice, once as it happens and once as the servant reports it. Comparing the two shows how tactful he is. Camels are often discussed too: some archaeologists think they were not in common use this early.",
+   "keyTerms": [
+    {
+     "id": "H1616",
+     "strongsNumber": "H1616",
+     "language": "HEBREW",
+     "lemma": "גֵּר",
+     "transliteration": "gêr",
+     "pronunciation": "gare",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "resident foreigner",
+     "semanticRange": "properly, a guest; by implication, a foreigner",
+     "occurrenceCount": 92,
+     "usageNote": "Someone who lives in a place without owning land. The law will later tell Israel to love such people."
+    },
+    {
+     "id": "H2617",
+     "strongsNumber": "H2617",
+     "language": "HEBREW",
+     "lemma": "חֵסֵד",
+     "transliteration": "chêçêd",
+     "pronunciation": "kheh'-sed",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "steady love, loyalty",
+     "semanticRange": "kindness; by implication (towards God) piety; rarely (by opposition) reproof, or (subject.) beauty",
+     "occurrenceCount": 247,
+     "usageNote": "Hebrew hesed: love that keeps its promises."
+    },
+    {
+     "id": "H571",
+     "strongsNumber": "H571",
+     "language": "HEBREW",
+     "lemma": "אֶמֶת",
+     "transliteration": "ʼemeth",
+     "pronunciation": "eh'-meth",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Conjunction",
+     "shortGloss": "faithfulness, truth",
+     "semanticRange": "stability; (figuratively) certainty, truth, trustworthiness",
+     "occurrenceCount": 127,
+     "usageNote": "Often paired with hesed, as it is here."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Early writers such as Origen saw Rebekah at the well as the soul or the church meeting Christ.",
+     "primaryEvidence": "The many meetings at wells in the Bible."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "A favorite text for God’s guidance of everyday life.",
+     "primaryEvidence": "The servant’s words “Yahweh has led me on the way”."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "Chapter 23 matters because it gives Israel a legal claim to a piece of the land.",
+     "primaryEvidence": "The repeated legal language, and the later mentions of the same cave in 25:9 and 49:30."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: how the traditions are summed up here"
+   ]
+  }
+ ]
+}

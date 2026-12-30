@@ -1,0 +1,309 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d017-1",
+  "card-d017-2"
+ ],
+ "dayNumber": 17,
+ "weekNumber": 3,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Shouldn’t the Judge Do Right?",
+ "subtitle": "Three visitors, and Sodom",
+ "estimatedMinutes": 16,
+ "themes": [
+  "covenant",
+  "grace"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 18,
+   "testament": "OT",
+   "estimatedWords": 803
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 19,
+   "testament": "OT",
+   "estimatedWords": 1022
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 9,
+   "testament": "OT",
+   "estimatedWords": 342
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, near Hebron and the Dead Sea. Welcoming strangers was a serious duty.",
+  "literaryLens": "Compare the two welcomes: Abraham’s in 18 and Lot’s in 19.",
+  "heartPostureQuestion": "What injustice would you argue with God about?"
+ },
+ "teachBackPrompt": "What does Abraham ask God, and what does the talk show about each of them?",
+ "memorizationTarget": {
+  "id": "mem-week-03",
+  "weekNumber": 3,
+  "verseRef": "Genesis 12:2",
+  "preferredTranslation": "CSB",
+  "activeText": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-18-1-15",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 18,
+    "testament": "OT",
+    "estimatedWords": 346,
+    "verseStart": 1,
+    "verseEnd": 15
+   },
+   "heading": "Is anything too hard?",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Yahweh appeared to him by the oaks of Mamre, as he sat in the tent door in the heat of the day. He lifted up his eyes and looked, and saw that three men stood near him. When he saw them, he ran to meet them from the tent door, and bowed himself to the earth, and said, “My lord, if now I have found favor in your sight, please don’t go away from your servant. Now let a little water be fetched, wash your feet, and rest yourselves under the tree. I will get a piece of bread so you can refresh your heart. After that you may go your way, now that you have come to your servant.” They said, “Very well, do as you have said.” Abraham hurried into the tent to Sarah, and said, “Quickly prepare three seahs of fine meal, knead it, and make cakes.” Abraham ran to the herd, and fetched a tender and good calf, and gave it to the servant. He hurried to dress it. He took butter, milk, and the calf which he had dressed, and set it before them. He stood by them under the tree, and they ate. They asked him, “Where is Sarah, your wife?” He said, “There, in the tent.” He said, “I will certainly return to you at about this time next year; and behold, Sarah your wife will have a son.” Sarah heard in the tent door, which was behind him. Now Abraham and Sarah were old, well advanced in age. Sarah had passed the age of childbearing. Sarah laughed within herself, saying, “After I have grown old will I have pleasure, my lord being old also?” Yahweh said to Abraham, “Why did Sarah laugh, saying, ‘Will I really bear a child when I am old?’ Is anything too hard for Yahweh? At the set time I will return to you, when the season comes round, and Sarah will have a son.” Then Sarah denied it, saying, “I didn’t laugh,” for she was afraid. He said, “No, but you did laugh.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "laughed",
+     "lexiconId": "H6711",
+     "verseNumber": 12
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Luke 1:37",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Gabriel’s words to Mary are close to 18:14."
+    },
+    {
+     "targetRef": "Hebrews 13:2",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Some have welcomed angels without knowing it."
+    }
+   ]
+  },
+  {
+   "id": "gen-18-20-33",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 18,
+    "testament": "OT",
+    "estimatedWords": 357,
+    "verseStart": 20,
+    "verseEnd": 33
+   },
+   "heading": "Abraham bargains",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Yahweh said, “Because the cry of Sodom and Gomorrah is great, and because their sin is very grievous, I will go down now, and see whether their deeds are as bad as the reports which have come to me. If not, I will know.” The men turned from there, and went toward Sodom, but Abraham stood yet before Yahweh. Abraham came near, and said, “Will you consume the righteous with the wicked? What if there are fifty righteous within the city? Will you consume and not spare the place for the fifty righteous who are in it? May it be far from you to do things like that, to kill the righteous with the wicked, so that the righteous should be like the wicked. May that be far from you. Shouldn’t the Judge of all the earth do right?” Yahweh said, “If I find in Sodom fifty righteous within the city, then I will spare the whole place for their sake.” Abraham answered, “See now, I have taken it on myself to speak to the Lord, although I am dust and ashes. What if there will lack five of the fifty righteous? Will you destroy all the city for lack of five?” He said, “I will not destroy it if I find forty-five there.” He spoke to him yet again, and said, “What if there are forty found there?” He said, “I will not do it for the forty’s sake.” He said, “Oh don’t let the Lord be angry, and I will speak. What if there are thirty found there?” He said, “I will not do it if I find thirty there.” He said, “See now, I have taken it on myself to speak to the Lord. What if there are twenty found there?” He said, “I will not destroy it for the twenty’s sake.” He said, “Oh don’t let the Lord be angry, and I will speak just once more. What if ten are found there?” He said, “I will not destroy it for the ten’s sake.” Yahweh went his way, as soon as he had finished communing with Abraham, and Abraham returned to his place."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "right",
+     "lexiconId": "H4941",
+     "verseNumber": 25
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Jeremiah 5:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "God would forgive Jerusalem for the sake of one honest person."
+    },
+    {
+     "targetRef": "Exodus 32:11-14",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Moses argues with God for Israel in the same way."
+    }
+   ]
+  },
+  {
+   "id": "gen-19-15-29",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 19,
+    "testament": "OT",
+    "estimatedWords": 368,
+    "verseStart": 15,
+    "verseEnd": 29
+   },
+   "heading": "Taken by the hand",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "When the morning came, then the angels hurried Lot, saying, “Get up! Take your wife and your two daughters who are here, lest you be consumed in the iniquity of the city.” But he lingered; and the men grabbed his hand, his wife’s hand, and his two daughters’ hands, Yahweh being merciful to him; and they took him out, and set him outside of the city. It came to pass, when they had taken them out, that he said, “Escape for your life! Don’t look behind you, and don’t stay anywhere in the plain. Escape to the mountains, lest you be consumed!” Lot said to them, “Oh, not so, my lord. See now, your servant has found favor in your sight, and you have magnified your loving kindness, which you have shown to me in saving my life. I can’t escape to the mountain, lest evil overtake me, and I die. See now, this city is near to flee to, and it is a little one. Oh let me escape there (isn’t it a little one?), and my soul will live.” He said to him, “Behold, I have granted your request concerning this thing also, that I will not overthrow the city of which you have spoken. Hurry, escape there, for I can’t do anything until you get there.” Therefore the name of the city was called Zoar. The sun had risen on the earth when Lot came to Zoar. Then Yahweh rained on Sodom and on Gomorrah sulfur and fire from Yahweh out of the sky. He overthrew those cities, all the plain, all the inhabitants of the cities, and that which grew on the ground. But Lot’s wife looked back from behind him, and she became a pillar of salt. Abraham went up early in the morning to the place where he had stood before Yahweh. He looked toward Sodom and Gomorrah, and toward all the land of the plain, and saw that the smoke of the land went up as the smoke of a furnace. When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow, when he overthrew the cities in which Lot lived."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "merciful",
+     "lexiconId": "H2551",
+     "verseNumber": 16
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Luke 17:32",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "“Remember Lot’s wife!”"
+    },
+    {
+     "targetRef": "Ezekiel 16:49",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Names Sodom’s guilt as pride, plenty of food, and not helping the poor."
+    }
+   ]
+  },
+  {
+   "id": "psa-9-9-12",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 9,
+    "testament": "OT",
+    "estimatedWords": 70,
+    "verseStart": 9,
+    "verseEnd": 12
+   },
+   "heading": "A high tower",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Yahweh will also be a high tower for the oppressed; a high tower in times of trouble. Those who know your name will put their trust in you, for you, Yahweh, have not forsaken those who seek you. Sing praises to Yahweh, who dwells in Zion, and declare among the people what he has done. For he who avenges blood remembers them. He doesn’t forget the cry of the afflicted."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "high tower",
+     "lexiconId": "H4869",
+     "verseNumber": 9
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Psalm 46:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "God as a place to run to."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-017",
+  "passageRef": "Genesis 18:1-33",
+  "theologicalArc": "God stays to talk. Abraham, dust and ashes, asks whether the Judge of all the earth will do right, and God lets himself be asked six times. This hard chapter shows a God who hears the cry of victims and who can be reasoned with.",
+  "christologicalConnection": "Abraham stops at ten. Christians have wondered what would happen at one. In Jesus, one righteous person stands for the many.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 18:23–32 and listen to how the numbers fall.",
+   "meditatioPrompt": "Whose city would you plead for?",
+   "oratioPrompt": "Pray for a place in the news, and stay with it a little longer than is comfortable."
+  },
+  "guidedPrayer": "Judge of all the earth, do right. Hear those who cry out tonight. When I linger, take me by the hand. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 12:2",
+   "text": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-017",
+   "passageRef": "Genesis 18:1–19:38",
+   "eraContext": "Chapter 19 is about violence toward strangers, and it is grim, not least in what Lot offers to do with his daughters. The story doesn’t praise him. Its ending, on where Moab and Ammon came from, is a pointed tale about Israel’s neighbors.",
+   "literaryStructure": "The two chapters mirror each other: visitors, a bow, a meal, then news. Abraham sits at his tent in the heat of the day, Lot at the city gate in the evening. One household is promised life, and the other barely escapes.",
+   "keyTerms": [
+    {
+     "id": "H6711",
+     "strongsNumber": "H6711",
+     "language": "HEBREW",
+     "lemma": "צָחַק",
+     "transliteration": "tsâchaq",
+     "pronunciation": "tsaw-khak'",
+     "morphologyExample": "Verb · Qal · imperfect, “and then” · 3rd person · feminine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "laugh",
+     "semanticRange": "to laugh outright (in merriment or scorn); by implication, to sport",
+     "occurrenceCount": 13,
+     "usageNote": "The root of the name Isaac. The laughing in chapters 17, 18 and 21 is all about him."
+    },
+    {
+     "id": "H4941",
+     "strongsNumber": "H4941",
+     "language": "HEBREW",
+     "lemma": "מִשְׁפָּט",
+     "transliteration": "mishpâṭ",
+     "pronunciation": "mish-pawt'",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "justice, a right judgment",
+     "semanticRange": "properly, a verdict (favorable or unfavorable) pronounced judicially, especially a sentence or formal decree (human or (participant's) divine law, individual or collective), including the act, the place, the suit, the crime, and the penalty; abstractly, justice, including a participant's right or privilege (statutory or customary), or even a style",
+     "occurrenceCount": 422,
+     "usageNote": "God said he chose Abraham to teach “righteousness and justice” (18:19). Now Abraham holds God to it."
+    },
+    {
+     "id": "H2551",
+     "strongsNumber": "H2551",
+     "language": "HEBREW",
+     "lemma": "חֶמְלָה",
+     "transliteration": "chemlâh",
+     "pronunciation": "khem-law'",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Preposition",
+     "shortGloss": "compassion, sparing",
+     "semanticRange": "commiseration",
+     "occurrenceCount": 2,
+     "usageNote": "Lot lingers. What saves him is a hand that takes hold of his."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "EASTERN_ORTHODOX",
+     "label": "Eastern Orthodox",
+     "summary": "The three visitors are seen as a sign of the Trinity.",
+     "primaryEvidence": "Andrei Rublev’s 15th-century icon of the scene. The text moves between “Yahweh” and “three men”."
+    },
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Also reads the visit as a hint of the Trinity.",
+     "primaryEvidence": "Augustine’s remark that Abraham saw three and worshiped one."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Usually takes it as the Lord with two angels.",
+     "primaryEvidence": "Two angels go on to Sodom (19:1), while Abraham still stands before the Lord (18:22)."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "Compares old stories of gods who visit in disguise to test how they will be received.",
+     "primaryEvidence": "Similar tales in Greek and other literature. Judges 19 is told in very similar words."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: how the traditions are summed up here"
+   ]
+  }
+ ]
+}

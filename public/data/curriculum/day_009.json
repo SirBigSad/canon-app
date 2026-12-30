@@ -1,0 +1,215 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d009-1",
+  "card-d009-2"
+ ],
+ "dayNumber": 9,
+ "weekNumber": 2,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Oh That I Knew Where to Find Him",
+ "subtitle": "Why do the wicked live?",
+ "estimatedMinutes": 17,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 21,
+   "testament": "OT",
+   "estimatedWords": 499
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 22,
+   "testament": "OT",
+   "estimatedWords": 463
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 23,
+   "testament": "OT",
+   "estimatedWords": 274
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 24,
+   "testament": "OT",
+   "estimatedWords": 467
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 3,
+   "testament": "NT",
+   "estimatedWords": 616
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. By now the friends have run out of new things to say.",
+  "literaryLens": "Compare what Eliphaz accuses Job of in 22:5–9 with what God said about him in 1:8.",
+  "heartPostureQuestion": "When has God felt absent, and what did you do?"
+ },
+ "teachBackPrompt": "How does Eliphaz go wrong in chapter 22, and what is Job looking for in chapter 23?",
+ "memorizationTarget": {
+  "id": "mem-week-02",
+  "weekNumber": 2,
+  "verseRef": "Job 19:25",
+  "preferredTranslation": "CSB",
+  "activeText": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-23-3-12",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 23,
+    "testament": "OT",
+    "estimatedWords": 178,
+    "verseStart": 3,
+    "verseEnd": 12
+   },
+   "heading": "East, west, north, south",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Oh that I knew where I might find him! That I might come even to his seat! I would set my cause in order before him, and fill my mouth with arguments. I would know the words which he would answer me, and understand what he would tell me. Would he contend with me in the greatness of his power? No, but he would listen to me. There the upright might reason with him, so I should be delivered forever from my judge. “If I go east, he is not there; if west, I can’t find him; He works to the north, but I can’t see him. He turns south, but I can’t catch a glimpse of him. But he knows the way that I take. When he has tried me, I will come out like gold. My foot has held fast to his steps. I have kept his way, and not turned away. I haven’t gone back from the commandment of his lips. I have treasured up the words of his mouth more than my necessary food."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "tried",
+     "lexiconId": "H974",
+     "verseNumber": 10
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Psalm 139:7-10",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "The psalm can’t get away from God. Job can’t find him."
+    },
+    {
+     "targetRef": "1 Peter 1:7",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Faith tested like gold in fire."
+    }
+   ]
+  },
+  {
+   "id": "mrk-3-31-35",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 3,
+    "testament": "NT",
+    "estimatedWords": 78,
+    "verseStart": 31,
+    "verseEnd": 35
+   },
+   "heading": "Who is my family?",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "His mother and his brothers came, and standing outside, they sent to him, calling him. A multitude was sitting around him, and they told him, “Behold, your mother, your brothers, and your sisters are outside looking for you.” He answered them, “Who are my mother and my brothers?” Looking around at those who sat around him, he said, “Behold, my mother and my brothers! For whoever does the will of God is my brother, my sister, and mother.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "will",
+     "lexiconId": "G2307",
+     "verseNumber": 35
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Mark 14:36",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Jesus does the will of God himself, at its hardest."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-009",
+  "passageRef": "Job 23:1-12",
+  "theologicalArc": "Eliphaz now invents sins for Job. A rule about God has become more important to him than the man in front of him. Job, meanwhile, wants only to find God’s door. He can’t find him anywhere, yet he says that God knows the way he takes.",
+  "christologicalConnection": "In Mark 3 Jesus’ own people think he is out of his mind, and teachers say he is in league with evil. He too knew what it was to be misjudged by religious people.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 23:8–10. Mark the word “But” at the start of verse 10.",
+   "meditatioPrompt": "Is there someone whose story you have filled in without asking?",
+   "oratioPrompt": "If God feels far off, tell him where you have looked."
+  },
+  "guidedPrayer": "Lord, I go east and you are not there. Still, you know the way I take. Hold on to me when I can’t find you. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Job 19:25",
+   "text": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-009",
+   "passageRef": "Job 21:1–24:25",
+   "eraContext": "Chapter 24 lists how the poor are robbed: moved boundary stones, stolen donkeys, a cloak taken as a pledge. Laws in Exodus and Deuteronomy forbid these same things, so Israelite readers would have known every one.",
+   "literaryStructure": "The third round breaks down. Eliphaz speaks (22), Bildad manages only six verses (25), and Zophar says nothing. Parts of 24 and 27 sound more like the friends than like Job, so some scholars think lines were moved. Others think Job is throwing their own words back at them.",
+   "keyTerms": [
+    {
+     "id": "H974",
+     "strongsNumber": "H974",
+     "language": "HEBREW",
+     "lemma": "בָּחַן",
+     "transliteration": "bâchan",
+     "pronunciation": "baw-khan'",
+     "morphologyExample": "Verb · Qal · imperative · 2nd person · masculine · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "test, examine",
+     "semanticRange": "to test (especially metals); generally and figuratively, to investigate",
+     "occurrenceCount": 29,
+     "usageNote": "A word used for testing metal to see that it is real."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Gregory the Great’s long book on Job reads his trials as the testing of a soul, and of the church.",
+     "primaryEvidence": "Gregory’s Moralia in Job."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Stresses that God is in control even when hidden.",
+     "primaryEvidence": "Verses 23:10 and 23:13–14, side by side."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "Sees a serious challenge, from inside the Bible, to the simple rule that good people do well.",
+     "primaryEvidence": "Chapter 21 answers claims made in chapters 18 and 20."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: how the traditions are summed up here"
+   ]
+  }
+ ]
+}

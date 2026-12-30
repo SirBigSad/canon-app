@@ -1,0 +1,290 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d008-1",
+  "card-d008-2"
+ ],
+ "dayNumber": 8,
+ "weekNumber": 2,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "I Know That My Redeemer Lives",
+ "subtitle": "A witness in heaven",
+ "estimatedMinutes": 18,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 15,
+   "testament": "OT",
+   "estimatedWords": 554
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 16,
+   "testament": "OT",
+   "estimatedWords": 367
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 17,
+   "testament": "OT",
+   "estimatedWords": 253
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 18,
+   "testament": "OT",
+   "estimatedWords": 325
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 19,
+   "testament": "OT",
+   "estimatedWords": 453
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 20,
+   "testament": "OT",
+   "estimatedWords": 504
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 4,
+   "testament": "OT",
+   "estimatedWords": 146
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. A “redeemer” was a close relative with a duty to step in for you.",
+  "literaryLens": "The friends get harsher. Watch for the two moments when Job looks up: 16:19 and 19:25.",
+  "heartPostureQuestion": "Who has stood up for you when nobody else would?"
+ },
+ "teachBackPrompt": "What did a “redeemer” do in Job’s world, and what does Job hope his will do?",
+ "memorizationTarget": {
+  "id": "mem-week-02",
+  "weekNumber": 2,
+  "verseRef": "Job 19:25",
+  "preferredTranslation": "CSB",
+  "activeText": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-16-18-21",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 16,
+    "testament": "OT",
+    "estimatedWords": 60,
+    "verseStart": 18,
+    "verseEnd": 21
+   },
+   "heading": "My witness is in heaven",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "“Earth, don’t cover my blood. Let my cry have no place to rest. Even now, behold, my witness is in heaven. He who vouches for me is on high. My friends scoff at me. My eyes pour out tears to God, that he would maintain the right of a man with God, of a son of man with his neighbor!"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "witness",
+     "lexiconId": "H5707",
+     "verseNumber": 19
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 4:10",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Job wants his blood to cry out, as Abel’s did."
+    },
+    {
+     "targetRef": "Romans 8:34",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Paul says Christ speaks for us at God’s right hand."
+    }
+   ]
+  },
+  {
+   "id": "job-19-23-27",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 19,
+    "testament": "OT",
+    "estimatedWords": 85,
+    "verseStart": 23,
+    "verseEnd": 27
+   },
+   "heading": "My Redeemer lives",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "“Oh that my words were now written! Oh that they were inscribed in a book! That with an iron pen and lead they were engraved in the rock forever! But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth. After my skin is destroyed, then I will see God in my flesh, whom I, even I, will see on my side. My eyes will see, and not as a stranger. “My heart is consumed within me."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "Redeemer",
+     "lexiconId": "H1350",
+     "verseNumber": 25
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Ruth 4:14",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "What a family redeemer looked like in daily life."
+    },
+    {
+     "targetRef": "Isaiah 44:6",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "God calls himself Israel’s Redeemer."
+    }
+   ]
+  },
+  {
+   "id": "psa-4-6-8",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 4,
+    "testament": "OT",
+    "estimatedWords": 55,
+    "verseStart": 6,
+    "verseEnd": 8
+   },
+   "heading": "Peace enough to sleep",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Many say, “Who will show us any good?” Yahweh, let the light of your face shine on us. You have put gladness in my heart, more than when their grain and their new wine are increased. In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "peace",
+     "lexiconId": "H7965",
+     "verseNumber": 8
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Numbers 6:26",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "Echoes the priests’ blessing: may God’s face shine on you."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-008",
+  "passageRef": "Job 19:23-27",
+  "theologicalArc": "Everyone has left Job: family, servants, friends. At the very bottom he says he knows his redeemer is alive. He doesn’t explain how he knows, and his trouble doesn’t end that day. It is one of the bravest sentences in the Bible.",
+  "christologicalConnection": "Christians have sung these words at gravesides for centuries, hearing Jesus in them: the relative who took on our flesh, and lives. Job may not have meant all of that. The church came to hear it in the light of Easter.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 19:13–22 first, then 23–27. Feel how sudden the turn is.",
+   "meditatioPrompt": "What do you know about God that your week doesn’t show?",
+   "oratioPrompt": "Finish this sentence before God: “As for me, I know that …”"
+  },
+  "guidedPrayer": "Living Redeemer, when others go quiet, speak for me. Let me see you, and not as a stranger. Tonight let me lie down in peace. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Job 19:25",
+   "text": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-008",
+   "passageRef": "Job 15:1–20:29",
+   "eraContext": "A redeemer had real duties in Israel’s law, such as buying back family land. Who Job’s redeemer is has long been debated: God himself, or a heavenly go-between who will argue for Job, like the witness of 16:19.",
+   "literaryStructure": "The second round of speeches. The friends have stopped comforting and only describe the fate of the wicked. Job’s hope rises just where the case against him is loudest.",
+   "keyTerms": [
+    {
+     "id": "H5707",
+     "strongsNumber": "H5707",
+     "language": "HEBREW",
+     "lemma": "עֵד",
+     "transliteration": "ʻêd",
+     "pronunciation": "ayd",
+     "morphologyExample": "Noun · masculine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "witness",
+     "semanticRange": "concretely, a witness; abstractly, testimony; specifically, a recorder, i.e. prince",
+     "occurrenceCount": 70,
+     "usageNote": "Someone who will speak for him in court. Job believes there is one, even while he feels God has turned on him."
+    },
+    {
+     "id": "H1350",
+     "strongsNumber": "H1350",
+     "language": "HEBREW",
+     "lemma": "גָּאַל",
+     "transliteration": "gâʼal",
+     "pronunciation": "gaw-al'",
+     "morphologyExample": "Verb · Qal · participle · masculine · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "redeem, act as next of kin",
+     "semanticRange": "to be the next of kin (and as such to buy back a relative's property, marry his widow, etc.)",
+     "occurrenceCount": 104,
+     "usageNote": "The relative who buys back land, frees a family member or stands up for the dead. The same word is used of Boaz in Ruth, and of God in Isaiah."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Job 19:26",
+     "witnesses": [
+      "MT",
+      "LXX"
+     ],
+     "variantSummary": "The Hebrew of this verse is very hard. “In my flesh” could also be “from my flesh” or “without my flesh”. So it isn’t certain whether Job expects to see God in this life or after it.",
+     "significance": "HIGH"
+    }
+   ],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Read as a hope of bodily resurrection, and used in prayers for the dead.",
+     "primaryEvidence": "The Latin Bible’s wording, “on the last day I shall rise from the earth”."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Often read as a real glimpse of Christ and resurrection, though many commentators claim less for it.",
+     "primaryEvidence": "The words “after my skin is destroyed” and “in my flesh”."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "Job expects to be cleared, probably in this life, by God or by a defender in heaven.",
+     "primaryEvidence": "Job speaks elsewhere of death as final (14:12), and he does see God in 42:5."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: the manuscripts of Job 19:26; how the traditions are summed up here"
+   ]
+  }
+ ]
+}

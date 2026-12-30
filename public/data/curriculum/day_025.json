@@ -1,0 +1,255 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d025-1",
+  "card-d025-2"
+ ],
+ "dayNumber": 25,
+ "weekNumber": 4,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Back to Bethel",
+ "subtitle": "Dinah, Rachel and Esau’s family",
+ "estimatedMinutes": 16,
+ "themes": [
+  "covenant",
+  "grace"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 34,
+   "testament": "OT",
+   "estimatedWords": 750
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 35,
+   "testament": "OT",
+   "estimatedWords": 609
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 36,
+   "testament": "OT",
+   "estimatedWords": 813
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 13,
+   "testament": "OT",
+   "estimatedWords": 99
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, around Shechem, Bethel and Bethlehem.",
+  "literaryLens": "In chapter 34, notice who speaks and who never does.",
+  "heartPostureQuestion": "Whose pain have you talked about without asking them?"
+ },
+ "teachBackPrompt": "What goes wrong at Shechem, and what does God ask the family to do next?",
+ "memorizationTarget": {
+  "id": "mem-week-04",
+  "weekNumber": 4,
+  "verseRef": "Genesis 28:15",
+  "preferredTranslation": "CSB",
+  "activeText": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-34-5-7",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 34,
+    "testament": "OT",
+    "estimatedWords": 81,
+    "verseStart": 5,
+    "verseEnd": 7
+   },
+   "heading": "A thing that ought not to be done",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Now Jacob heard that he had defiled Dinah, his daughter; and his sons were with his livestock in the field. Jacob held his peace until they came. Hamor the father of Shechem went out to Jacob to talk with him. The sons of Jacob came in from the field when they heard it. The men were grieved, and they were very angry, because he had done folly in Israel in lying with Jacob’s daughter, a thing ought not to be done."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "folly",
+     "lexiconId": "H5039",
+     "verseNumber": 7
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "2 Samuel 13:12",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Another Tamar, King David’s daughter, uses the same words when her brother attacks her."
+    },
+    {
+     "targetRef": "Genesis 49:5-7",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "On his deathbed Jacob condemns what Simeon and Levi did."
+    }
+   ]
+  },
+  {
+   "id": "gen-35-1-15",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 35,
+    "testament": "OT",
+    "estimatedWords": 373,
+    "verseStart": 1,
+    "verseEnd": 15
+   },
+   "heading": "Put away the foreign gods",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "God said to Jacob, “Arise, go up to Bethel, and live there. Make there an altar to God, who appeared to you when you fled from the face of Esau your brother.” Then Jacob said to his household, and to all who were with him, “Put away the foreign gods that are among you, purify yourselves, change your garments. Let’s arise, and go up to Bethel. I will make there an altar to God, who answered me in the day of my distress, and was with me on the way which I went.” They gave to Jacob all the foreign gods which were in their hands, and the rings which were in their ears; and Jacob hid them under the oak which was by Shechem. They traveled, and a terror of God was on the cities that were around them, and they didn’t pursue the sons of Jacob. So Jacob came to Luz (that is, Bethel), which is in the land of Canaan, he and all the people who were with him. He built an altar there, and called the place El Beth El; because there God was revealed to him, when he fled from the face of his brother. Deborah, Rebekah’s nurse, died, and she was buried below Bethel under the oak; and its name was called Allon Bacuth. God appeared to Jacob again, when he came from Paddan Aram, and blessed him. God said to him, “Your name is Jacob. Your name shall not be Jacob any more, but your name will be Israel.” He named him Israel. God said to him, “I am God Almighty. Be fruitful and multiply. A nation and a company of nations will be from you, and kings will come out of your body. The land which I gave to Abraham and Isaac, I will give it to you, and to your offspring after you I will give the land.” God went up from him in the place where he spoke with him. Jacob set up a pillar in the place where he spoke with him, a pillar of stone. He poured out a drink offering on it, and poured oil on it. Jacob called the name of the place where God spoke with him “Bethel”."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "purify",
+     "lexiconId": "H2891",
+     "verseNumber": 2
+    },
+    {
+     "surfaceWord": "Israel",
+     "lexiconId": "H3478",
+     "verseNumber": 10
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Joshua 24:23",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Joshua says it again later, also at Shechem."
+    },
+    {
+     "targetRef": "Genesis 1:28",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "“Be fruitful and multiply” is said over Jacob’s family."
+    }
+   ]
+  },
+  {
+   "id": "psa-13-1-6",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 13,
+    "testament": "OT",
+    "estimatedWords": 99,
+    "verseStart": 1,
+    "verseEnd": 6
+   },
+   "heading": "How long?",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "How long, Yahweh? Will you forget me forever? How long will you hide your face from me? How long shall I take counsel in my soul, having sorrow in my heart every day? How long shall my enemy triumph over me? Behold, and answer me, Yahweh, my God. Give light to my eyes, lest I sleep in death; lest my enemy say, “I have prevailed against him;” lest my adversaries rejoice when I fall. But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "loving kindness",
+     "lexiconId": "H2617",
+     "verseNumber": 5
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Revelation 6:10",
+     "direction": "OT_TO_NT",
+     "relationship": "ECHO",
+     "note": "The martyrs ask it too: how long?"
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-025",
+  "passageRef": "Genesis 34:1–35:29",
+  "theologicalArc": "Dinah is assaulted. Her father keeps quiet, her brothers answer with a massacre, and nobody records a word from her. The Bible doesn’t tidy this up. Then God calls the family back to where Jacob first met him. They bury their idols, and soon Rachel too. God stays with them through all of it.",
+  "christologicalConnection": "Psalm 13 asks “how long?” four times and still ends in trust. Christians pray it with Jesus, who cried out from the cross and was heard.",
+  "lectioDivina": {
+   "lectioPrompt": "Read Psalm 13 as if Dinah were praying it.",
+   "meditatioPrompt": "What would you need to bury in order to go back to your Bethel?",
+   "oratioPrompt": "Pray for people who have been harmed and not listened to. If that is you, God hears you, and it wasn’t your fault."
+  },
+  "guidedPrayer": "How long, O God? Hear every voice that was left out. Make our homes safe. Lead us back to the place where you met us. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 28:15",
+   "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-025",
+   "passageRef": "Genesis 34:1–36:43",
+   "eraContext": "Marriage in this world was arranged between families and involved a bride price. Interpreters discuss exactly what the verbs in 34:2 say about force. Most read an assault, and the word “humbled” is used that way elsewhere. The brothers treat it as a wrong done to the family, which is part of the sadness.",
+   "literaryStructure": "Chapter 35 gathers up loose ends: Bethel again, the new name again, three deaths, twelve sons. Chapter 36 gives Esau a full family record before the story leaves him, just as Ishmael got one. It lists kings of Edom from the time “before any king reigned over the children of Israel” (36:31), which sounds like someone writing after Israel had kings.",
+   "keyTerms": [
+    {
+     "id": "H5039",
+     "strongsNumber": "H5039",
+     "language": "HEBREW",
+     "lemma": "נְבָלָה",
+     "transliteration": "nᵉbâlâh",
+     "pronunciation": "neb-aw-law'",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "outrage, disgrace",
+     "semanticRange": "foolishness, i.e. (morally) wickedness; concretely, a crime; by extension, punishment",
+     "occurrenceCount": 13,
+     "usageNote": "Far stronger than “silly”. It is used for acts that tear a community apart."
+    },
+    {
+     "id": "H2891",
+     "strongsNumber": "H2891",
+     "language": "HEBREW",
+     "lemma": "טָהֵר",
+     "transliteration": "ṭâhêr",
+     "pronunciation": "taw-hare'",
+     "morphologyExample": "Verb · Hithpael · imperative · 2nd person · masculine · plural",
+     "partOfSpeech": "Conjunction",
+     "shortGloss": "be clean",
+     "semanticRange": "to be pure (physical sound, clear, unadulterated; Levitically, uncontaminated; morally, innocent or holy)",
+     "occurrenceCount": 94,
+     "usageNote": "A word from worship. The family gets ready as though going to a temple."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-025-1",
+     "title": "Merneptah Stele",
+     "corpus": "ANE",
+     "dateLabel": "Egypt, c. 1208 BCE",
+     "biblicalRef": "Genesis 35:10",
+     "excerptSummary": "A pharaoh’s victory poem claims that Israel is laid waste and its seed is no more.",
+     "sharedMotif": "The earliest widely accepted mention of the name Israel outside the Bible.",
+     "theologicalContrast": "It names a people in Canaan, and says nothing about Jacob."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: Merneptah Stele"
+   ]
+  }
+ ]
+}

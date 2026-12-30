@@ -1,0 +1,288 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d006-1",
+  "card-d006-2"
+ ],
+ "dayNumber": 6,
+ "weekNumber": 1,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "If a Man Dies, Will He Live Again?",
+ "subtitle": "Zophar speaks, and Job looks at a tree",
+ "estimatedMinutes": 18,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 10,
+   "testament": "OT",
+   "estimatedWords": 389
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 11,
+   "testament": "OT",
+   "estimatedWords": 323
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 12,
+   "testament": "OT",
+   "estimatedWords": 391
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 13,
+   "testament": "OT",
+   "estimatedWords": 397
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 14,
+   "testament": "OT",
+   "estimatedWords": 396
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 2,
+   "testament": "NT",
+   "estimatedWords": 662
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. Most of the Old Testament says little about life after death. People spoke of Sheol, the place of all the dead.",
+  "literaryLens": "Look for pictures from nature: clay, a tree stump, water wearing down stone.",
+  "heartPostureQuestion": "What do you hope is true about death?"
+ },
+ "teachBackPrompt": "Why does Job compare a person with a tree, and which one does he think has more hope?",
+ "memorizationTarget": {
+  "id": "mem-week-01",
+  "weekNumber": 1,
+  "verseRef": "Genesis 1:1",
+  "preferredTranslation": "CSB",
+  "activeText": "In the beginning, God created the heavens and the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-13-13-19",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 13,
+    "testament": "OT",
+    "estimatedWords": 110,
+    "verseStart": 13,
+    "verseEnd": 19
+   },
+   "heading": "I will argue my case",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "“Be silent! Leave me alone, that I may speak. Let come on me what will. Why should I take my flesh in my teeth, and put my life in my hand? Behold, he will kill me. I have no hope. Nevertheless, I will maintain my ways before him. This also will be my salvation, that a godless man will not come before him. Listen carefully to my speech. Let my declaration be in your ears. See now, I have set my cause in order. I know that I am righteous. Who is he who will contend with me? For then would I hold my peace and give up the spirit."
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Philippians 1:19",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Paul’s “this will turn out to my salvation” uses the same Greek words as the old Greek version of Job 13:16."
+    }
+   ]
+  },
+  {
+   "id": "job-14-7-15",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 14,
+    "testament": "OT",
+    "estimatedWords": 182,
+    "verseStart": 7,
+    "verseEnd": 15
+   },
+   "heading": "Hope for a tree",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "“For there is hope for a tree if it is cut down, that it will sprout again, that the tender branch of it will not cease. Though its root grows old in the earth, and its stock dies in the ground, yet through the scent of water it will bud, and sprout boughs like a plant. But man dies, and is laid low. Yes, man gives up the spirit, and where is he? As the waters fail from the sea, and the river wastes and dries up, so man lies down and doesn’t rise. Until the heavens are no more, they will not awake, nor be roused out of their sleep. “Oh that you would hide me in Sheol, that you would keep me secret until your wrath is past, that you would appoint me a set time and remember me! If a man dies, will he live again? I would wait all the days of my warfare, until my release should come. You would call, and I would answer you. You would have a desire for the work of your hands."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "hope",
+     "lexiconId": "H8615",
+     "verseNumber": 7
+    },
+    {
+     "surfaceWord": "Sheol",
+     "lexiconId": "H7585",
+     "verseNumber": 13
+    },
+    {
+     "surfaceWord": "release",
+     "lexiconId": "H2487",
+     "verseNumber": 14
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Isaiah 11:1",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "A shoot from a cut-down stump becomes a picture of the coming king."
+    },
+    {
+     "targetRef": "1 Corinthians 15:20",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "The New Testament’s answer to Job’s question."
+    }
+   ]
+  },
+  {
+   "id": "mrk-2-5-12",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 2,
+    "testament": "NT",
+    "estimatedWords": 155,
+    "verseStart": 5,
+    "verseEnd": 12
+   },
+   "heading": "Your sins are forgiven",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "Jesus, seeing their faith, said to the paralytic, “Son, your sins are forgiven you.” But there were some of the scribes sitting there, and reasoning in their hearts, “Why does this man speak blasphemies like that? Who can forgive sins but God alone?” Immediately Jesus, perceiving in his spirit that they so reasoned within themselves, said to them, “Why do you reason these things in your hearts? Which is easier, to tell the paralytic, ‘Your sins are forgiven;’ or to say, ‘Arise, and take up your bed, and walk?’ But that you may know that the Son of Man has authority on earth to forgive sins”—he said to the paralytic— “I tell you, arise, take up your mat, and go to your house.” He arose, and immediately took up the mat, and went out in front of them all; so that they were all amazed, and glorified God, saying, “We never saw anything like this!”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "authority",
+     "lexiconId": "G1849",
+     "verseNumber": 10
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Daniel 7:13-14",
+     "direction": "NT_TO_OT",
+     "relationship": "ALLUSION",
+     "note": "“Son of Man” may recall the figure who is given authority in Daniel’s vision."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-006",
+  "passageRef": "Job 10:1–14:22",
+  "theologicalArc": "Job reminds God that he made him by hand, like clay. Then he asks the question under every funeral: if a man dies, will he live again? He has no answer yet, only a longing that God might miss him and call.",
+  "christologicalConnection": "In Mark 2 Jesus forgives before he heals, and the teachers ask who can do that but God. Job wanted God to forgive him and come near. In Jesus, Mark says, he did.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 14:13–15 as a wish, not a doctrine.",
+   "meditatioPrompt": "What would it mean to you if God wanted you back?",
+   "oratioPrompt": "Pray for someone whose death you still carry."
+  },
+  "guidedPrayer": "Maker of my body, you know what I am made of. When hope is cut to a stump, send up something green. Call, and I will answer. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 1:1",
+   "text": "In the beginning, God created the heavens and the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-006",
+   "passageRef": "Job 10:1–14:22",
+   "eraContext": "A clear hope of resurrection comes late in the Old Testament (Daniel 12:2 is the plainest place). Job 14 is a person reaching for something his world hadn’t promised him.",
+   "literaryStructure": "This closes the first round of speeches. Job’s reply is his longest so far, and it turns from the friends (12:1–13:19) to God (13:20–14:22).",
+   "keyTerms": [
+    {
+     "id": "H8615",
+     "strongsNumber": "H8615",
+     "language": "HEBREW",
+     "lemma": "תִּקְוָה",
+     "transliteration": "tiqvâh",
+     "pronunciation": "tik-vaw'",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "hope, expectation",
+     "semanticRange": "literally a cord (as an attachment); figuratively, expectancy",
+     "occurrenceCount": 34,
+     "usageNote": "A stump has it. Job isn’t sure that he does."
+    },
+    {
+     "id": "H7585",
+     "strongsNumber": "H7585",
+     "language": "HEBREW",
+     "lemma": "שְׁאוֹל",
+     "transliteration": "shᵉʼôwl",
+     "pronunciation": "sheh-ole'",
+     "morphologyExample": "Noun · singular",
+     "partOfSpeech": "Preposition",
+     "shortGloss": "the grave, the place of the dead",
+     "semanticRange": "Hades or the world of the dead (as if a subterranean retreat), including its accessories and inmates",
+     "occurrenceCount": 66,
+     "usageNote": "Not hell. The shadowy place where everyone goes. Job asks to be hidden there only for a while."
+    },
+    {
+     "id": "H2487",
+     "strongsNumber": "H2487",
+     "language": "HEBREW",
+     "lemma": "חֲלִיפָה",
+     "transliteration": "chălîyphâh",
+     "pronunciation": "khal-ee-faw'",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "change, relief",
+     "semanticRange": "alternation",
+     "occurrenceCount": 12,
+     "usageNote": "Used for a fresh shift of soldiers or workers taking over. It comes from the same root as the tree that will “sprout again” in verse 7."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Job 13:15",
+     "witnesses": [
+      "MT"
+     ],
+     "variantSummary": "The written Hebrew says “not”, giving “I have no hope”, as here. The scribes’ margin says “in him”, giving the famous “Though he slay me, yet will I trust in him.” In Hebrew the two words sound the same. Many scholars think “no hope” came first because it is the harder reading.",
+     "significance": "HIGH"
+    }
+   ],
+   "primarySources": [
+    {
+     "id": "ps-006-1",
+     "title": "Dispute between a Man and His Ba",
+     "corpus": "ANE",
+     "dateLabel": "Egypt, c. 1900 BCE",
+     "biblicalRef": "Job 3:20-22",
+     "excerptSummary": "A weary man debates with his own soul about whether death would be better than life.",
+     "sharedMotif": "A sufferer who speaks openly of wanting to die.",
+     "theologicalContrast": "He argues with his own soul. Job argues with God."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: the manuscripts of Job 13:15 (Christianity Today, reporting David Instone-Brewer)",
+    "Not yet checked against a source: Dispute between a Man and His Ba"
+   ]
+  }
+ ]
+}

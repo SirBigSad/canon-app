@@ -39,6 +39,34 @@ test('related passages all point at real chapters', () => {
 test('the list of days with study notes is up to date (npm run plan)', () => {
   expect(json('curriculum/index.json')).toEqual(packs.map((f) => +f.match(/\d+/)![0]).sort((a, b) => a - b));
 });
+test('long quotes in the study notes are the WEB, word for word', () => {
+  const norm = (s: string) => s.toLowerCase().replace(/[¶’‘]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const bible = BOOKS.map((b) => norm(json(`translations/web/${b.id}.json`).c.flat().join(' '))).join(' | ');
+  // not quoted from the WEB: older translations being discussed, and names from the ancient world
+  const known = ['Though he slay me, yet will I trust in him.', 'on the last day I shall rise from the earth', 'I will praise the lord of wisdom', 'house of the foundation of heaven and earth'];
+  const wrong: string[] = [];
+  for (const f of packs) {
+    if (f === 'day_001.json' || f === 'day_268.json') continue; // from the design doc
+    const { segments, ...notes } = json(`curriculum/${f}`);
+    const words = JSON.stringify([notes, segments.map((s: any) => s.crossReferences)]);
+    for (const [, q] of words.matchAll(/“([^”]+)”/g)) if (q.split(' ').length >= 6 && !known.includes(q) && !bible.includes(norm(q))) wrong.push(`${f}: ${q}`);
+  }
+  expect(wrong).toEqual([]);
+});
+test('every outside source says whether it was checked', () => {
+  for (const f of packs) {
+    if (f === 'day_001.json' || f === 'day_268.json') continue;
+    for (const a of json(`curriculum/${f}`).academicNotes) {
+      const said = a.sourceCitations.join(' ');
+      for (const p of a.primarySources) expect(said, f).toContain(p.title);
+      for (const m of a.manuscriptNotes) expect(said, f).toContain(m.verseRef);
+    }
+  }
+});
+test('the first thirty days all have study notes', () => {
+  const have = new Set(json('curriculum/index.json'));
+  expect(plan.days.slice(0, 30).filter((d) => !d.isGraceDay && !have.has(d.dayNumber)).map((d) => d.dayNumber)).toEqual([]);
+});
 for (const f of packs) test(`${f} is complete and belongs to its day`, () => {
   const d = dayPack.parse(json(`curriculum/${f}`)), p = plan.days[d.dayNumber - 1];
   expect(f).toBe(`day_${String(d.dayNumber).padStart(3, '0')}.json`);

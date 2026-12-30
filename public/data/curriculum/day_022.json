@@ -1,0 +1,315 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d022-1",
+  "card-d022-2"
+ ],
+ "dayNumber": 22,
+ "weekNumber": 4,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Surely the Lord Is in This Place",
+ "subtitle": "A stolen blessing, and a stairway",
+ "estimatedMinutes": 18,
+ "themes": [
+  "covenant",
+  "grace"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 27,
+   "testament": "OT",
+   "estimatedWords": 1161
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 28,
+   "testament": "OT",
+   "estimatedWords": 586
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 29,
+   "testament": "OT",
+   "estimatedWords": 759
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 11,
+   "testament": "OT",
+   "estimatedWords": 125
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors. A father’s spoken blessing was thought to have real force and couldn’t be taken back.",
+  "literaryLens": "Isaac uses every sense but sight. Follow touch, smell, taste and hearing.",
+  "heartPostureQuestion": "When has God met you on the run?"
+ },
+ "teachBackPrompt": "What does God promise Jacob at Bethel, and what had Jacob done to earn it?",
+ "memorizationTarget": {
+  "id": "mem-week-04",
+  "weekNumber": 4,
+  "verseRef": "Genesis 28:15",
+  "preferredTranslation": "CSB",
+  "activeText": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-27-30-38",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 27,
+    "testament": "OT",
+    "estimatedWords": 260,
+    "verseStart": 30,
+    "verseEnd": 38
+   },
+   "heading": "Bless me too",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "As soon as Isaac had finished blessing Jacob, and Jacob had just gone out from the presence of Isaac his father, Esau his brother came in from his hunting. He also made savory food, and brought it to his father. He said to his father, “Let my father arise, and eat of his son’s venison, that your soul may bless me.” Isaac his father said to him, “Who are you?” He said, “I am your son, your firstborn, Esau.” Isaac trembled violently, and said, “Who, then, is he who has taken venison, and brought it to me, and I have eaten of all before you came, and have blessed him? Yes, he will be blessed.” When Esau heard the words of his father, he cried with an exceedingly great and bitter cry, and said to his father, “Bless me, even me also, my father.” He said, “Your brother came with deceit, and has taken away your blessing.” He said, “Isn’t he rightly named Jacob? For he has supplanted me these two times. He took away my birthright. See, now he has taken away my blessing.” He said, “Haven’t you reserved a blessing for me?” Isaac answered Esau, “Behold, I have made him your lord, and all his brothers I have given to him for servants. I have sustained him with grain and new wine. What then will I do for you, my son?” Esau said to his father, “Do you have just one blessing, my father? Bless me, even me also, my father.” Esau lifted up his voice, and wept."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "blessing",
+     "lexiconId": "H1293",
+     "verseNumber": 36
+    },
+    {
+     "surfaceWord": "supplanted",
+     "lexiconId": "H6117",
+     "verseNumber": 36
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Hebrews 12:17",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Remembers Esau’s tears."
+    },
+    {
+     "targetRef": "Genesis 29:25",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "The deceiver will soon be deceived, also in the dark."
+    }
+   ]
+  },
+  {
+   "id": "gen-28-10-17",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 28,
+    "testament": "OT",
+    "estimatedWords": 237,
+    "verseStart": 10,
+    "verseEnd": 17
+   },
+   "heading": "The gate of heaven",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Jacob went out from Beersheba, and went toward Haran. He came to a certain place, and stayed there all night, because the sun had set. He took one of the stones of the place, and put it under his head, and lay down in that place to sleep. He dreamed and saw a stairway set upon the earth, and its top reached to heaven. Behold, the angels of God were ascending and descending on it. Behold, Yahweh stood above it, and said, “I am Yahweh, the God of Abraham your father, and the God of Isaac. I will give the land you lie on to you and to your offspring. Your offspring will be as the dust of the earth, and you will spread abroad to the west, and to the east, and to the north, and to the south. In you and in your offspring, all the families of the earth will be blessed. Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.” Jacob awakened out of his sleep, and he said, “Surely Yahweh is in this place, and I didn’t know it.” He was afraid, and said, “How awesome this place is! This is none other than God’s house, and this is the gate of heaven.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "stairway",
+     "lexiconId": "H5551",
+     "verseNumber": 12
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "John 1:51",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Jesus says angels will go up and down on him."
+    },
+    {
+     "targetRef": "Genesis 11:4",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "At Babel people tried to build up to heaven. Here heaven comes down."
+    }
+   ]
+  },
+  {
+   "id": "gen-29-31-35",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 29,
+    "testament": "OT",
+    "estimatedWords": 128,
+    "verseStart": 31,
+    "verseEnd": 35
+   },
+   "heading": "Leah is seen",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Yahweh saw that Leah was hated, and he opened her womb, but Rachel was barren. Leah conceived, and bore a son, and she named him Reuben. For she said, “Because Yahweh has looked at my affliction; for now my husband will love me.” She conceived again, and bore a son, and said, “Because Yahweh has heard that I am hated, he has therefore given me this son also.” She named him Simeon. She conceived again, and bore a son. She said, “Now this time my husband will be joined to me, because I have borne him three sons.” Therefore his name was called Levi. She conceived again, and bore a son. She said, “This time I will praise Yahweh.” Therefore she named him Judah. Then she stopped bearing."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "hated",
+     "lexiconId": "H8130",
+     "verseNumber": 31
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Matthew 1:2",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Jesus’ family line runs through Leah’s son Judah."
+    }
+   ]
+  },
+  {
+   "id": "psa-11-1-4",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 11,
+    "testament": "OT",
+    "estimatedWords": 77,
+    "verseStart": 1,
+    "verseEnd": 4
+   },
+   "heading": "If the foundations are destroyed",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "In Yahweh, I take refuge. How can you say to my soul, “Flee as a bird to your mountain”? For, behold, the wicked bend their bows. They set their arrows on the strings, that they may shoot in darkness at the upright in heart. If the foundations are destroyed, what can the righteous do? Yahweh is in his holy temple. Yahweh is on his throne in heaven. His eyes observe. His eyes examine the children of men."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "foundations",
+     "lexiconId": "H8356",
+     "verseNumber": 3
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Habakkuk 2:20",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "The LORD is in his holy temple."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-022",
+  "passageRef": "Genesis 28:10-22",
+  "theologicalArc": "Jacob has lied to his father and broken his brother’s heart. He falls asleep on a stone with nothing, and God comes. There is no scolding, only a promise: I am with you, I will keep you, I will bring you back. Then life begins to teach him. He is cheated just as he cheated.",
+  "christologicalConnection": "Jesus tells Nathanael he will see angels going up and down on the Son of Man. The place where heaven touches earth is no longer a spot on the map. It is a person.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 28:15 and count the promises.",
+   "meditatioPrompt": "Which place in your life have you written off as empty of God?",
+   "oratioPrompt": "Say this where you are now: “Surely Yahweh is in this place.”"
+  },
+  "guidedPrayer": "God of Bethel, you were here and I didn’t know it. Go with me, keep me and bring me home. Look kindly on everyone who feels unloved. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 28:15",
+   "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-022",
+   "passageRef": "Genesis 27:1–29:35",
+   "eraContext": "Bethel means “house of God” and later became one of Israel’s main places of worship. The story explains why it was holy. King Jeroboam’s golden calf would stand there too, so for later readers the name had a shadow over it.",
+   "literaryStructure": "Night scenes frame Jacob’s journey: the dream at Bethel as he leaves (28) and the wrestling at the Jabbok as he returns (32). Laban’s line about not giving “the younger before the firstborn” lands exactly on what Jacob did.",
+   "keyTerms": [
+    {
+     "id": "H1293",
+     "strongsNumber": "H1293",
+     "language": "HEBREW",
+     "lemma": "בְּרָכָה",
+     "transliteration": "Bᵉrâkâh",
+     "pronunciation": "ber-aw-kaw'",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "blessing",
+     "semanticRange": "benediction; by implication prosperity",
+     "occurrenceCount": 69,
+     "usageNote": "Esau puts the two words together: Jacob took his birthright (bekhorah), and now his blessing (berakhah)."
+    },
+    {
+     "id": "H6117",
+     "strongsNumber": "H6117",
+     "language": "HEBREW",
+     "lemma": "עָקַב",
+     "transliteration": "ʻâqab",
+     "pronunciation": "aw-kab'",
+     "morphologyExample": "Verb · Qal · imperfect, “and then” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "grab the heel, cheat",
+     "semanticRange": "to seize by the heel; figuratively, to circumvent (as if tripping up the heels); also to restrain (as if holding by the heel)",
+     "occurrenceCount": 5,
+     "usageNote": "A bitter pun on Jacob’s name."
+    },
+    {
+     "id": "H5551",
+     "strongsNumber": "H5551",
+     "language": "HEBREW",
+     "lemma": "סֻלָּם",
+     "transliteration": "çullâm",
+     "pronunciation": "sool-lawm'",
+     "morphologyExample": "Noun · masculine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "stairway, ramp",
+     "semanticRange": "a stair-case",
+     "occurrenceCount": 1,
+     "usageNote": "Found only here in the Bible. Probably a great flight of steps, not a ladder with rungs."
+    },
+    {
+     "id": "H8130",
+     "strongsNumber": "H8130",
+     "language": "HEBREW",
+     "lemma": "שָׂנֵא",
+     "transliteration": "sânêʼ",
+     "pronunciation": "saw-nay'",
+     "morphologyExample": "Verb · Qal · passive participle · feminine · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "hate, love less",
+     "semanticRange": "to hate (personally)",
+     "occurrenceCount": 146,
+     "usageNote": "Unloved beside her sister. God’s care starts with her, and from her come Levi and Judah."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-022-1",
+     "title": "The temple towers of Mesopotamia",
+     "corpus": "ANE",
+     "dateLabel": "3rd–1st millennium BCE",
+     "biblicalRef": "Genesis 28:12-17",
+     "excerptSummary": "Stepped towers with great staircases joined heaven and earth. Babylon’s was named “house of the foundation of heaven and earth”.",
+     "sharedMotif": "A stairway reaching heaven, at a place called the gate of heaven.",
+     "theologicalContrast": "Nobody builds this one. A runaway sees it in his sleep."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: The temple towers of Mesopotamia (livius.org, for the name of Babylon’s tower)"
+   ]
+  }
+ ]
+}

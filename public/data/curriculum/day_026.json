@@ -1,0 +1,286 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d026-1",
+  "card-d026-2"
+ ],
+ "dayNumber": 26,
+ "weekNumber": 4,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Examine It, Now",
+ "subtitle": "Joseph sold, and Tamar proved right",
+ "estimatedMinutes": 19,
+ "themes": [
+  "covenant",
+  "wisdom",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 37,
+   "testament": "OT",
+   "estimatedWords": 887
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 38,
+   "testament": "OT",
+   "estimatedWords": 726
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 10,
+   "testament": "NT",
+   "estimatedWords": 1135
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors. The Joseph story begins, the longest in Genesis.",
+  "literaryLens": "The same Hebrew words, “Examine it, now” and “Please discern”, come in 37:32 and 38:25. Compare the scenes.",
+  "heartPostureQuestion": "When have you been caught by the truth, and was it a mercy?"
+ },
+ "teachBackPrompt": "How does Judah change between chapter 37 and the end of chapter 38?",
+ "memorizationTarget": {
+  "id": "mem-week-04",
+  "weekNumber": 4,
+  "verseRef": "Genesis 28:15",
+  "preferredTranslation": "CSB",
+  "activeText": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-37-3-11",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 37,
+    "testament": "OT",
+    "estimatedWords": 231,
+    "verseStart": 3,
+    "verseEnd": 11
+   },
+   "heading": "The tunic and the dreams",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Now Israel loved Joseph more than all his children, because he was the son of his old age, and he made him a tunic of many colors. His brothers saw that their father loved him more than all his brothers, and they hated him, and couldn’t speak peaceably to him. Joseph dreamed a dream, and he told it to his brothers, and they hated him all the more. He said to them, “Please hear this dream which I have dreamed: for behold, we were binding sheaves in the field, and behold, my sheaf arose and also stood upright; and behold, your sheaves came around, and bowed down to my sheaf.” His brothers asked him, “Will you indeed reign over us? Will you indeed have dominion over us?” They hated him all the more for his dreams and for his words. He dreamed yet another dream, and told it to his brothers, and said, “Behold, I have dreamed yet another dream: and behold, the sun and the moon and eleven stars bowed down to me.” He told it to his father and to his brothers. His father rebuked him, and said to him, “What is this dream that you have dreamed? Will I and your mother and your brothers indeed come to bow ourselves down to you to the earth?” His brothers envied him, but his father kept this saying in mind."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "tunic",
+     "lexiconId": "H3801",
+     "verseNumber": 3
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "2 Samuel 13:18",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "The only other person with this kind of robe is David’s daughter Tamar. Hers is torn as well."
+    },
+    {
+     "targetRef": "Acts 7:9",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Stephen retells it: they were jealous, “God was with him”."
+    }
+   ]
+  },
+  {
+   "id": "gen-38-24-26",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 38,
+    "testament": "OT",
+    "estimatedWords": 94,
+    "verseStart": 24,
+    "verseEnd": 26
+   },
+   "heading": "More righteous than I",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "About three months later, Judah was told, “Tamar, your daughter-in-law, has played the prostitute. Moreover, behold, she is with child by prostitution.” Judah said, “Bring her out, and let her be burned.” When she was brought out, she sent to her father-in-law, saying, “I am with child by the man who owns these.” She also said, “Please discern whose these are—the signet, and the cords, and the staff.” Judah acknowledged them, and said, “She is more righteous than I, because I didn’t give her to Shelah, my son.” He knew her again no more."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "acknowledged",
+     "lexiconId": "H5234",
+     "verseNumber": 26
+    },
+    {
+     "surfaceWord": "righteous",
+     "lexiconId": "H6663",
+     "verseNumber": 26
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Matthew 1:3",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Tamar is named in the family line of Jesus."
+    },
+    {
+     "targetRef": "Ruth 4:12",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "Bethlehem blesses Ruth by mentioning Tamar’s son."
+    },
+    {
+     "targetRef": "Deuteronomy 25:5-6",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "The law about a widow and her husband’s brother."
+    }
+   ]
+  },
+  {
+   "id": "mrk-10-42-45",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 10,
+    "testament": "NT",
+    "estimatedWords": 89,
+    "verseStart": 42,
+    "verseEnd": 45
+   },
+   "heading": "A ransom for many",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "Jesus summoned them, and said to them, “You know that they who are recognized as rulers over the nations lord it over them, and their great ones exercise authority over them. But it shall not be so among you, but whoever wants to become great among you shall be your servant. Whoever of you wants to become first among you, shall be bondservant of all. For the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "ransom",
+     "lexiconId": "G3083",
+     "verseNumber": 45
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Isaiah 53:11-12",
+     "direction": "NT_TO_OT",
+     "relationship": "ALLUSION",
+     "note": "The servant who bears the sins of many."
+    },
+    {
+     "targetRef": "Job 33:24",
+     "direction": "NT_TO_OT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "“I have found a ransom.”"
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-026",
+  "passageRef": "Genesis 37:1–38:30",
+  "theologicalArc": "Jacob, who once fooled his father with a goat’s skin, is fooled by his sons with a goat’s blood. Then the camera turns to Judah, who failed a widow and nearly had her killed. He is shown the proof, and he tells the truth. It is the first good thing we see him do. God will build on it.",
+  "christologicalConnection": "Jesus descends from Judah and Tamar, and Matthew makes sure we know. The son sold for silver by his brothers will save them. Christians have long seen Jesus in Joseph.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 38:25–26. Imagine the silence before Judah answers.",
+   "meditatioPrompt": "Is there something you need to look at and say, “That’s mine”?",
+   "oratioPrompt": "Ask for the courage to say one true sentence to someone this week."
+  },
+  "guidedPrayer": "Lord, you know what I have hidden. Bring me to the truth gently, and let me tell it. Do justice for everyone kept waiting. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 28:15",
+   "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-026",
+   "passageRef": "Genesis 37:1–38:30",
+   "eraContext": "If a man died without a son, his brother was expected to give the widow a child who would carry on the name. Judah holds back his last son and leaves Tamar stuck: not free to marry, and not cared for. Her plan is risky and, as Judah admits, just.",
+   "literaryStructure": "Chapter 38 seems to break into Joseph’s story, but the links are strong: a garment, a goat, “please recognize”. In 37:28 both Midianites and Ishmaelites appear, and in 37:21–27 both Reuben and Judah step in. Many scholars see two versions joined. Others see one story with overlapping names.",
+   "keyTerms": [
+    {
+     "id": "H3801",
+     "strongsNumber": "H3801",
+     "language": "HEBREW",
+     "lemma": "כְּתֹנֶת",
+     "transliteration": "kᵉthôneth",
+     "pronunciation": "keth-o'-neth",
+     "morphologyExample": "Noun · feminine · singular · “of” form",
+     "partOfSpeech": "Noun",
+     "shortGloss": "long robe",
+     "semanticRange": "a shirt",
+     "occurrenceCount": 29,
+     "usageNote": "“Of many colors” comes from the old Greek and Latin. The Hebrew word is uncertain, and “long-sleeved” is a leading guess."
+    },
+    {
+     "id": "H5234",
+     "strongsNumber": "H5234",
+     "language": "HEBREW",
+     "lemma": "נָכַר",
+     "transliteration": "nâkar",
+     "pronunciation": "naw-kar'",
+     "morphologyExample": "Verb · Hiphil · imperfect, “and then” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "recognize",
+     "semanticRange": "properly, to scrutinize, i.e. look intently at; hence (with recognition implied), to acknowledge, be acquainted with, care for, respect, revere, or (with suspicion implied), to disregard, ignore, be strange toward, reject, resign, dissimulate (as if ignorant or disowning)",
+     "occurrenceCount": 49,
+     "usageNote": "The verb used when Jacob recognized the bloody tunic (37:33). Judah helped fool his father, and now must recognize something himself."
+    },
+    {
+     "id": "H6663",
+     "strongsNumber": "H6663",
+     "language": "HEBREW",
+     "lemma": "צָדַק",
+     "transliteration": "tsâdaq",
+     "pronunciation": "tsaw-dak'",
+     "morphologyExample": "Verb · Qal · perfect · 3rd person · feminine · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "be in the right",
+     "semanticRange": "to be (causatively, make) right (in a moral or forensic sense)",
+     "occurrenceCount": 41,
+     "usageNote": "A verdict, as in court. Tamar has the better case."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Genesis 37:3",
+     "witnesses": [
+      "MT",
+      "LXX"
+     ],
+     "variantSummary": "Hebrew ketonet passim is a robe of some special kind. The Greek chose “many-colored”, and that gave us the famous coat. Dictionaries still list the meaning as disputed.",
+     "significance": "LOW"
+    }
+   ],
+   "primarySources": [
+    {
+     "id": "ps-026-1",
+     "title": "Middle Assyrian and Hittite laws on widows",
+     "corpus": "ANE",
+     "dateLabel": "c. 1500–1000 BCE",
+     "biblicalRef": "Genesis 38:6-26",
+     "excerptSummary": "A widow may be given to her husband’s brother. If there is none, she may be given to his father.",
+     "sharedMotif": "It helps explain why Judah, the father-in-law, could be seen as having a duty himself.",
+     "theologicalContrast": "Israel’s law in Deuteronomy speaks only of the brother."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: the manuscripts of Genesis 37:3 (the Brenton Septuagint, and the HALOT dictionary as quoted online)",
+    "Checked: Middle Assyrian and Hittite laws on widows (articles on Middle Assyrian Law 33 and Hittite Law 193, not the laws themselves)"
+   ]
+  }
+ ]
+}

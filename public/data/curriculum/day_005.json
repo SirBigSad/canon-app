@@ -1,0 +1,256 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d005-1",
+  "card-d005-2"
+ ],
+ "dayNumber": 5,
+ "weekNumber": 1,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Is There No Umpire?",
+ "subtitle": "Job’s friends begin to explain",
+ "estimatedMinutes": 17,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 5,
+   "testament": "OT",
+   "estimatedWords": 434
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 6,
+   "testament": "OT",
+   "estimatedWords": 476
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 7,
+   "testament": "OT",
+   "estimatedWords": 384
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 8,
+   "testament": "OT",
+   "estimatedWords": 322
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 9,
+   "testament": "OT",
+   "estimatedWords": 528
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 2,
+   "testament": "OT",
+   "estimatedWords": 199
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. Eliphaz and Bildad speak for the good sense of the ancient world: you reap what you sow.",
+  "literaryLens": "Read the lines in pairs. The second sharpens, repeats or flips the first.",
+  "heartPostureQuestion": "Have you ever been handed a true sentence that hurt?"
+ },
+ "teachBackPrompt": "What do Job’s friends get right, and what do they get wrong?",
+ "memorizationTarget": {
+  "id": "mem-week-01",
+  "weekNumber": 1,
+  "verseRef": "Genesis 1:1",
+  "preferredTranslation": "CSB",
+  "activeText": "In the beginning, God created the heavens and the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-7-17-21",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 7,
+    "testament": "OT",
+    "estimatedWords": 110,
+    "verseStart": 17,
+    "verseEnd": 21
+   },
+   "heading": "Leave me alone",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "What is man, that you should magnify him, that you should set your mind on him, that you should visit him every morning, and test him every moment? How long will you not look away from me, nor leave me alone until I swallow down my spittle? If I have sinned, what do I do to you, you watcher of men? Why have you set me as a mark for you, so that I am a burden to myself? Why do you not pardon my disobedience, and take away my iniquity? For now will I lie down in the dust. You will seek me diligently, but I will not be.”"
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Psalm 8:4",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "The psalm is amazed that God notices people. Job wishes he would look away."
+    }
+   ]
+  },
+  {
+   "id": "job-9-32-35",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 9,
+    "testament": "OT",
+    "estimatedWords": 65,
+    "verseStart": 32,
+    "verseEnd": 35
+   },
+   "heading": "No one to stand between",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "For he is not a man, as I am, that I should answer him, that we should come together in judgment. There is no umpire between us, that might lay his hand on us both. Let him take his rod away from me. Let his terror not make me afraid; then I would speak, and not fear him, for I am not so in myself."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "umpire",
+     "lexiconId": "H3198",
+     "verseNumber": 33
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "1 Timothy 2:5",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Christians hear an answer here: one mediator between God and people."
+    },
+    {
+     "targetRef": "Job 16:19",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Later Job says there is a witness for him in heaven after all."
+    }
+   ]
+  },
+  {
+   "id": "psa-2-7-12",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 2,
+    "testament": "OT",
+    "estimatedWords": 113,
+    "verseStart": 7,
+    "verseEnd": 12
+   },
+   "heading": "The king on Zion",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "I will tell of the decree: Yahweh said to me, “You are my son. Today I have become your father. Ask of me, and I will give the nations for your inheritance, the uttermost parts of the earth for your possession. You shall break them with a rod of iron. You shall dash them in pieces like a potter’s vessel.” Now therefore be wise, you kings. Be instructed, you judges of the earth. Serve Yahweh with fear, and rejoice with trembling. Give sincere homage to the Son, lest he be angry, and you perish on the way, for his wrath will soon be kindled. Blessed are all those who take refuge in him."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "refuge",
+     "lexiconId": "H2620",
+     "verseNumber": 12
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Mark 1:11",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "The voice at the baptism uses words close to “You are my son.”"
+    },
+    {
+     "targetRef": "Acts 13:33",
+     "direction": "OT_TO_NT",
+     "relationship": "QUOTATION",
+     "note": "Paul uses this psalm to speak of the resurrection."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-005",
+  "passageRef": "Job 5:1–9:35",
+  "theologicalArc": "Eliphaz and Bildad say things you could find elsewhere in the Bible. Here they wound, because they are aimed at the wrong man. Job stops talking about God and starts talking to him, which is more than the friends ever do.",
+  "christologicalConnection": "Job longs for someone who could lay a hand on God and on him. Christians believe that is who Jesus is: fully God, and one of us.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 9:32–33 twice. Say in your own words what Job is asking for.",
+   "meditatioPrompt": "When have you given advice because someone’s pain made you uneasy?",
+   "oratioPrompt": "Bring God the complaint you would normally take to someone else."
+  },
+  "guidedPrayer": "God, I don’t always understand you, and I would rather say so to your face. Thank you that someone stands between us with a hand on us both. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 1:1",
+   "text": "In the beginning, God created the heavens and the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-005",
+   "passageRef": "Job 5:1–9:35",
+   "eraContext": "The friends hold what scholars call retribution: good people do well and wicked people suffer. Much of Proverbs says something like it. Job doesn’t deny that God is just. He denies that his life fits the rule.",
+   "literaryStructure": "The debate goes in rounds: Eliphaz, Job, Bildad, Job, Zophar, Job. Job’s answers often start by replying to the friend and end by speaking to God, as in 7:7–21.",
+   "keyTerms": [
+    {
+     "id": "H3198",
+     "strongsNumber": "H3198",
+     "language": "HEBREW",
+     "lemma": "יָכַח",
+     "transliteration": "yâkach",
+     "pronunciation": "yaw-kahh'",
+     "morphologyExample": "Verb · Hiphil · participle · masculine · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "decide, argue a case, judge between",
+     "semanticRange": "to be right (i.e. correct); reciprocal, to argue; causatively, to decide, justify or convict",
+     "occurrenceCount": 59,
+     "usageNote": "Someone with the standing to put a hand on both parties. Job knows none."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Psalm 2:12",
+     "witnesses": [
+      "MT",
+      "LXX"
+     ],
+     "variantSummary": "The Hebrew seems to say “kiss the son”, but with an Aramaic word for son, not the Hebrew one used in verse 7. The Greek has “take hold of instruction”, and Jerome understood “worship in purity”. The line has never been settled.",
+     "significance": "MODERATE"
+    }
+   ],
+   "primarySources": [
+    {
+     "id": "ps-005-1",
+     "title": "The Babylonian Theodicy",
+     "corpus": "ANE",
+     "dateLabel": "c. 1600–900 BCE",
+     "biblicalRef": "Job 8:1-7",
+     "excerptSummary": "A sufferer and his friend take turns. One points to injustice, the other defends the way the gods have ordered things.",
+     "sharedMotif": "A poem built as a debate between a sufferer and a friend.",
+     "theologicalContrast": "Its speakers stay courteous, and no god appears. In Job the talk grows bitter, and God comes."
+    }
+   ],
+   "interpretiveTraditions": [],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: the manuscripts of Psalm 2:12 (translation notes on Psalm 2 and the b-hebrew list)",
+    "Checked: The Babylonian Theodicy (Wikipedia, for the date and the two speakers; the ending is from memory)"
+   ]
+  }
+ ]
+}

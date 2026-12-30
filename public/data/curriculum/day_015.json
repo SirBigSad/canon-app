@@ -1,0 +1,385 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d015-1",
+  "card-d015-2"
+ ],
+ "dayNumber": 15,
+ "weekNumber": 3,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Go",
+ "subtitle": "God calls Abram",
+ "estimatedMinutes": 16,
+ "themes": [
+  "covenant",
+  "grace"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 12,
+   "testament": "OT",
+   "estimatedWords": 480
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 13,
+   "testament": "OT",
+   "estimatedWords": 420
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 14,
+   "testament": "OT",
+   "estimatedWords": 570
+  },
+  {
+   "bookId": "GEN",
+   "bookName": "Genesis",
+   "chapter": 15,
+   "testament": "OT",
+   "estimatedWords": 428
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 7,
+   "testament": "OT",
+   "estimatedWords": 312
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "The time of the ancestors, often placed around 2000–1700 BCE. Nothing outside the Bible names Abram, and the date is debated.",
+  "literaryLens": "Count the times God says “I will” in 12:1–3.",
+  "heartPostureQuestion": "What would you have to leave to follow?"
+ },
+ "teachBackPrompt": "What three things does God promise Abram, and how does God show he means it?",
+ "memorizationTarget": {
+  "id": "mem-week-03",
+  "weekNumber": 3,
+  "verseRef": "Genesis 12:2",
+  "preferredTranslation": "CSB",
+  "activeText": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "gen-12-1-3",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 12,
+    "testament": "OT",
+    "estimatedWords": 75,
+    "verseStart": 1,
+    "verseEnd": 3
+   },
+   "heading": "The promise",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Now Yahweh said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you. I will make of you a great nation. I will bless you and make your name great. You will be a blessing. I will bless those who bless you, and I will curse him who treats you with contempt. All the families of the earth will be blessed through you.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "bless",
+     "lexiconId": "H1288",
+     "verseNumber": 2
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Galatians 3:8",
+     "direction": "OT_TO_NT",
+     "relationship": "QUOTATION",
+     "note": "Paul calls this promise the good news announced ahead of time."
+    },
+    {
+     "targetRef": "Hebrews 11:8",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "He went, not knowing where he was going."
+    }
+   ]
+  },
+  {
+   "id": "gen-14-18-20",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 14,
+    "testament": "OT",
+    "estimatedWords": 53,
+    "verseStart": 18,
+    "verseEnd": 20
+   },
+   "heading": "Melchizedek",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "Melchizedek king of Salem brought out bread and wine. He was priest of God Most High. He blessed him, and said, “Blessed be Abram of God Most High, possessor of heaven and earth. Blessed be God Most High, who has delivered your enemies into your hand.” Abram gave him a tenth of all."
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Psalm 110:4",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ALLUSION",
+     "note": "A king who is also a priest, in the order of Melchizedek."
+    },
+    {
+     "targetRef": "Hebrews 7:1-3",
+     "direction": "OT_TO_NT",
+     "relationship": "TYPOLOGY",
+     "note": "Sees in him a picture of Christ’s own priesthood."
+    }
+   ]
+  },
+  {
+   "id": "gen-15-1-6",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 15,
+    "testament": "OT",
+    "estimatedWords": 138,
+    "verseStart": 1,
+    "verseEnd": 6
+   },
+   "heading": "Count the stars",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "After these things Yahweh’s word came to Abram in a vision, saying, “Don’t be afraid, Abram. I am your shield, your exceedingly great reward.” Abram said, “Lord Yahweh, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus?” Abram said, “Behold, you have given no children to me: and, behold, one born in my house is my heir.” Behold, Yahweh’s word came to him, saying, “This man will not be your heir, but he who will come out of your own body will be your heir.” Yahweh brought him outside, and said, “Look now toward the sky, and count the stars, if you are able to count them.” He said to Abram, “So your offspring will be.” He believed in Yahweh, who credited it to him for righteousness."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "believed",
+     "lexiconId": "H539",
+     "verseNumber": 6
+    },
+    {
+     "surfaceWord": "righteousness",
+     "lexiconId": "H6666",
+     "verseNumber": 6
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Romans 4:3",
+     "direction": "OT_TO_NT",
+     "relationship": "QUOTATION",
+     "note": "The heart of Paul’s case that people are made right with God by faith."
+    },
+    {
+     "targetRef": "James 2:23",
+     "direction": "OT_TO_NT",
+     "relationship": "QUOTATION",
+     "note": "James quotes the same verse, to say that real faith acts."
+    }
+   ]
+  },
+  {
+   "id": "gen-15-17-18",
+   "ref": {
+    "bookId": "GEN",
+    "bookName": "Genesis",
+    "chapter": 15,
+    "testament": "OT",
+    "estimatedWords": 56,
+    "verseStart": 17,
+    "verseEnd": 18
+   },
+   "heading": "Fire between the pieces",
+   "genre": "NARRATIVE",
+   "translationText": {
+    "WEB": "It came to pass that, when the sun went down, and it was dark, behold, a smoking furnace and a flaming torch passed between these pieces. In that day Yahweh made a covenant with Abram, saying, “I have given this land to your offspring, from the river of Egypt to the great river, the river Euphrates:"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "covenant",
+     "lexiconId": "H1285",
+     "verseNumber": 18
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Jeremiah 34:18",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "The one other place where people walk between the halves of an animal."
+    }
+   ]
+  },
+  {
+   "id": "psa-7-8-11",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 7,
+    "testament": "OT",
+    "estimatedWords": 70,
+    "verseStart": 8,
+    "verseEnd": 11
+   },
+   "heading": "Judge of the peoples",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Yahweh administers judgment to the peoples. Judge me, Yahweh, according to my righteousness, and to my integrity that is in me. Oh let the wickedness of the wicked come to an end, but establish the righteous; their minds and hearts are searched by the righteous God. My shield is with God, who saves the upright in heart. God is a righteous judge, yes, a God who has indignation every day."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "righteous",
+     "lexiconId": "H6662",
+     "verseNumber": 11
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 18:25",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Abraham will appeal to this same Judge."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-015",
+  "passageRef": "Genesis 12:1–15:21",
+  "theologicalArc": "After Babel, where people tried to make their own name, God gives one to a childless man of seventy-five. Abram trusts, then panics in Egypt, then trusts again. When he asks how he can be sure, God passes between the pieces alone. The promise rests on God.",
+  "christologicalConnection": "Paul says the blessing promised to every family on earth arrives in Jesus, and that those who trust him are Abraham’s children.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 15:1–6. Notice that Abram questions God before he believes him.",
+   "meditatioPrompt": "What promise are you finding slow?",
+   "oratioPrompt": "Tonight, if it’s clear, look at the stars. Tell God what you are waiting for."
+  },
+  "guidedPrayer": "God of Abraham, you called him before he knew the way. I am willing to be led. Be my shield while I wait. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Genesis 12:2",
+   "text": "I will make of you a great nation. I will bless you and make your name great. You will be a blessing.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-015",
+   "passageRef": "Genesis 12:1–15:21",
+   "eraContext": "Abram lives as a moving herdsman among settled cities. Some details fit the early second millennium BCE, and others, such as “Ur of the Chaldees”, reflect a later time of writing. Scholars differ over how much history lies behind the stories.",
+   "literaryStructure": "The promise of 12:1–3 sets up everything to come: land, children, blessing. Each following story puts one of them at risk. In Egypt it is the mother, with Lot it is the land, in chapter 15 it is the heir.",
+   "keyTerms": [
+    {
+     "id": "H1288",
+     "strongsNumber": "H1288",
+     "language": "HEBREW",
+     "lemma": "בָרַךְ",
+     "transliteration": "bârak",
+     "pronunciation": "baw-rak'",
+     "morphologyExample": "Verb · Piel · imperfect, “and” · 1st person · singular",
+     "partOfSpeech": "Conjunction",
+     "shortGloss": "bless",
+     "semanticRange": "to kneel; by implication to bless God (as an act of adoration), and (vice-versa) man (as a benefit); also (by euphemism) to curse (God or the king, as treason)",
+     "occurrenceCount": 330,
+     "usageNote": "This word family comes five times in three verses, against the curses of chapters 3–11."
+    },
+    {
+     "id": "H539",
+     "strongsNumber": "H539",
+     "language": "HEBREW",
+     "lemma": "אָמַן",
+     "transliteration": "ʼâman",
+     "pronunciation": "aw-man'",
+     "morphologyExample": "Verb · Hiphil · perfect, “and will” · 3rd person · masculine · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "trust, hold firm",
+     "semanticRange": "properly, to build up or support; to foster as a parent or nurse; figuratively to render (or be) firm or faithful, to trust or believe, to be permanent or quiet; morally to be true or certain;",
+     "occurrenceCount": 105,
+     "usageNote": "The root behind our word “amen”. Leaning your weight on someone, more than agreeing with an idea."
+    },
+    {
+     "id": "H6666",
+     "strongsNumber": "H6666",
+     "language": "HEBREW",
+     "lemma": "צְדָקָה",
+     "transliteration": "tsᵉdâqâh",
+     "pronunciation": "tsed-aw-kaw'",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "righteousness, being in the right",
+     "semanticRange": "rightness (abstractly), subjectively (rectitude), objectively (justice), morally (virtue) or figuratively (prosperity)",
+     "occurrenceCount": 157,
+     "usageNote": "Often used of keeping faith within a relationship."
+    },
+    {
+     "id": "H1285",
+     "strongsNumber": "H1285",
+     "language": "HEBREW",
+     "lemma": "בְּרִית",
+     "transliteration": "bᵉrîyth",
+     "pronunciation": "ber-eeth'",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "covenant, binding promise",
+     "semanticRange": "a compact (because made by passing between pieces of flesh)",
+     "occurrenceCount": 284,
+     "usageNote": "The Hebrew says God “cut” a covenant, which fits the scene."
+    }
+   ],
+   "manuscriptNotes": [],
+   "primarySources": [
+    {
+     "id": "ps-015-1",
+     "title": "Sefire treaty",
+     "corpus": "ANE",
+     "dateLabel": "8th century BCE",
+     "biblicalRef": "Genesis 15:9-18",
+     "excerptSummary": "A treaty between two kings in Syria. A calf is cut up, and whoever breaks the treaty is to be cut up like it.",
+     "sharedMotif": "Cutting an animal to seal a promise, with a warning built in.",
+     "theologicalContrast": "There the weaker king is under threat. In Genesis only God, as smoke and fire, passes between the pieces."
+    },
+    {
+     "id": "ps-015-2",
+     "title": "Genesis Apocryphon",
+     "corpus": "DSS",
+     "dateLabel": "A Dead Sea Scroll, c. 1st century BCE",
+     "biblicalRef": "Genesis 12:10-20",
+     "excerptSummary": "Abram dreams of a cedar about to be cut down and a palm tree that saves it. Later he prays for Pharaoh, lays hands on him and he is healed.",
+     "sharedMotif": "The same trip to Egypt.",
+     "theologicalContrast": "It adds a dream to explain why Abram hid who Sarai was. Genesis gives no excuse."
+    }
+   ],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "Faith opens a person to God’s grace, which really makes them righteous and is lived out in love.",
+     "primaryEvidence": "Genesis 15:6 read together with James 2:21–24."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Righteousness is counted to Abram as a gift, received by faith alone.",
+     "primaryEvidence": "The word “credited”, and Paul’s argument in Romans 4:4–5."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "In its own setting the verse is about trusting a promise of children, not about later debates.",
+     "primaryEvidence": "The verses around it. The Hebrew also leaves some room over who credits whom."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: Sefire treaty (BYU Religious Studies Center, “Cutting Covenants”)",
+    "Checked: Genesis Apocryphon (Wikipedia and BYU Studies; the date is from memory)",
+    "Not yet checked against a source: how the traditions are summed up here"
+   ]
+  }
+ ]
+}

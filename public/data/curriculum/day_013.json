@@ -1,0 +1,290 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d013-1",
+  "card-d013-2"
+ ],
+ "dayNumber": 13,
+ "weekNumber": 2,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Now My Eye Sees You",
+ "subtitle": "The end of Job",
+ "estimatedMinutes": 18,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice",
+  "incarnation"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 39,
+   "testament": "OT",
+   "estimatedWords": 495
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 40,
+   "testament": "OT",
+   "estimatedWords": 347
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 41,
+   "testament": "OT",
+   "estimatedWords": 498
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 42,
+   "testament": "OT",
+   "estimatedWords": 421
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "MRK",
+   "bookName": "Mark",
+   "chapter": 5,
+   "testament": "NT",
+   "estimatedWords": 899
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. The story closes in prose, as it began.",
+  "literaryLens": "Watch who gets corrected in 42:7, and who has to pray for whom.",
+  "heartPostureQuestion": "What do you see now that you once only heard about?"
+ },
+ "teachBackPrompt": "What does Job receive at the end, and what is he never told?",
+ "memorizationTarget": {
+  "id": "mem-week-02",
+  "weekNumber": 2,
+  "verseRef": "Job 19:25",
+  "preferredTranslation": "CSB",
+  "activeText": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-40-15-19",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 40,
+    "testament": "OT",
+    "estimatedWords": 79,
+    "verseStart": 15,
+    "verseEnd": 19
+   },
+   "heading": "Behemoth",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "“See now, behemoth, which I made as well as you. He eats grass as an ox. Look now, his strength is in his thighs. His force is in the muscles of his belly. He moves his tail like a cedar. The sinews of his thighs are knit together. His bones are like tubes of bronze. His limbs are like bars of iron. He is the chief of the ways of God. He who made him gives him his sword."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "behemoth",
+     "lexiconId": "H930",
+     "verseNumber": 15
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Psalm 104:26",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "There Leviathan is something God made to play in the sea."
+    }
+   ]
+  },
+  {
+   "id": "job-42-1-6",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 42,
+    "testament": "OT",
+    "estimatedWords": 93,
+    "verseStart": 1,
+    "verseEnd": 6
+   },
+   "heading": "Job’s last words",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Then Job answered Yahweh, “I know that you can do all things, and that no purpose of yours can be restrained. You asked, ‘Who is this who hides counsel without knowledge?’ therefore I have uttered that which I didn’t understand, things too wonderful for me, which I didn’t know. You said, ‘Listen, now, and I will speak; I will question you, and you will answer me.’ I had heard of you by the hearing of the ear, but now my eye sees you. Therefore I abhor myself, and repent in dust and ashes.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "abhor",
+     "lexiconId": "H3988",
+     "verseNumber": 6
+    },
+    {
+     "surfaceWord": "repent",
+     "lexiconId": "H5162",
+     "verseNumber": 6
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Isaiah 6:5",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Another person undone by seeing God."
+    },
+    {
+     "targetRef": "Genesis 18:27",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Abraham also calls himself dust and ashes, while he argues with God."
+    }
+   ]
+  },
+  {
+   "id": "mrk-5-25-34",
+   "ref": {
+    "bookId": "MRK",
+    "bookName": "Mark",
+    "chapter": 5,
+    "testament": "NT",
+    "estimatedWords": 186,
+    "verseStart": 25,
+    "verseEnd": 34
+   },
+   "heading": "Daughter, go in peace",
+   "genre": "GOSPEL",
+   "translationText": {
+    "WEB": "A certain woman, who had a discharge of blood for twelve years, and had suffered many things by many physicians, and had spent all that she had, and was no better, but rather grew worse, having heard the things concerning Jesus, came up behind him in the crowd, and touched his clothes. For she said, “If I just touch his clothes, I will be made well.” Immediately the flow of her blood was dried up, and she felt in her body that she was healed of her affliction. Immediately Jesus, perceiving in himself that the power had gone out from him, turned around in the crowd, and asked, “Who touched my clothes?” His disciples said to him, “You see the multitude pressing against you, and you say, ‘Who touched me?’” He looked around to see her who had done this thing. But the woman, fearing and trembling, knowing what had been done to her, came and fell down before him, and told him all the truth. He said to her, “Daughter, your faith has made you well. Go in peace, and be cured of your disease.”"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "well",
+     "lexiconId": "G4982",
+     "verseNumber": 34
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Leviticus 15:25",
+     "direction": "NT_TO_OT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "By the law her bleeding made her unclean. Jesus calls her daughter."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-013",
+  "passageRef": "Job 42:1-17",
+  "theologicalArc": "Job never learns about the test. What he gets is God himself: “now my eye sees you.” Then God says the surprising thing. The careful friends spoke wrongly, and the man who shouted spoke rightly. Job prays for them, and only then is his life restored.",
+  "christologicalConnection": "The one who suffered innocently prays for those who wronged him, and they are forgiven. Christians see a shape here that will be filled on the cross.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 42:7–10. Notice when Job’s fortunes turn.",
+   "meditatioPrompt": "Is there a “friend” from your worst days you could pray for?",
+   "oratioPrompt": "Pray for them by name, even one sentence."
+  },
+  "guidedPrayer": "Lord, I had heard of you. Let me see you. Thank you for a book that lets me be angry and still calls me your servant. Heal what I have carried for years. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Job 19:25",
+   "text": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-013",
+   "passageRef": "Job 39:1–42:17",
+   "eraContext": "Double repayment is what the law asks of a thief (Exodus 22:4), so some readers catch a hint that God owes Job something. The daughters, unusually, are named and given an inheritance. The ten children who died aren’t mentioned again, and many readers feel that silence.",
+   "literaryStructure": "God speaks twice and Job answers twice: first a hand over his mouth (40:4), then the short speech in 42:2–6. In 42:3 and 42:4 he quotes God’s own words back to him. The prose ending mirrors the start: sacrifices, seven sons and three daughters.",
+   "keyTerms": [
+    {
+     "id": "H930",
+     "strongsNumber": "H930",
+     "language": "HEBREW",
+     "lemma": "בְּהֵמוֹת",
+     "transliteration": "bᵉhêmôwth",
+     "pronunciation": "be-hay-mohth'",
+     "morphologyExample": "Noun · feminine · plural",
+     "partOfSpeech": "Noun",
+     "shortGloss": "great beast",
+     "semanticRange": "a water-ox, i.e. the hippopotamus or Nile-horse",
+     "occurrenceCount": 1,
+     "usageNote": "The plural of the ordinary word for animal, so “the beast of beasts”. Some think of a hippopotamus, others a creature larger than life."
+    },
+    {
+     "id": "H3988",
+     "strongsNumber": "H3988",
+     "language": "HEBREW",
+     "lemma": "מָאַס",
+     "transliteration": "mâʼaç",
+     "pronunciation": "maw-as'",
+     "morphologyExample": "Verb · Qal · imperfect · 1st person · singular",
+     "partOfSpeech": "Verb",
+     "shortGloss": "reject, take back",
+     "semanticRange": "to spurn; also (intransitively) to disappear",
+     "occurrenceCount": 76,
+     "usageNote": "The Hebrew has no “myself” after it. Job may be taking back his words or dropping his case."
+    },
+    {
+     "id": "H5162",
+     "strongsNumber": "H5162",
+     "language": "HEBREW",
+     "lemma": "נָחַם",
+     "transliteration": "nâcham",
+     "pronunciation": "naw-kham'",
+     "morphologyExample": "Verb · Niphal · perfect, “and will” · 1st person · singular",
+     "partOfSpeech": "Word",
+     "shortGloss": "be sorry, change one’s mind, be comforted",
+     "semanticRange": "properly, to sigh, i.e. breathe strongly; by implication, to be sorry, i.e. (in a favorable sense) to pity, console or (reflexively) rue; or (unfavorably) to avenge (oneself)",
+     "occurrenceCount": 108,
+     "usageNote": "The same word for “comforted” in 42:11. So Job may be sorry, or changing his mind, or finding comfort."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Job 42:17",
+     "witnesses": [
+      "MT",
+      "LXX"
+     ],
+     "variantSummary": "The old Greek version adds that Job will rise again with those the Lord raises, and names him as Jobab, a king of Edom.",
+     "significance": "MODERATE"
+    }
+   ],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "EASTERN_ORTHODOX",
+     "label": "Eastern Orthodox",
+     "summary": "Job is read in church during Holy Week, as a picture of the innocent Christ who suffers and is raised.",
+     "primaryEvidence": "The Holy Week readings, and the ending of the Greek Job."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "Job repents of speaking beyond what he knew, and his restoration is a gift, not wages.",
+     "primaryEvidence": "The words “I have uttered that which I didn’t understand” in 42:3."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "Many think 42:6 is not a confession of sin. Job withdraws his lawsuit, or is comforted about being dust.",
+     "primaryEvidence": "The missing “myself”, the wide meaning of the verb, and God’s praise of Job in 42:7."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Not yet checked against a source: the manuscripts of Job 42:17; how the traditions are summed up here"
+   ]
+  }
+ ]
+}

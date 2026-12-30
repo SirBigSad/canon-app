@@ -1,0 +1,292 @@
+{
+ "timelineEventIds": [],
+ "mapLocationIds": [],
+ "recallQuizIds": [
+  "card-d012-1",
+  "card-d012-2"
+ ],
+ "dayNumber": 12,
+ "weekNumber": 2,
+ "isGraceDay": false,
+ "isCapstoneDay": false,
+ "title": "Out of the Whirlwind",
+ "subtitle": "God answers with questions",
+ "estimatedMinutes": 18,
+ "themes": [
+  "lament",
+  "wisdom",
+  "justice"
+ ],
+ "primaryRefs": [
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 34,
+   "testament": "OT",
+   "estimatedWords": 594
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 35,
+   "testament": "OT",
+   "estimatedWords": 257
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 36,
+   "testament": "OT",
+   "estimatedWords": 491
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 37,
+   "testament": "OT",
+   "estimatedWords": 399
+  },
+  {
+   "bookId": "JOB",
+   "bookName": "Job",
+   "chapter": 38,
+   "testament": "OT",
+   "estimatedWords": 625
+  }
+ ],
+ "anchorRefs": [
+  {
+   "bookId": "PSA",
+   "bookName": "Psalms",
+   "chapter": 6,
+   "testament": "OT",
+   "estimatedWords": 148
+  }
+ ],
+ "primer": {
+  "timelineAnchor": "Set in an age like Abraham’s. After 35 chapters of people talking, God speaks.",
+  "literaryLens": "God doesn’t explain. Notice what he talks about instead.",
+  "heartPostureQuestion": "What if the answer you get is God, and not a reason?"
+ },
+ "teachBackPrompt": "What does God say to Job, and what does he leave out?",
+ "memorizationTarget": {
+  "id": "mem-week-02",
+  "weekNumber": 2,
+  "verseRef": "Job 19:25",
+  "preferredTranslation": "CSB",
+  "activeText": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+  "currentStage": 0,
+  "mastered": false
+ },
+ "segments": [
+  {
+   "id": "job-38-1-11",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 38,
+    "testament": "OT",
+    "estimatedWords": 141,
+    "verseStart": 1,
+    "verseEnd": 11
+   },
+   "heading": "Where were you?",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Then Yahweh answered Job out of the whirlwind, “Who is this who darkens counsel by words without knowledge? Brace yourself like a man, for I will question you, then you answer me! “Where were you when I laid the foundations of the earth? Declare, if you have understanding. Who determined its measures, if you know? Or who stretched the line on it? What were its foundations fastened on? Or who laid its cornerstone, when the morning stars sang together, and all the sons of God shouted for joy? “Or who shut up the sea with doors, when it broke out of the womb, when I made clouds its garment, and wrapped it in thick darkness, marked out for it my bound, set bars and doors, and said, ‘You may come here, but no further. Your proud waves shall be stopped here?’"
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "whirlwind",
+     "lexiconId": "H5591",
+     "verseNumber": 1
+    },
+    {
+     "surfaceWord": "counsel",
+     "lexiconId": "H6098",
+     "verseNumber": 2
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "Genesis 1:9-10",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "ECHO",
+     "note": "Creation told again, with the sea as a newborn wrapped in cloud."
+    },
+    {
+     "targetRef": "Mark 4:39",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Jesus speaks to the sea as God does here."
+    },
+    {
+     "targetRef": "Proverbs 8:29",
+     "direction": "INTRATESTAMENTAL",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Wisdom was there when the sea was given its limit."
+    }
+   ]
+  },
+  {
+   "id": "job-38-25-27",
+   "ref": {
+    "bookId": "JOB",
+    "bookName": "Job",
+    "chapter": 38,
+    "testament": "OT",
+    "estimatedWords": 52,
+    "verseStart": 25,
+    "verseEnd": 27
+   },
+   "heading": "Rain where no one lives",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Who has cut a channel for the flood water, or the path for the thunder storm, to cause it to rain on a land where there is no man, on the wilderness, in which there is no man, to satisfy the waste and desolate ground, to cause the tender grass to grow?"
+   },
+   "taggedTerms": [],
+   "crossReferences": [
+    {
+     "targetRef": "Matthew 6:26-30",
+     "direction": "OT_TO_NT",
+     "relationship": "THEMATIC_PARALLEL",
+     "note": "Jesus points to birds and wildflowers for the same reason."
+    }
+   ]
+  },
+  {
+   "id": "psa-6-1-10",
+   "ref": {
+    "bookId": "PSA",
+    "bookName": "Psalms",
+    "chapter": 6,
+    "testament": "OT",
+    "estimatedWords": 147,
+    "verseStart": 1,
+    "verseEnd": 10
+   },
+   "heading": "How long?",
+   "genre": "POETRY",
+   "translationText": {
+    "WEB": "Yahweh, don’t rebuke me in your anger, neither discipline me in your wrath. Have mercy on me, Yahweh, for I am faint. Yahweh, heal me, for my bones are troubled. My soul is also in great anguish. But you, Yahweh—how long? Return, Yahweh. Deliver my soul, and save me for your loving kindness’ sake. For in death there is no memory of you. In Sheol, who shall give you thanks? I am weary with my groaning. Every night I flood my bed. I drench my couch with my tears. My eye wastes away because of grief. It grows old because of all my adversaries. Depart from me, all you workers of iniquity, for Yahweh has heard the voice of my weeping. Yahweh has heard my supplication. Yahweh accepts my prayer. May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly."
+   },
+   "taggedTerms": [
+    {
+     "surfaceWord": "soul",
+     "lexiconId": "H5315",
+     "verseNumber": 3
+    }
+   ],
+   "crossReferences": [
+    {
+     "targetRef": "John 12:27",
+     "direction": "OT_TO_NT",
+     "relationship": "ALLUSION",
+     "note": "Jesus says “my soul is troubled”, close to verse 3."
+    }
+   ]
+  }
+ ],
+ "faithReflection": {
+  "id": "faith-day-012",
+  "passageRef": "Job 38:1-41",
+  "theologicalArc": "God doesn’t tell Job about the scene in heaven. He takes him around the world: stars, snow, lions, rain on a desert where nobody lives. The world is bigger, wilder and more loved than Job’s pain let him see. And God has come. That is what Job had asked for.",
+  "christologicalConnection": "The God who answers from the storm is the one Christians meet asleep in a boat, then standing up in it.",
+  "lectioDivina": {
+   "lectioPrompt": "Read 38:4–11 aloud if you can.",
+   "meditatioPrompt": "When did you last feel small in a good way?",
+   "oratioPrompt": "Go outside or look out a window. Thank God for one thing there that has nothing to do with you."
+  },
+  "guidedPrayer": "God of the morning stars, I wasn’t there when you laid the foundations. I am here now. Let me hear you, even if I don’t hear why. Amen.",
+  "keyMemoryVerse": {
+   "ref": "Job 19:25",
+   "text": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+   "translation": "WEB",
+   "preferredTarget": "CSB"
+  }
+ },
+ "academicNotes": [
+  {
+   "id": "acad-day-012",
+   "passageRef": "Job 34:1–38:41",
+   "eraContext": "In the long debate the speakers mostly say God or Almighty. The name Yahweh appears there only in 12:9. At 38:1 it comes back: the one who answers is not a distant power but Israel’s own God.",
+   "literaryStructure": "God’s speech is almost all questions. It moves from the earth and sea, to light and weather, to animals, nearly all of them wild. People are hardly mentioned, which quietly takes them out of the center.",
+   "keyTerms": [
+    {
+     "id": "H5591",
+     "strongsNumber": "H5591",
+     "language": "HEBREW",
+     "lemma": "סַעַר",
+     "transliteration": "çaʻar",
+     "pronunciation": "sah'-ar",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Particle",
+     "shortGloss": "storm wind",
+     "semanticRange": "a hurricane",
+     "occurrenceCount": 24,
+     "usageNote": "The kind of storm the prophets connect with God’s coming, as when Elijah is taken up."
+    },
+    {
+     "id": "H6098",
+     "strongsNumber": "H6098",
+     "language": "HEBREW",
+     "lemma": "עֵצָה",
+     "transliteration": "ʻêtsâh",
+     "pronunciation": "ay-tsaw'",
+     "morphologyExample": "Noun · feminine · singular",
+     "partOfSpeech": "Noun",
+     "shortGloss": "plan, advice",
+     "semanticRange": "advice; by implication, plan; also prudence",
+     "occurrenceCount": 89,
+     "usageNote": "God’s way of running the world. Job has spoken about it without seeing all of it."
+    }
+   ],
+   "manuscriptNotes": [
+    {
+     "verseRef": "Job 38:7",
+     "witnesses": [
+      "MT",
+      "LXX"
+     ],
+     "variantSummary": "The Hebrew says “sons of God” shouted for joy. The old Greek version says “my angels”.",
+     "significance": "LOW"
+    },
+    {
+     "verseRef": "Job 34:1–37:24",
+     "witnesses": [
+      "MT",
+      "LXX"
+     ],
+     "variantSummary": "The oldest Greek version of Job is much shorter than the Hebrew. Most scholars now think its translator trimmed the long speeches. A few think he had a shorter Hebrew text.",
+     "significance": "MODERATE"
+    }
+   ],
+   "primarySources": [],
+   "interpretiveTraditions": [
+    {
+     "tradition": "CATHOLIC",
+     "label": "Catholic",
+     "summary": "God’s ways are beyond us, and suffering is not always a punishment.",
+     "primaryEvidence": "Thomas Aquinas’s commentary reads the book as a debate about providence."
+    },
+    {
+     "tradition": "REFORMED_EVANGELICAL",
+     "label": "Reformed / Evangelical",
+     "summary": "God’s wisdom and rule are the answer, and trust is the right response.",
+     "primaryEvidence": "Calvin preached a long series of sermons on Job."
+    },
+    {
+     "tradition": "HISTORICAL_CRITICAL",
+     "label": "Historical-Critical",
+     "summary": "Disagrees over whether God answers Job, overwhelms him or changes the subject.",
+     "primaryEvidence": "God never mentions Job’s suffering or the accuser’s bet."
+    }
+   ],
+   "sourceCitations": [
+    "Original words: STEP Bible and Strong’s",
+    "Checked: the manuscripts of Job 34:1–37:24 (academic papers on the Greek Job)",
+    "Not yet checked against a source: the manuscripts of Job 38:7; how the traditions are summed up here"
+   ]
+  }
+ ]
+}
