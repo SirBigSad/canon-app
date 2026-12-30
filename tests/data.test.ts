@@ -36,6 +36,9 @@ test('nearly every verse has its original words, and the gaps are the known ones
 test('related passages all point at real chapters', () => {
   for (const b of BOOKS) for (const list of Object.values<string[]>(json(`crossrefs/${b.id}.json`))) for (const r of list) expect(parseRef(r), r).not.toBeNull();
 });
+test('the list of days with study notes is up to date (npm run plan)', () => {
+  expect(json('curriculum/index.json')).toEqual(packs.map((f) => +f.match(/\d+/)![0]).sort((a, b) => a - b));
+});
 for (const f of packs) test(`${f} is complete and belongs to its day`, () => {
   const d = dayPack.parse(json(`curriculum/${f}`)), p = plan.days[d.dayNumber - 1];
   expect(f).toBe(`day_${String(d.dayNumber).padStart(3, '0')}.json`);

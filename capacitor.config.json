@@ -1,0 +1,8 @@
+{
+  "appId": "com.sirbigsad.canon",
+  "appName": "Canon",
+  "webDir": "dist",
+  "backgroundColor": "#0E0F12",
+  "android": { "backgroundColor": "#0E0F12" },
+  "plugins": { "SystemBars": { "insetsHandling": "css", "style": "DARK" } }
+}

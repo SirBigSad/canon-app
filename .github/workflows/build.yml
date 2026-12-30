@@ -1,0 +1,55 @@
+# Tests Canon, builds the Android app and posts it under Releases, on every push to main.
+name: Build app
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: build, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Every chapter exactly once, and all the tests
+        run: npm run verify && npm test
+      - run: npm run build
+      - name: Click through the app at two phone sizes
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.56.1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          npm run ui
+          W=360 H=640 npm run ui
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: screens, path: tests/shots }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21 }
+      - name: Build the Android app
+        run: |
+          npx cap sync android
+          cd android
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleRelease
+          cp app/build/outputs/apk/release/app-release.apk ../Canon.apk
+      - name: Check what is inside it
+        run: |
+          unzip -l Canon.apk > list.txt
+          grep -q assets/public/data/plans/hybrid_chronological_365.json list.txt
+          test "$(grep -c assets/public/data/translations/ list.txt)" = 198
+          "$(ls -d $ANDROID_HOME/build-tools/* | tail -1)/apksigner" verify Canon.apk
+          ls -la Canon.apk
+      - uses: softprops/action-gh-release@v2
+        if: github.ref == 'refs/heads/main'
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Canon build ${{ github.run_number }}
+          body: Tap Canon.apk to download it, then open it to install. It installs over the last version and keeps your reading and notes.
+          files: Canon.apk

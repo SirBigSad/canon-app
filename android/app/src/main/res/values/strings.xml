@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Canon</string>
+    <string name="title_activity_main">Canon</string>
+    <string name="package_name">com.sirbigsad.canon</string>
+    <string name="custom_url_scheme">com.sirbigsad.canon</string>
+</resources>

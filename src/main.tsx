@@ -1,0 +1,11 @@
+import { createRoot } from 'react-dom/client';
+import '@fontsource-variable/literata';
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/newsreader/wght-italic.css';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/jetbrains-mono';
+import '@fontsource-variable/noto-serif-hebrew';
+import '@fontsource-variable/noto-serif';
+import './index.css';
+import { AppShell } from './components/layout/AppShell';
+createRoot(document.getElementById('root')!).render(<AppShell />);
