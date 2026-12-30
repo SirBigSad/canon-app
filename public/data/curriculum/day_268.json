@@ -1,0 +1,304 @@
+{
+  "dayNumber": 268,
+  "weekNumber": 39,
+  "isGraceDay": false,
+  "isCapstoneDay": false,
+  "title": "The Word Made Flesh",
+  "subtitle": "New Creation Prologue in John's Gospel",
+  "estimatedMinutes": 18,
+  "themes": [
+    "incarnation",
+    "new_creation",
+    "grace",
+    "temple",
+    "wisdom"
+  ],
+  "primaryRefs": [
+    {
+      "bookId": "EZK",
+      "bookName": "Ezekiel",
+      "chapter": 21,
+      "testament": "OT",
+      "estimatedWords": 905
+    },
+    {
+      "bookId": "EZK",
+      "bookName": "Ezekiel",
+      "chapter": 22,
+      "testament": "OT",
+      "estimatedWords": 795
+    }
+  ],
+  "anchorRefs": [
+    {
+      "bookId": "JHN",
+      "bookName": "John",
+      "chapter": 1,
+      "testament": "NT",
+      "estimatedWords": 972
+    }
+  ],
+  "primer": {
+    "timelineAnchor": "Late 1st-century Greco-Roman world (c. 90–95 CE, likely Ephesus), bridging Second Temple Jewish wisdom and Greek philosophical vocabulary.",
+    "literaryLens": "Look for the concentric chiasm centering on vv. 12–13: those who receive the Word are reborn as children of God.",
+    "heartPostureQuestion": "How does it reshape your faith that God did not merely send a message, but moved into the neighborhood?"
+  },
+  "segments": [
+    {
+      "id": "jhn-1-1-14",
+      "ref": {
+        "bookId": "JHN",
+        "bookName": "John",
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 18,
+        "testament": "NT",
+        "estimatedWords": 318
+      },
+      "heading": "Prologue Hymn: The Eternal Logos & Incarnation",
+      "genre": "PROLOGUE_HYMN",
+      "structuralLabel": "Chiasm Center (vv. 12-13) -> Climax (vv. 14-18)",
+      "translationText": {
+        "WEB": "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made through him. Without him, nothing was made that has been made. In him was life, and the life was the light of men. The light shines in the darkness, and the darkness hasn’t overcome  it. There came a man, sent from God, whose name was John. The same came as a witness, that he might testify about the light, that all might believe through him. He was not the light, but was sent that he might testify about the light. The true light that enlightens everyone was coming into the world. He was in the world, and the world was made through him, and the world didn’t recognize him. He came to his own, and those who were his own didn’t receive him. But as many as received him, to them he gave the right to become God’s children, to those who believe in his name: who were born not of blood, nor of the will of the flesh, nor of the will of man, but of God. The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth. John testified about him. He cried out, saying, “This was he of whom I said, ‘He who comes after me has surpassed me, for he was before me.’” From his fullness we all received grace upon grace. For the law was given through Moses. Grace and truth were realized through Jesus Christ. No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him."
+      },
+      "taggedTerms": [
+        {
+          "surfaceWord": "Word",
+          "lexiconId": "G3056",
+          "verseNumber": 1
+        },
+        {
+          "surfaceWord": "lived",
+          "lexiconId": "G4637",
+          "verseNumber": 14
+        }
+      ],
+      "crossReferences": [
+        {
+          "targetRef": "Genesis 1:1",
+          "direction": "NT_TO_OT",
+          "relationship": "ECHO",
+          "note": "Identical opening words 'En archē' establish Jesus' incarnation as the decisive new creation."
+        },
+        {
+          "targetRef": "Exodus 33:18-34:6",
+          "direction": "NT_TO_OT",
+          "relationship": "TYPOLOGY",
+          "note": "'Full of grace and truth' echoes Hebrew ḥesed we'ĕmet ('steadfast love and faithfulness') spoken to Moses at Sinai."
+        },
+        {
+          "targetRef": "Proverbs 8:22-30",
+          "direction": "NT_TO_OT",
+          "relationship": "THEMATIC_PARALLEL",
+          "note": "Lady Wisdom's pre-existent agency in creation informs John's portrait of the Logos."
+        }
+      ],
+      "chiasmDiagram": {
+        "id": "chiasm-john-1-prologue",
+        "title": "Concentric Chiasm of the Johannine Prologue",
+        "patternType": "CHIASM",
+        "nodes": [
+          {
+            "label": "A",
+            "verseRange": "vv. 1-2",
+            "summary": "Pre-existent Word with God",
+            "depth": 0
+          },
+          {
+            "label": "B",
+            "verseRange": "vv. 3-5",
+            "summary": "Creation & Light in Darkness",
+            "depth": 1
+          },
+          {
+            "label": "C",
+            "verseRange": "vv. 6-8",
+            "summary": "Witness of John the Baptist",
+            "depth": 2
+          },
+          {
+            "label": "D",
+            "verseRange": "vv. 9-11",
+            "summary": "Light Coming to His Own",
+            "depth": 3
+          },
+          {
+            "label": "E",
+            "verseRange": "vv. 12-13",
+            "summary": "Rebirth as Children of God",
+            "depth": 4,
+            "isPivot": true
+          },
+          {
+            "label": "D'",
+            "verseRange": "v. 14",
+            "summary": "The Word Tabernacled in Flesh",
+            "depth": 3
+          },
+          {
+            "label": "C'",
+            "verseRange": "v. 15",
+            "summary": "Witness of John the Baptist",
+            "depth": 2
+          },
+          {
+            "label": "B'",
+            "verseRange": "vv. 16-17",
+            "summary": "Grace & Truth Outpouring",
+            "depth": 1
+          },
+          {
+            "label": "A'",
+            "verseRange": "v. 18",
+            "summary": "Only God Makes the Father Known",
+            "depth": 0
+          }
+        ]
+      }
+    }
+  ],
+  "faithReflection": {
+    "id": "faith-day-268",
+    "passageRef": "John 1:1-18",
+    "theologicalArc": "John collapses the distance between transcendence and intimacy. The eternal Creator who spoke galaxies into being chooses vulnerability—flesh (sarx)—to make the invisible God known (exēgēsato, v. 18, literally 'exegeted' Him to us).",
+    "christologicalConnection": "Every major theme of John's Gospel enters here in miniature: light overcoming darkness, witness, grace upon grace, and Christ as the true living Tabernacle replacing stone and veil.",
+    "lectioDivina": {
+      "lectioPrompt": "Slow down at verse 14: 'The Word became flesh and tabernacled among us.' Let the contrast between eternal Word and fragile flesh sink in.",
+      "meditatioPrompt": "If Jesus is the 'fullness of grace and truth'—not half grace, half truth—which of the two do you find harder to receive today?",
+      "oratioPrompt": "Thank God that He is not distant from human frailty, and ask for eyes to recognize His glory in ordinary, humble spaces."
+    },
+    "guidedPrayer": "Living Word, You did not stay remote in unreachable light, but pitched Your tent among dust and sorrow. Help me receive both Your unyielding truth and Your inexhaustible grace today. Amen.",
+    "keyMemoryVerse": {
+      "ref": "John 1:14",
+      "text": "The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth.",
+      "translation": "WEB",
+      "preferredTarget": "CSB"
+    }
+  },
+  "academicNotes": [
+    {
+      "id": "acad-jhn-1",
+      "passageRef": "John 1:1-18",
+      "eraContext": "Written in the late 1st century CE within a cosmopolitan Greco-Roman context (Ephesus), John's Logos bridges Second Temple Jewish Wisdom traditions (Proverbs 8, Sirach 24, Targumic Memra) and Hellenistic Jewish philosophy, notably Philo of Alexandria (c. 20 BCE–50 CE). John radically diverges from Philo and Stoicism by claiming the Logos actually became human flesh (sarx).",
+      "literaryStructure": "A poised poetic-prose chiasm pivoting on vv. 12–13 (becoming children of God by receiving the Word) and climaxing in vv. 14–18 (incarnation, glory, grace and truth, revealing the Father).",
+      "keyTerms": [
+        {
+          "id": "G3056",
+          "strongsNumber": "G3056",
+          "language": "GREEK",
+          "lemma": "λόγος",
+          "transliteration": "logos",
+          "pronunciation": "log'-os",
+          "morphologyExample": "N-NSM",
+          "partOfSpeech": "Noun",
+          "shortGloss": "Word, rational principle, self-expression",
+          "semanticRange": "Encompasses Hebrew dābār (active creative decree), Second Temple Memra/Wisdom, and Greek cosmic reason—synthesized personally in Jesus.",
+          "occurrenceCount": 330,
+          "usageNote": "In v. 1c, 'theos ēn ho logos' uses an anarthrous pre-verbal predicate nominative (Colwell/Harner nuance): qualitative identification without equating Jesus with the entire person of the Father."
+        },
+        {
+          "id": "G4637",
+          "strongsNumber": "G4637",
+          "language": "GREEK",
+          "lemma": "σκηνόω",
+          "transliteration": "skēnoō",
+          "pronunciation": "skay-no'-o",
+          "morphologyExample": "V-AAI-3S",
+          "partOfSpeech": "Verb",
+          "shortGloss": "dwell in a tent, tabernacle",
+          "semanticRange": "Directly echoes the Greek LXX word skēnē ('tabernacle/tent of meeting'), tying Jesus' body to the Sinai sanctuary where God's Shekinah glory dwelled.",
+          "occurrenceCount": 5,
+          "usageNote": "Deliberately prepares the reader for John 2:19–21 where Jesus identifies Himself as the true temple."
+        }
+      ],
+      "manuscriptNotes": [
+        {
+          "verseRef": "John 1:18",
+          "witnesses": [
+            "P66",
+            "P75",
+            "SIN",
+            "VAT"
+          ],
+          "variantSummary": "Early Alexandrian papyri (P66, P75, c. 175–225 CE) and major uncials (Sinaiticus, Vaticanus) read 'monogenēs theos' ('the unique/only God'), whereas later Byzantine manuscripts read 'monogenēs huios' ('the only Son'). Critical editions (NA28/SBLGNT) favor 'monogenēs theos' as the older and harder reading.",
+          "significance": "HIGH"
+        }
+      ],
+      "primarySources": [
+        {
+          "id": "ps-philo-logos",
+          "title": "Philo of Alexandria — On Dreams & Confusion of Tongues",
+          "corpus": "HELLENISTIC",
+          "dateLabel": "c. 20 BCE–50 CE",
+          "biblicalRef": "John 1:1, 14",
+          "excerptSummary": "Philo calls the Logos God's 'firstborn son' and rational intermediary bridging the transcendent Creator and material universe.",
+          "sharedMotif": "Uses Logos as a mediating divine figure active in creation and illumination.",
+          "theologicalContrast": "For Philo, material flesh is inferior and the Logos stays incorporeal; John scandalously claims the Logos became flesh (sarx)."
+        },
+        {
+          "id": "ps-sirach-24",
+          "title": "Sirach (Ben Sira) 24:8-12",
+          "corpus": "SECOND_TEMPLE",
+          "dateLabel": "c. 180 BCE",
+          "biblicalRef": "John 1:14",
+          "excerptSummary": "Personified Wisdom is commanded by God: 'Make your dwelling (kataskēnōson) in Jacob,' taking up residence in Jerusalem's temple.",
+          "sharedMotif": "Uses the identical Greek root (skēnō) linking Wisdom's dwelling to Israel's sanctuary.",
+          "theologicalContrast": "Sirach identifies Wisdom with Torah; John announces that Wisdom/Logos now dwells personally in Jesus."
+        }
+      ],
+      "interpretiveTraditions": [
+        {
+          "tradition": "CATHOLIC",
+          "label": "Catholic",
+          "summary": "Reads the Prologue as foundational for Nicene Christology, Trinitarian consubstantiality, and the sacramental principle that God communicates grace through visible flesh and matter.",
+          "primaryEvidence": "P66/P75 'monogenēs theos' (v. 18) and 'became flesh' (v. 14)."
+        },
+        {
+          "tradition": "EASTERN_ORTHODOX",
+          "label": "Eastern Orthodox",
+          "summary": "Proclaims John 1:1–17 as the triumphant Paschal Gospel reading—emphasizing deification (theosis): the Word becomes flesh so children of God share divine life (v. 12).",
+          "primaryEvidence": "Its place as the Gospel reading of the Paschal (Easter) Divine Liturgy; vv. 12–13 pivot paired with 'fullness of grace' (v. 16)."
+        },
+        {
+          "tradition": "REFORMED_EVANGELICAL",
+          "label": "Reformed / Evangelical",
+          "summary": "Highlights the contrast between Law given through Moses and grace/truth fulfilled through Jesus Christ, emphasizing divine initiative in regeneration (v. 13).",
+          "primaryEvidence": "'Not born of natural descent... but of God' (v. 13) and Exodus 34:6 ḥesed we'ĕmet allusion (v. 14)."
+        },
+        {
+          "tradition": "HISTORICAL_CRITICAL",
+          "label": "Historical-Critical",
+          "summary": "Debates whether the Prologue adapts a pre-existing Jewish-Christian hymn reworked around John the Baptist prose insertions (vv. 6–8, 15), bridging diaspora Wisdom and Greco-Roman philosophy.",
+          "primaryEvidence": "Rhythmic meter changes around vv. 6–8 and 15; lexical parallels with Sirach 24, Targum Neofiti (Memra), and Philo."
+        }
+      ],
+      "sourceCitations": [
+        "SBL Greek New Testament (John 1:1-18)",
+        "Papyrus 66 & Papyrus 75 apparatus",
+        "Sirach 24 (LXX) & Philo of Alexandria",
+        "BDAG Greek-English Lexicon (G3056, G4637)"
+      ]
+    }
+  ],
+  "teachBackPrompt": "In 1–2 sentences, why was John's claim that 'the Word became flesh' (sarx) shocking to both Greek philosophers and Second Temple Jewish readers?",
+  "memorizationTarget": {
+    "id": "mem-week-39",
+    "weekNumber": 39,
+    "verseRef": "John 1:14",
+    "preferredTranslation": "CSB",
+    "activeText": "The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth.",
+    "currentStage": 0,
+    "mastered": false
+  },
+  "timelineEventIds": [
+    "evt-gospel-ephesus"
+  ],
+  "mapLocationIds": [
+    "loc-ephesus",
+    "loc-jerusalem-temple"
+  ],
+  "recallQuizIds": [
+    "card-g3056-logos",
+    "card-jhn1-tabernacle"
+  ]
+}
